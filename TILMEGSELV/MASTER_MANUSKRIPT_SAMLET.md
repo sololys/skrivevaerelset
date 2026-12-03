@@ -4751,7 +4751,7 @@ $$\mathcal{S}_{\text{univ}} = D_0 \sqcup D_1 \sqcup D_2 \sqcup D_3$$
 * **$D_0$ (Syntaktisk / Logisk kjerne):** Eksakte, tapsfrie involusjoner og permutasjoner i isolert registerminne (Toffoli-/Fredkin-logikk, involutive krypteringsrundtrinn, symplektiske heltallssteg).
 * **$D_1$ (Kontrollert sandkasse / Modellrom):** Simuleringer, kontrafaktiske verdener og utforskning i $\Phi_M$ uten tilkobling til fysisk aktuator.
 * **$D_2$ (Fysisk, termodynamisk aktuatordomene):** Ventiler, pumper, spallasjonsstråler, kjemiske reaktorer og WORM-forseglede hendelser der $\Delta S_{\text{univ}} > 0$.
-* **$D_3$ (Karantene- og gravkammerdomene):** Tilstander felt av `KILL` (`03_KILL_ARKIV`) eller frosset i `HOLD` (`98_HOLD`).
+* **$D_3$ (Karantene- og gravkammerdomene):** Tilstander felt av `KILL` (`KILL_QUARANTINE`) eller frosset i `HOLD` (`98_HOLD`).
 
 Arkitekturen $\mathrm{Reversible}^2$ hviler på to koblede ordener av reversibilitet:
 

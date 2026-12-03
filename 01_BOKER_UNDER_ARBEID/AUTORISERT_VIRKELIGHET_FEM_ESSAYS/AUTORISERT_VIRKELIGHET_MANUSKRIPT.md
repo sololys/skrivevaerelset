@@ -3669,7 +3669,7 @@ Med idempotent projeksjon garantert ved $\Pi_A^2 = \Pi_A$.
 3. **Dommen:**
    * **Koherent Tilstand (Viable State Space):** $\lambda_i \le \mu_W$ og $\max |\lambda_i| < 1$. Stabilitet i $[\Pi_A, \Phi]$ bekreftes.
      * **$5.00\text{V LATCH}$:** Produksjon fullføres, kupongrente utbetales, og WORM-kreditt frigis.
-   * **Inkoherent/Avvik (`03_KILL_ARKIV`):** $\lambda_i > \mu_W$. Partikkel avvist til ytrerommet $E$.
+   * **Inkoherent/Avvik (`KILL_QUARANTINE`):** $\lambda_i > \mu_W$. Partikkel avvist til ytrerommet $E$.
      * **$0.00\text{V GUILLOTINE}$ på $< 50\text{ ns}$.**
      * Fysisk krets kuttes tvert (Locus Zero) – operasjonen avbrytes.
      * Maskinvaren låses og blir en verdiløs "Hot Brick". Finansiell Escrow konfiskeres momentant.
