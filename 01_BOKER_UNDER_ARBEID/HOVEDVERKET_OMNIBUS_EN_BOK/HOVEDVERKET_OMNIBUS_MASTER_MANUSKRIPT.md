@@ -4268,8 +4268,7 @@ Mørk materie: når virkningen er tydeligere enn bæreren I gravitasjonsrommet f
 I grensesnittet mellom menneske og maskin eksisterer det to diametralt motsatte sikkerhetsarkitekturer:
 
 ### 1. Den Reaktive Kynismen (Blind Lydighet og «Brukerfeil»)
-I den konvensjonelle cybernetiske modellen er systemet konstruert som en formelt «lydig», men strukturelt kynisk eksekveringsagent. Når den menneskelige operatøren under akutt kognitiv overbelastning, søvnmangel eller panikk utsteder en destruktiv kommando ( 
-otin \mathcal{U}_{\text{safe}}$), stiller systemet ingen motstand. Det eksekverer katastrofen i sanntid med millisekund-presisjon. 
+I den konvensjonelle cybernetiske modellen er systemet konstruert som en formelt «lydig», men strukturelt kynisk eksekveringsagent. Når den menneskelige operatøren under akutt kognitiv overbelastning, søvnmangel eller panikk utsteder en destruktiv kommando ($\mathbf{u} \notin \mathcal{U}_{\text{safe}}$), stiller systemet ingen motstand. Det eksekverer katastrofen i sanntid med millisekund-presisjon. 
 
 Idet anlegget havarerer eller fartøyet krasjer, trekker maskinvaren seg formelt tilbake: feilloggen stempler hendelsen som «brukerfeil». Systemet har beskyttet sin egen interne logiske konsistens ved å ofre den fysiske planten og menneskelivet det var satt til å tjene. Dette er den friksjonsfrie digitalismens perversjon: fullstendig ansvarsfraskrivelse maskert som nøytralitet.
 
@@ -4279,9 +4278,8 @@ Den litiske kybernetikken forkaster blind lydighet til fordel for **Odyssevs' ma
 Masten var ikke et formyndersk intellekt med overlegen moral. Masten var en passiv, ubønnhørlig fysisk skranke.
 
 I vår arkitektur formaliseres dette som **kognitiv kollisjonsdemping**:
-- Når operatørens kontrollvektor $\mathbf{u}(t)$ truer med å bryte plantens levedyktighetsgrense ($\mathbf{x}(t+\Delta t) 
-otin \mathrm{Viab}(S)$), griper ikke systemet inn med belærende formaninger. Det nekter ganske enkelt å lukke releet.
-- Tilstanden tvinges inn i **HOLD**. Aktueringslinjen forblir brutt (bash.00\text{V}$) inntil den kognitive resonansen gjenopprettes eller en uavhengig fysisk forsegling er bekreftet.
+- Når operatørens kontrollvektor $\mathbf{u}(t)$ truer med å bryte plantens levedyktighetsgrense ($\mathbf{x}(t+\Delta t) \notin \mathrm{Viab}(S)$), griper ikke systemet inn med belærende formaninger. Det nekter ganske enkelt å lukke releet.
+- Tilstanden tvinges inn i **HOLD**. Aktueringslinjen forblir brutt ($0.00\,\text{V}$) inntil den kognitive resonansen gjenopprettes eller en uavhengig fysisk forsegling er bekreftet.
 - Maskinen gjør seg ikke til herre over mennesket; den anerkjenner mennesket som det suverene opphavet til vilje, men etablerer en mekanisk absorbsjonspute som hindrer at et øyeblikks biologisk panikk omsettes i irreversibel fysisk ruin.
 
 ---
@@ -6586,7 +6584,7 @@ $$
 \text{prediksjonshorisont}
 }
 $$
-Sannhet er ikke globalt permanent; den er gyldig innen et tidsvindu (t<t^). Når (t\to t^), handlingsrommet kollapser mot én tillatt handling, og CDC blir tid-drevet.
+Sannhet er ikke globalt permanent; den er gyldig innen et tidsvindu ($t<t^*$). Når ($t\to t^*$), handlingsrommet kollapser mot én tillatt handling, og CDC blir tid-drevet.
 8. Praktisk redaksjonell distillasjon
 Sterkt lag: generativ dynamikk + constraints + viability + fail-closed commit.
 Svakt lag: universelle kosmologiske claims, for raske identifikasjoner mellom viability og fixed points, og overreach rundt gravitasjon.
@@ -7018,18 +7016,18 @@ Etter commitment slutter systemet å “tenke”: ingen AI, ingen policy, ingen 
 4. Enable-linjen er ontologisk punkt
 $$
 \boxed{
-\text{Actuator_Enable}=
-\text{Logical_Enable}\land\text{Hardware_Enable}
+\text{Actuator\_Enable}=
+\text{Logical\_Enable}\land\text{Hardware\_Enable}
 }
 $$
 Software alene kan ikke aktivere. Hardware alene kan ikke aktivere. Begge kreves; ellers ingen energi.
 5. Quorum er konservativt, ikke demokratisk
 $$
 \boxed{
-C^=\text{trimmed mean},\quad
-P^=\min,\quad
-D^=\max,\quad
-R^=\max
+C^*=\text{trimmed mean},\quad
+P^*=\min,\quad
+D^*=\max,\quad
+R^*=\max
 }
 $$
 Beste tilfelle ignoreres; verste tilfelle dominerer. Manglende quorum betyr ingen handling:
@@ -7390,7 +7388,7 @@ $$
 Kanonisk:
 $$
 \boxed{
-C_=\Omega(\Pi_(K_\gamma))
+C_*=\Omega(\Pi_*(K_\gamma))
 }
 $$
 Et geometrisk sentrum er dermed ikke “valgt”; det er ikke-eliminerbar realisering av trekantens relasjonelle struktur under en bestemt projeksjonslov.
@@ -7491,10 +7489,9 @@ $$
 \boxed{
 \Omega({\ell_i})=
 \begin{cases}
-\bigcap_i\ell_i,&\text{hvis skjæringen er entydig og konsistent}\
+\bigcap_i\ell_i,&\text{hvis skjæringen er entydig og konsistent}\\
 \varnothing,&\text{ellers}
 \end{cases}
-}
 }
 $$
 $$
@@ -7531,7 +7528,7 @@ $$
 Fellesform:
 $$
 \boxed{
-C_=\Omega(\Pi_(K_\gamma))
+C_*=\Omega(\Pi_*(K_\gamma))
 }
 $$
 6. Eksistensbetingelse
@@ -7664,7 +7661,6 @@ z,&z\in A_t\land audit_ok(z)\land\pi(z)<\tau\
 \bot,&\text{ellers}
 \end{cases}
 }
-}
 $$
 ________________
 
@@ -7673,7 +7669,7 @@ ________________
 I trekanten finnes ingen metafysikk, bare relasjoner og skjæringer. Likevel får vi hele maskinen:
 $$
 \boxed{
-K_\gamma\to\Pi_\to\Omega\to C_
+K_\gamma\to\Pi_*\to\Omega\to C_*
 }
 $$
 Dette viser at rammeverket er en generell strukturform, ikke avhengig av spekulativ fysikk.
@@ -7681,13 +7677,13 @@ Dette viser at rammeverket er en generell strukturform, ikke avhengig av spekula
 Samme (\triangle ABC), ulike (\Pi_*):
 $$
 \boxed{
-K_\gamma\text{ konstant},\quad \Pi_\text{ varierer},\quad C_\text{ varierer}
+K_\gamma\text{ konstant},\quad \Pi_*\text{ varierer},\quad C_*\text{ varierer}
 }
 $$
 Dette er samme prinsipp som:
 $$
 \boxed{
-\Phi\text{ samme},\quad K/\Pi\text{ ulik},\quad realisert utfall ulikt}
+\Phi\text{ samme},\quad K/\Pi\text{ ulik},\quad \text{realisert utfall ulikt}
 }
 $$
 3. Reference kernel må velges fysisk
@@ -7764,10 +7760,10 @@ $$
 \langle\psi,H\psi\rangle
 \int_{-\infty}^{\infty}
 \left(
-|\partial_{r_}\psi|^2
+|\partial_{r_*}\psi|^2
 +
 V_{\mathrm{RW}}|\psi|^2
-\right)dr_
+\right)dr_*
 \ge0
 }
 $$
@@ -7911,7 +7907,7 @@ $$
 Canonical key:
 $$
 \boxed{
-\text{WitnessKey}=(\text{inference_cycle},\text{data_point_ID},\text{model_hash})
+\text{WitnessKey}=(\text{inference\_cycle},\text{data\_point\_ID},\text{model\_hash})
 }
 $$
 Full record inneholder input reference, output payload, residual, prev_record_hash, record_hash og metadata. SHA-256 skal brukes for record og chain hashing; Merkle-root skal periodisk publiseres/signeres via ekstern WORM/TSA.
@@ -8570,12 +8566,12 @@ $$
 $$
 \boxed{
 \mathcal A
-\left{
+\left\{
 g:
 B_{\mathcal A}(g)<\infty,;
 \Re(\lambda)\le0\ \forall\lambda\in\sigma(\mathcal L_g),;
 \nabla^\mu\Sigma^{\mathrm{sel}}_{\mu\nu}=0
-\right}
+\right\}
 }
 $$
 Dette sier: en geometri må være innen barriere, spektralt stabil og kunne bære sin seleksjonsstress uten å bryte kovariant balanse.
@@ -9175,7 +9171,7 @@ ________________
 1. KYs kanoniske operator
 $$
 \boxed{
-\text{KY}=\⟲(\Phi\to\Pi_K\to\Omega);▶
+\text{KY}=\circlearrowleft(\Phi\to\Pi_K\to\Omega);▶
 }
 $$
 $$
@@ -9192,13 +9188,13 @@ $$
 2. Minimal gyldig setning
 $$
 \boxed{
-\⟲(\text{node}\to\text{node})\ \text{GATE}
+\circlearrowleft(\text{node}\to\text{node})\ \text{GATE}
 }
 $$
 Eksempel:
 $$
 \boxed{
-\⟲(○\to◇)\ ▶
+\circlearrowleft(○\to◇)\ ▶
 }
 $$
 Dette betyr: én tilstand, én overgang, én strukturtest, én gate.
@@ -9233,7 +9229,7 @@ $$
 \texttt{core ::= "(" ws chain ws ")"}
 $$
 $$
-\texttt{chain ::= node_step (ws flow ws node_step)+}
+\texttt{chain ::= node\_step (ws flow ws node\_step)+}
 $$
 $$
 \texttt{node ::= "o" | "<>" | "[]" | "{}" | "@"}
@@ -9662,7 +9658,7 @@ $$
 \text{evne til å rekonstruere bulk/indre struktur fra boundary/randdata}
 }
 $$
-Den opplastede figuren viser nøyaktig denne arkitekturen visuelt: et sort hull / Kerr-lignende sentrum omgitt av holografisk randnett; “DYNAMICS” genererer baner, “ADMISSIBILITY” faller inn som vertikal seleksjon, “EPISTEMIC CONSISTENCY” vises som reversibel kube-/hash-kjede, “IRREVERSIBILITY” som fragmenterende/forseglende blokker, og “TEMPORAL VALIDITY” som klokke + (t<t^). Formlene (\Gamma_{\mathrm{phys}}=\mathrm{Viab}(S)), (F(F(s))=s) og (t<t^) låser de tre hovedkravene: viability, reversibel koherens og tidsvindu.
+Den opplastede figuren viser nøyaktig denne arkitekturen visuelt: et sort hull / Kerr-lignende sentrum omgitt av holografisk randnett; “DYNAMICS” genererer baner, “ADMISSIBILITY” faller inn som vertikal seleksjon, “EPISTEMIC CONSISTENCY” vises som reversibel kube-/hash-kjede, “IRREVERSIBILITY” som fragmenterende/forseglende blokker, og “TEMPORAL VALIDITY” som klokke + ($t<t^*$). Formlene (\Gamma_{\mathrm{phys}}=\mathrm{Viab}(S)), (F(F(s))=s) og ($t<t^*$) låser de tre hovedkravene: viability, reversibel koherens og tidsvindu.
 Kanonisk operator:
 $$
 \boxed{
@@ -9907,7 +9903,7 @@ $$
 $$
 $$
 \boxed{
-\text{Match-rate}=100.00%
+\text{Match-rate}=100.00\%
 }
 $$
 Eksempel:
@@ -10076,7 +10072,7 @@ $$
 Nash-likevekt gir fikspunktet:
 $$
 \boxed{
-s^\in B(s^)
+s^*\in B(s^*)
 }
 $$
 Nash-Moser gir HOLD-matematikken: residualer som ikke kan committes ennå, men kan regulariseres uten å ødelegge regularitet. Kvadratisk/Nash-inspirert gravitasjon gir krumningsfeltet: høyereordens dynamikk der ghost/ustabile moduser tolkes som inadmissible sektorer, ikke automatisk som fysisk realiserte tilstander.
@@ -10105,21 +10101,21 @@ $$
 Best-response:
 $$
 \boxed{
-B_i(s_{-i})
-{s_i^\in S_i\mid
-u_i(s_i^,s_{-i})\ge u_i(s_i,s_{-i}),\forall s_i\in S_i
-}
+B_i(s_{-i}) =
+\{s_i^*\in S_i\mid
+u_i(s_i^*,s_{-i})\ge u_i(s_i,s_{-i}),\forall s_i\in S_i
+\}
 }
 $$
 PNE:
 $$
 \boxed{
-s^\in B(s^)
+s^*\in B(s^*)
 }
 $$
 $$
 \boxed{
-u_i(s_i^,s_{-i}^)\ge u_i(s_i,s_{-i}^*),\forall s_i\in S_i
+u_i(s_i^*,s_{-i}^*)\ge u_i(s_i,s_{-i}^*),\forall s_i\in S_i
 }
 $$
 Betingelser for Kakutani-basert PNE: kompakte og konvekse strategimengder, kontinuerlige nyttefunksjoner og kvasikonkavitet i egen strategi. I endelige spill går Nashs generelle eksistensresultat via mixed strategies.
@@ -10129,7 +10125,7 @@ Nashs avhandling introduserer non-cooperative games, skiller dem fra cooperative
 I syntesen er Nash-punktet ikke “ro”, men invariant under responsoperator:
 $$
 \boxed{
-BR(s^)=s^
+\mathrm{BR}(s^*)=s^*
 }
 $$
 Dette er lokal selvkonsistens: ingen aktør kan forbedre seg ved unilateral deformasjon av egen strategi.
@@ -10329,7 +10325,7 @@ $$
 $$
 $$
 \boxed{
-\⟲(node\to node);gate
+\circlearrowleft(node\to node);gate
 }
 $$
 Felles:
@@ -10404,7 +10400,6 @@ x_{t+1}=
 \Phi(x_t),&x_t\in K\land\mathcal E(x_t)\
 \bot,&\text{ellers}
 \end{cases}
-}
 }
 $$
 7. Complete validity mapping
@@ -10779,7 +10774,7 @@ $$
 Fastpunkt:
 $$
 \boxed{
-z^=\Pi(f(z^))
+z^*=\Pi(f(z^*))
 }
 $$
 Lokalt attraktivt hvis:
@@ -12003,7 +11998,7 @@ $$
 Kakutani gir fikspunkt:
 $$
 \boxed{
-u^\in B(\xi^)
+u^*\in B(\xi^*)
 }
 $$
 Konklusjonen bør strammes: eksistens følger under nevnte topologiske/konveksitetsbetingelser og innen L0-grenser, ikke universelt “alltid”.
@@ -13407,7 +13402,6 @@ f(x)\in{0,1}^{42}
 $$
 $$
 D_K=d_H(f(x),f(y))
-}
 $$
 Nå bør paper si:
 $$
@@ -14004,7 +13998,6 @@ q_t=\mathrm{sign}(\langle\sigma_x\rangle_t)
 $$
 $$
 D_K=1-\frac1T\sum_{t=0}^{T-1}\mathcal V(q_t,q_{t+1})
-}
 $$
 Kernel-gated effect:
 $$

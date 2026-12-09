@@ -289,7 +289,7 @@ Ny struktur:
 \text{prediksjonshorisont}
 }
 ]
-Sannhet er ikke globalt permanent; den er gyldig innen et tidsvindu (t<t^). Når (t\to t^), handlingsrommet kollapser mot én tillatt handling, og CDC blir tid-drevet.
+Sannhet er ikke globalt permanent; den er gyldig innen et tidsvindu ($t<t^*$). Når ($t\to t^*$), handlingsrommet kollapser mot én tillatt handling, og CDC blir tid-drevet.
 8. Praktisk redaksjonell distillasjon
 Sterkt lag: generativ dynamikk + constraints + viability + fail-closed commit.
 Svakt lag: universelle kosmologiske claims, for raske identifikasjoner mellom viability og fixed points, og overreach rundt gravitasjon.
@@ -845,7 +845,7 @@ Witness Ledger Service v1.0 definerer en implementerbar kontrakt:
 Canonical key:
 [
 \boxed{
-\text{WitnessKey}=(\text{inference_cycle},\text{data_point_ID},\text{model_hash})
+\text{WitnessKey}=(\text{inference\_cycle},\text{data\_point\_ID},\text{model\_hash})
 }
 ]
 Full record inneholder input reference, output payload, residual, prev_record_hash, record_hash og metadata. SHA-256 skal brukes for record og chain hashing; Merkle-root skal periodisk publiseres/signeres via ekstern WORM/TSA.
@@ -1010,7 +1010,7 @@ H_n=\mathrm{Hash}(H_{n-1}\parallel S_n\parallel t_n)
 ]
 [
 \boxed{
-\text{WitnessKey}=(\text{inference_cycle},\text{data_point_ID},\text{model_hash})
+\text{WitnessKey}=(\text{inference\_cycle},\text{data\_point\_ID},\text{model\_hash})
 }
 ]
 [
@@ -1564,12 +1564,12 @@ Fysisk sektor:
 [
 \boxed{
 \mathcal A
-\left{
+\left\{
 g:
 B_{\mathcal A}(g)<\infty,;
 \Re(\lambda)\le0\ \forall\lambda\in\sigma(\mathcal L_g),;
 \nabla^\mu\Sigma^{\mathrm{sel}}_{\mu\nu}=0
-\right}
+\right\}
 }
 ]
 Dette sier: en geometri må være innen barriere, spektralt stabil og kunne bære sin seleksjonsstress uten å bryte kovariant balanse.
@@ -1819,12 +1819,12 @@ g_{t+1}=\Omega(\Pi_K(g'_{t+1}))
 [
 \boxed{
 \mathcal A
-\left{
+\left\{
 g:
 B_{\mathcal A}(g)<\infty,;
 \Re(\lambda)\le0\ \forall\lambda\in\sigma(\mathcal L_g),;
 \nabla^\mu\Sigma^{\mathrm{sel}}_{\mu\nu}=0
-\right}
+\right\}
 }
 ]
 [
@@ -2030,7 +2030,7 @@ ________________
 1. KYs kanoniske operator
 [
 \boxed{
-\text{KY}=\⟲(\Phi\to\Pi_K\to\Omega);▶
+\text{KY}=\circlearrowleft(\Phi\to\Pi_K\to\Omega);▶
 }
 ]
 [
@@ -2047,13 +2047,13 @@ ________________
 2. Minimal gyldig setning
 [
 \boxed{
-\⟲(\text{node}\to\text{node})\ \text{GATE}
+\circlearrowleft(\text{node}\to\text{node})\ \text{GATE}
 }
 ]
 Eksempel:
 [
 \boxed{
-\⟲(○\to◇)\ ▶
+\circlearrowleft(○\to◇)\ ▶
 }
 ]
 Dette betyr: én tilstand, én overgang, én strukturtest, én gate.
@@ -2088,7 +2088,7 @@ EBNF-kjerne:
 \texttt{core ::= "(" ws chain ws ")"}
 ]
 [
-\texttt{chain ::= node_step (ws flow ws node_step)+}
+\texttt{chain ::= node\_step (ws flow ws node\_step)+}
 ]
 [
 \texttt{node ::= "o" | "<>" | "[]" | "{}" | "@"}
@@ -3178,7 +3178,7 @@ Dette er ikke “Nash” i snever historisk forstand, men en syntese av Nashs tr
 Nash-likevekt gir fikspunktet:
 [
 \boxed{
-s^\in B(s^)
+s^*\in B(s^*)
 }
 ]
 Nash-Moser gir HOLD-matematikken: residualer som ikke kan committes ennå, men kan regulariseres uten å ødelegge regularitet. Kvadratisk/Nash-inspirert gravitasjon gir krumningsfeltet: høyereordens dynamikk der ghost/ustabile moduser tolkes som inadmissible sektorer, ikke automatisk som fysisk realiserte tilstander.
@@ -3207,21 +3207,21 @@ S=\prod_{i=1}^{N}S_i
 Best-response:
 [
 \boxed{
-B_i(s_{-i})
-{s_i^\in S_i\mid
-u_i(s_i^,s_{-i})\ge u_i(s_i,s_{-i}),\forall s_i\in S_i
-}
+B_i(s_{-i}) =
+\{s_i^*\in S_i\mid
+u_i(s_i^*,s_{-i})\ge u_i(s_i,s_{-i}),\forall s_i\in S_i
+\}
 }
 ]
 PNE:
 [
 \boxed{
-s^\in B(s^)
+s^*\in B(s^*)
 }
 ]
 [
 \boxed{
-u_i(s_i^,s_{-i}^)\ge u_i(s_i,s_{-i}^*),\forall s_i\in S_i
+u_i(s_i^*,s_{-i}^*)\ge u_i(s_i,s_{-i}^*),\forall s_i\in S_i
 }
 ]
 Betingelser for Kakutani-basert PNE: kompakte og konvekse strategimengder, kontinuerlige nyttefunksjoner og kvasikonkavitet i egen strategi. I endelige spill går Nashs generelle eksistensresultat via mixed strategies.
@@ -3231,7 +3231,7 @@ Nashs avhandling introduserer non-cooperative games, skiller dem fra cooperative
 I syntesen er Nash-punktet ikke “ro”, men invariant under responsoperator:
 [
 \boxed{
-BR(s^)=s^
+\mathrm{BR}(s^*)=s^*
 }
 ]
 Dette er lokal selvkonsistens: ingen aktør kan forbedre seg ved unilateral deformasjon av egen strategi.
@@ -3573,7 +3573,7 @@ Atlas Index Scan hevder fullført verifikasjon av bulk–rand-isomorfi:
 ]
 [
 \boxed{
-\text{Match-rate}=100.00%
+\text{Match-rate}=100.00\%
 }
 ]
 Eksempel:
@@ -3829,7 +3829,7 @@ I_A\notin\mathcal O(D)
 ]
 [
 \boxed{
-\text{Atlas match-rate}=100.00%
+\text{Atlas match-rate}=100.00\%
 }
 ]
 [
@@ -4135,7 +4135,7 @@ z_{n+1}=M(z_n)=\Pi(f(z_n))
 Fastpunkt:
 [
 \boxed{
-z^=\Pi(f(z^))
+z^*=\Pi(f(z^*))
 }
 ]
 Lokalt attraktivt hvis:
@@ -4511,7 +4511,7 @@ B(\xi)={u\in S_u\mid J(u,\xi)\ge J(u',\xi),\forall u'\in S_u}
 Kakutani gir fikspunkt:
 [
 \boxed{
-u^\in B(\xi^)
+u^*\in B(\xi^*)
 }
 ]
 Konklusjonen bør strammes: eksistens følger under nevnte topologiske/konveksitetsbetingelser og innen L0-grenser, ikke universelt “alltid”.
@@ -4680,7 +4680,7 @@ B(\xi)={u\in S_u\mid J(u,\xi)\ge J(u',\xi),\forall u'\in S_u}
 ]
 [
 \boxed{
-u^\in B(\xi^)
+u^*\in B(\xi^*)
 }
 ]
 [
@@ -5779,7 +5779,7 @@ ________________
 ]
 [
 \boxed{
-\text{replicate coherence}\ge80%\ \text{vinduer}
+\text{replicate coherence}\ge80\%\ \text{vinduer}
 }
 ]
 [
@@ -5839,12 +5839,12 @@ T\approx25^\circ C,\quad P\approx5\ \mathrm{bar}
 ]
 [
 \boxed{
-\mathrm{FE}\ \mathrm{plateau}\approx+3.65%
+\mathrm{FE}\ \mathrm{plateau}\approx+3.65\%
 }
 ]
 [
 \boxed{
-\text{gating rate}\approx1.38%
+\text{gating rate}\approx1.38\%
 }
 ]
 [
@@ -5859,7 +5859,7 @@ O_2<1\ \mathrm{ppm},\quad H_2O<10\ \mathrm{ppm}
 ]
 [
 \boxed{
-\text{purity}>95%,\quad yield>70%,\quad composition\ tolerance\pm5%
+\text{purity}>95\%,\quad yield>70\%,\quad composition\ tolerance\pm5\%
 }
 ]
 [
@@ -6608,18 +6608,18 @@ Etter commitment slutter systemet å “tenke”: ingen AI, ingen policy, ingen 
 4. Enable-linjen er ontologisk punkt
 [
 \boxed{
-\text{Actuator_Enable}=
-\text{Logical_Enable}\land\text{Hardware_Enable}
+\text{Actuator\_Enable}=
+\text{Logical\_Enable}\land\text{Hardware\_Enable}
 }
 ]
 Software alene kan ikke aktivere. Hardware alene kan ikke aktivere. Begge kreves; ellers ingen energi.
 5. Quorum er konservativt, ikke demokratisk
 [
 \boxed{
-C^=\text{trimmed mean},\quad
-P^=\min,\quad
-D^=\max,\quad
-R^=\max
+C^*=\text{trimmed mean},\quad
+P^*=\min,\quad
+D^*=\max,\quad
+R^*=\max
 }
 ]
 Beste tilfelle ignoreres; verste tilfelle dominerer. Manglende quorum betyr ingen handling:
@@ -7492,7 +7492,7 @@ H_{\mathrm{irr}}
 \boxed{
 d_F^2(K_\gamma,K_{\mathrm{ref}})
 \min_{K^\in K_{\mathrm{ref}}}
-|K_\gamma-K^|_F^2
+\|K_\gamma-K^*\|_F^2
 }
 ]
 [
@@ -7735,7 +7735,6 @@ f(x)\in{0,1}^{42}
 ]
 [
 D_K=d_H(f(x),f(y))
-}
 ]
 Nå bør paper si:
 [
@@ -8760,7 +8759,6 @@ q_t=\mathrm{sign}(\langle\sigma_x\rangle_t)
 ]
 [
 D_K=1-\frac1T\sum_{t=0}^{T-1}\mathcal V(q_t,q_{t+1})
-}
 ]
 Kernel-gated effect:
 [
@@ -8897,7 +8895,7 @@ D_K(t)=\text{kernel drift metric}
 ]
 [
 \boxed{
-\text{Pass Rate}_A=\text{Pass Rate}_B=100%\quad\text{in KGIT indirect mode}
+\text{Pass Rate}_A=\text{Pass Rate}_B=100\%\quad\text{in KGIT indirect mode}
 }
 ]
 [
@@ -9624,7 +9622,7 @@ E_{\mathrm{new}}=E_{\mathrm{old}}+100\ \mathrm{mV}
 ]
 [
 \boxed{
-FE\ge85%
+FE\ge85\%
 }
 ]
 [
@@ -9691,7 +9689,7 @@ K_\gamma=\text{relasjonell kjerne}
 Kanonisk:
 [
 \boxed{
-C_=\Omega(\Pi_(K_\gamma))
+C_*=\Omega(\Pi_*(K_\gamma))
 }
 ]
 Et geometrisk sentrum er dermed ikke “valgt”; det er ikke-eliminerbar realisering av trekantens relasjonelle struktur under en bestemt projeksjonslov.
@@ -9792,10 +9790,9 @@ Eksempler:
 \boxed{
 \Omega({\ell_i})=
 \begin{cases}
-\bigcap_i\ell_i,&\text{hvis skjæringen er entydig og konsistent}\
+\bigcap_i\ell_i,&\text{hvis skjæringen er entydig og konsistent}\\
 \varnothing,&\text{ellers}
 \end{cases}
-}
 }
 ]
 [
@@ -9832,7 +9829,7 @@ I=\Omega(\Pi_\angle(K_\gamma))
 Fellesform:
 [
 \boxed{
-C_=\Omega(\Pi_(K_\gamma))
+C_*=\Omega(\Pi_*(K_\gamma))
 }
 ]
 6. Eksistensbetingelse
@@ -9961,10 +9958,9 @@ Gate:
 \boxed{
 \Omega(z)=
 \begin{cases}
-z,&z\in A_t\land audit_ok(z)\land\pi(z)<\tau\
+z,&z\in A_t\land \text{audit\_ok}(z)\land\pi(z)<\tau\\
 \bot,&\text{ellers}
 \end{cases}
-}
 }
 ]
 ________________
@@ -9974,7 +9970,7 @@ ________________
 I trekanten finnes ingen metafysikk, bare relasjoner og skjæringer. Likevel får vi hele maskinen:
 [
 \boxed{
-K_\gamma\to\Pi_\to\Omega\to C_
+K_\gamma\to\Pi_*\to\Omega\to C_*
 }
 ]
 Dette viser at rammeverket er en generell strukturform, ikke avhengig av spekulativ fysikk.
@@ -9982,13 +9978,13 @@ Dette viser at rammeverket er en generell strukturform, ikke avhengig av spekula
 Samme (\triangle ABC), ulike (\Pi_*):
 [
 \boxed{
-K_\gamma\text{ konstant},\quad \Pi_\text{ varierer},\quad C_\text{ varierer}
+K_\gamma\text{ konstant},\quad \Pi_*\text{ varierer},\quad C_*\text{ varierer}
 }
 ]
 Dette er samme prinsipp som:
 [
 \boxed{
-\Phi\text{ samme},\quad K/\Pi\text{ ulik},\quad realisert utfall ulikt}
+\Phi\text{ samme},\quad K/\Pi\text{ ulik},\quad \text{realisert utfall ulikt}
 }
 ]
 3. Reference kernel må velges fysisk
@@ -10065,10 +10061,10 @@ Kritikknotatet sier korrekt: fra (V_{\mathrm{RW}}(r)>0) følger ikke automatisk 
 \langle\psi,H\psi\rangle
 \int_{-\infty}^{\infty}
 \left(
-|\partial_{r_}\psi|^2
+|\partial_{r_*}\psi|^2
 +
 V_{\mathrm{RW}}|\psi|^2
-\right)dr_
+\right)dr_*
 \ge0
 }
 ]
@@ -10193,7 +10189,7 @@ Tre former er isomorfe:
 ]
 [
 \boxed{
-\⟲(node\to node);gate
+\circlearrowleft(node\to node);gate
 }
 ]
 Felles:
@@ -10265,10 +10261,9 @@ Komprimert:
 \boxed{
 x_{t+1}=
 \begin{cases}
-\Phi(x_t),&x_t\in K\land\mathcal E(x_t)\
+\Phi(x_t),&x_t\in K\land\mathcal E(x_t)\\
 \bot,&\text{ellers}
 \end{cases}
-}
 }
 ]
 7. Complete validity mapping
