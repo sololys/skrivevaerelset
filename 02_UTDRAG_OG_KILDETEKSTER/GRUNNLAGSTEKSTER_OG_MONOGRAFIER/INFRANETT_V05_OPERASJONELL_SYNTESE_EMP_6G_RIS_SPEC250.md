@@ -7,7 +7,7 @@
 **Epistemisk Status (`AGENTS.md`):**
 * **`L0` (Matematikk, Elektrodynamikk & Relativistisk Geometri):** Minkowski-romtidsintervall ($ds^2 \le 0$), Euklidsk trekantulikhet for RIS-speiling ($r_{\text{RIS}} > r_{\text{LOS}}$), og sylindrisk $\text{TE}_{11}$ bølgeleder-avskjæring ($J'_1(p'_{11}) = 0$, $p'_{11} \approx 1{,}8412$).
 * **`L1` (Deterministisk Programvare & Fastpunkt-Referansekjerne):** Verifisert i `spec250_gate.rs` (Rust, `#![forbid(unsafe_code)]`, heltalls pikosekund-aritmetikk) og `infranett_laser_fso_witness_engine.py` (`9/9 PASS`). `INSPIRED_BY != IMPLEMENTS != PROVES`: Programvarekjeder (`WAL`) er append-only SHA-256 hash-kjeder, ikke fysiske WORM-medier.
-* **`L2/L3` (`HOLD` — Fysisk Maskinvare- og Feltvalidering):** Fysisk HEMP $E_1$-testing ($50\text{ kV/m}$), $\text{Al}_2\text{O}_3$ safir-gjennomslagstesting ($> 70\text{ kV}$) og $6\text{G}$ Sub-THz / $1550\text{ nm}$ FSO maskinvare-koherens tilhører fysisk laboratorieverifikasjon (`SPEC-250 HIL`).
+* **`L2/L3` (`HOLD` — Fysisk Maskinvare- og Feltvalidering):** Fysisk HEMP $E_1\text{-testing}$ ($50\text{ kV/m}$), $\text{Al}_2\text{O}_3$ safir-gjennomslagstesting ($> 70\text{ kV}$) og $6\text{G}$ Sub-THz / $1550\text{ nm}$ FSO maskinvare-koherens tilhører fysisk laboratorieverifikasjon (`SPEC-250 HIL`).
 
 ---
 
@@ -33,7 +33,7 @@ Tabellen under definerer de eksakte matematiske rommene, operatorene og grensebe
 | **Mekanisk Nash-Likevekt** | $U(s_A, s_B) = G(s_A, s_B) - W_{\text{kinetic}} - W_{\text{crypto}}$ | $W_{\text{verify}} \approx 0 \ll W_{\text{forge}} \to \infty$ | $R_{\text{fork}} > 0 \implies G = 0, \Delta U_{\text{cheat}} < 0 \implies \text{KILL}$ |
 | **Galvanisk Isolasjon** ($\text{Al}_2\text{O}_3$) | $I_{\text{galvanisk}}$ over syntetisk safirvindu ($d = 2.0\text{ mm}$) | $R_{\text{DC}} \to \infty$, $I_{\text{galvanisk}} = 0.0\text{ }\mu\text{A}$, $V_{\text{break}} > 70\text{ kV}$ | Konduktiv bane detektert $\implies \text{GALVANIC\_BREACH}$ |
 | **Evanescent EMP-Filter** | Bikube-bølgeleder ($d = 2.0\text{ mm}$), $k = \frac{1}{c}\sqrt{\omega^2 - \omega_c^2}$ | $\omega_{\text{EMP}} < \omega_c \implies k \in i\mathbb{R}_+$ (Demping $> 100\text{ dB}$) | $\lambda_{\text{laser}} \in \{532\text{ nm}, 1550\text{ nm}\} \ll d \implies \text{Passband}$ |
-| **6G $\otimes$ Infranett ($\Pi_K$-Lås)** | 6G ISAC / RIS / PHY-AI isolert i estimeringsrom $\mathcal{E}_{\text{D1}}$ | $\Delta r_{\text{6G}} - \Delta r_{\text{laser}} \le \epsilon_{\text{koherens}} \land \text{LOS\_OK} = 1$ | RIS-omvei ($\Delta r_{\text{RIS}} > \Delta r_{\text{LOS}}$) $\implies \text{HOLD / KILL}$ |
+| **6G $\otimes$ Infranett ($\Pi_K\text{-L}$ås)** | 6G ISAC / RIS / PHY-AI isolert i estimeringsrom $\mathcal{E}_{\text{D1}}$ | $\Delta r_{\text{6G}} - \Delta r_{\text{laser}} \le \epsilon_{\text{koherens}} \land \text{LOS\_OK} = 1$ | RIS-omvei ($\Delta r_{\text{RIS}} > \Delta r_{\text{LOS}}$) $\implies \text{HOLD / KILL}$ |
 
 ---
 
@@ -69,7 +69,7 @@ $$r_{\text{RIS}} = \Vert\mathbf{x}_B - \mathbf{x}_{\text{RIS}}\Vert_2 + \Vert\ma
 
 ### C. Evanescent Demping i Bikube-Bølgeleder (Waveguide Beyond Cutoff)
 
-For en sylindrisk metallisk kanal med diameter $d = 2.0\text{ mm}$ (radius $a = 1.0\text{ mm}$) er den laveste avskjæringsfrekvensen (dominante $\text{TE}_{11}$-modus) gitt ved det første nullpunktet til den deriverte Bessel-funksjonen $J'_1(p'_{11}) = 0$ der $p'_{11} \approx 1.8412$:
+For en sylindrisk metallisk kanal med diameter $d = 2.0\text{ mm}$ (radius $a = 1.0\text{ mm}$) er den laveste avskjæringsfrekvensen (dominante $\text{TE}_{11}\text{-modus}$) gitt ved det første nullpunktet til den deriverte Bessel-funksjonen $J'_1(p'_{11}) = 0$ der $p'_{11} \approx 1.8412$:
 
 $$f_c = \frac{p'_{11} \cdot c}{2\pi a} \approx \frac{1.8412 \cdot 2.99792 \times 10^8\text{ m/s}}{2\pi \cdot 1.0 \times 10^{-3}\text{ m}} \approx 87.86\text{ GHz}$$
 
@@ -81,7 +81,7 @@ Dempingen per millimeter kanallengde ($L$) er:
 
 $$A_{\text{dB}}(L) = 20 \log_{10}\left(e^{\alpha L}\right) \approx 8.686 \cdot 1.8412\text{ mm}^{-1} \cdot L \approx 16.0\text{ dB/mm}$$
 
-En kanallengde på $L = 7.0\text{ mm}$ gir dermed $> 112\text{ dB}$ passiv fysisk demping uten komponenter som kan mettes eller brenne opp under $E_1$-pulsen ($50\text{ kV/m}$).
+En kanallengde på $L = 7.0\text{ mm}$ gir dermed $> 112\text{ dB}$ passiv fysisk demping uten komponenter som kan mettes eller brenne opp under $E_1\text{-pulsen}$ ($50\text{ kV/m}$).
 * **For FSO-Laser ($f_{\text{laser}} \approx 193.4\text{ THz} \gg 87.86\text{ GHz}$):** Bølgetallet er reelt ($k_z \in \mathbb{R}_+$), og fotonene passerer uhindret gjennom safirvinduet med $I_{\text{galvanisk}} = 0.0\text{ }\mu\text{A}$.
 
 ---

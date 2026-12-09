@@ -26,7 +26,7 @@ $$\Delta s_{\mathrm{irr}} \equiv 0, \qquad \Omega = \mathbf{NO\_EFFECT}$$
 
 I dette skjæringspunktet må konseptet om å vente omdefineres fra passivitet til **innelukket dynamikk**. 
 
-$\mathbf{HOLD}$-tilstanden er ikke en død lammelse, men en tidsreversibel, toveis rotasjon der systemet befinner seg i maksimal intern bevegelse med et absolutt nullpunkt for eksternt fotavtrykk:
+$\mathbf{HOLD}\text{-tilstanden}$ er ikke en død lammelse, men en tidsreversibel, toveis rotasjon der systemet befinner seg i maksimal intern bevegelse med et absolutt nullpunkt for eksternt fotavtrykk:
 
 $$s \rightleftarrows_{\mathcal{F}} s'$$
 

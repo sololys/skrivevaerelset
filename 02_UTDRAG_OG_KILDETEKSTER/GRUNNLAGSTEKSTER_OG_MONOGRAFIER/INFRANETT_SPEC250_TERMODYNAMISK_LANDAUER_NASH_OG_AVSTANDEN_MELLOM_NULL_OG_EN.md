@@ -143,7 +143,7 @@ Styrken til en feil-lukket konsekvensport måles ved det **termodynamiske utmatt
 
    $$\eta_{\text{defense, ToF}} = \frac{W_{A,\text{relay}}}{W_{B,\text{early\_reject}}} = \frac{10\,000\text{ J}}{8{,}15 \times 10^{-6}\text{ J}} \approx 1{,}23 \times 10^9 \quad (\text{Over } 1\text{ milliard til } 1)$$
 
-   Fordi Node B stenger mottakervinduet etter eksakt $133{,}42\text{ ns}$ (luft) eller $178{,}92\text{ ns}$ (sjøvann), og fordi SPEC-250 benytter en **normalt-åpen (NO) MOSFET** som trekker $0{,}00\text{ W}$ i hviletilstand (`0.00 V DC`), kan en fiendtlig 6G-jammer eller undervannsdrone tømme hele sitt $\text{LiFePO}_4$-batteri uten å redusere kainodens batterikapasitet med mer enn en milliondels prosent.
+   Fordi Node B stenger mottakervinduet etter eksakt $133{,}42\text{ ns}$ (luft) eller $178{,}92\text{ ns}$ (sjøvann), og fordi SPEC-250 benytter en **normalt-åpen (NO) MOSFET** som trekker $0{,}00\text{ W}$ i hviletilstand (`0.00 V DC`), kan en fiendtlig 6G-jammer eller undervannsdrone tømme hele sitt $\text{LiFePO}_4\text{-batteri}$ uten å redusere kainodens batterikapasitet med mer enn en milliondels prosent.
 
 2. **Ved Bysantinsk Signatur- eller Nonce-Forfalskning:**
 
@@ -290,7 +290,7 @@ I arkitekturens fysiske ankerfeste (**BAR $\rightleftarrows$ NLK** og **K-POD v1
 * **$898\,900{,}0\text{ Newton}$** i kontant mekanisk kontaktkraft ($F = dp/dt$).
 * **$15\,250\text{ Joule}$** i bekreftet elastisk arbeid.
 * **Nøyaktig $141{,}100998\text{ kg}$** i lukket døgnmasse ($\sum m_{\text{inn}} - \sum m_{\text{ut}} = 0{,}000000\text{ kg/døgn}$).
-* En elektrokjemisk reaktorcelle der anodisk UOR-depolarisering senker potensialet med $0{,}86\text{ V}$ (fra $1{,}23\text{ V}$ OER ned til $0{,}37\text{ V}$ UOR ved $V_{\text{cell}} = 0{,}998\text{ V}$ og $5{,}282\text{ kWh/kg }\text{NH}_3$), slik at en $[\text{Fe}_7\text{MoS}_9\text{C}]$-katalysator kan binde nitrogen rett ut av luften på et gårdsbruk i fullstendig oksygenfrihet ($0{,}0\text{ ppm }\text{O}_2$).
+* En elektrokjemisk reaktorcelle der anodisk UOR-depolarisering senker potensialet med $0{,}86\text{ V}$ (fra $1{,}23\text{ V}$ OER ned til $0{,}37\text{ V}$ UOR ved $V_{\text{cell}} = 0{,}998\text{ V}$ og $5{,}282\text{ kWh/kg }\text{NH}_3$), slik at en $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-katalysator}$ kan binde nitrogen rett ut av luften på et gårdsbruk i fullstendig oksygenfrihet ($0{,}0\text{ ppm }\text{O}_2$).
 
 Det er her Marius Egerhei Torjusens arbeider løfter seg fra ren systemteori til en stille, men skarp sivilisasjonskritikk – oppgjøret med det han kaller *Skrivebordsøkonomien*.
 

@@ -52,7 +52,7 @@ Før en kandidat kan bli en hendelse, tvinges den inn i det kontrafaktiske prøv
   Universet spør: *«Hvis denne hendelsen skjer, kan systemet fortsatt vende tilbake til nullpunktet uten rest?»*
 * **Den Involutive Dommen:** Dette testes via speil-operatoren ($\mathrm{ROX}$). Systemet utsetter kandidaten for fremtidsbanen ($F_+$) og den motgående banen ($F_-$):
   $$\mathrm{ROX}_m(\mathrm{ROX}_m(x)) = x \iff \text{ROX\_OK}$$
-  Hvis en asymmetri oppstår, hvis noe residual lekker ut av luftslusen før konsekvensporten, feller universet en umiddelbar **$\mathrm{KILL}$-dom**.
+  Hvis en asymmetri oppstår, hvis noe residual lekker ut av luftslusen før konsekvensporten, feller universet en umiddelbar **$\mathrm{KILL}\text{-dom}$**.
 
 ### Mysteriet HOLD: Innelukket Dynamikk og Mørk Materie
 Ikke alt som feiler involusjonen dør. Hvis epistemisk støy ($\pi_t$) er under systemets absolutte grense, men ikke klar for overgang, settes tilstanden i **$\mathrm{HOLD}$**.
@@ -62,17 +62,17 @@ $$P_{\mathrm{tot}} = 0, \quad \mathbf{\Omega} = \text{NO\_EFFECT}$$
 men den interne bevegelsen er maksimal. 
 
 > **Kosmologisk erkjennelse:**  
-> Mørk materie i KY-kosmologien er massiv, innelukket $\mathrm{HOLD}$-dynamikk som avventer re-admisjon i virkelighetens hovedvev. Den besitter treghet og krummer rommet, men forblir usynlig fordi den aldri har krysset realiseringsporten til åpen stråling.
+> Mørk materie i KY-kosmologien er massiv, innelukket $\mathrm{HOLD}\text{-dynamikk}$ som avventer re-admisjon i virkelighetens hovedvev. Den besitter treghet og krummer rommet, men forblir usynlig fordi den aldri har krysset realiseringsporten til åpen stråling.
 
 ---
 
 ## 3. REALISERINGS-GRAMMATIKKEN
 ### ($\mathbf{\Omega}$: Termodynamikk og Tidens Pil)
 
-Dette er øyeblikket konsekvens oppstår. $\mathbf{\Omega}$-porten markerer grensen mellom det som kunne ha skjedd, og det som ugjenkallelig skjer.
+Dette er øyeblikket konsekvens oppstår. $\mathbf{\Omega}\text{-porten}$ markerer grensen mellom det som kunne ha skjedd, og det som ugjenkallelig skjer.
 
 * **Kosmologisk analogi:** Bølgekollaps (*decoherence*), termodynamikkens 2. lov, utløsningen av fysisk kraft (D-Latch går $\mathrm{HIGH}$).
-* **Skapelsen av Tiden:** Inne i $D_1$ er tid symmetrisk ($\mathcal{T}^2 = -I$). Men idet $\mathbf{\Omega}$-porten feller dommen $\mathrm{OPEN}$, skapes tidsaksen. 
+* **Skapelsen av Tiden:** Inne i $D_1$ er tid symmetrisk ($\mathcal{T}^2 = -I$). Men idet $\mathbf{\Omega}\text{-porten}$ feller dommen $\mathrm{OPEN}$, skapes tidsaksen. 
   $$\mathbf{\Omega} \text{ skaper pilen.}$$
 * **Varmens Pris (Bøff vs. Bløff):** Overgangen fra reversibel til irreversibel tilstand koster energi. Det termodynamiske restproduktet – Landauer-varme:
   $$Q \ge k_B T \ln 2$$
@@ -85,13 +85,13 @@ $$\boxed{\Delta_K \le \tau \implies \mathrm{OPEN}(\mathbf{\Omega})}$$
 ## 4. DET HOLOGRAFISKE VITNET
 ### ($D_3$: Historie og WORM-logg)
 
-Det som passerer $\mathbf{\Omega}$-porten forsvinner ikke i et vakuum. For at virkeligheten skal ha struktur, må den bære konsekvensen av det som nettopp skjedde.
+Det som passerer $\mathbf{\Omega}\text{-porten}$ forsvinner ikke i et vakuum. For at virkeligheten skal ha struktur, må den bære konsekvensen av det som nettopp skjedde.
 
 * **Kosmologisk analogi:** Årsakssammenheng, kosmisk mikrobølge-bakgrunnsstråling (CMB), bevaring av informasjon på hendelseshorisonten.
 * **Det Semantiske Forseglet:** Konsekvens blir historie ved at det skrives til en append-only, kryptografisk forseglet logg ($\text{Witness}, W_{t+1}^+$):
   $$h_{n+1} = H(h_n \parallel \text{payload}_n)$$
 
-Dette $D_3$-laget er ikke bare et passivt minne; det er forutsetningen for at neste overgang har en plattform. Historien kan kompenseres for, men en *Commit* kan aldri gjøres ugjort.
+Dette $D_3\text{-laget}$ er ikke bare et passivt minne; det er forutsetningen for at neste overgang har en plattform. Historien kan kompenseres for, men en *Commit* kan aldri gjøres ugjort.
 
 ---
 

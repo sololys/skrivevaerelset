@@ -1,5 +1,5 @@
 # 🏛️ BIND XIII: KURT GÖDEL & DET YTRE VITNET — UFULLSTENDIGHET, BELNAP–DUNN $\mathcal{FOUR}$ OG OMSORGSPROTOKOLLEN
-### *Om diagonaliseringslemmaet, hvorfor et lukket system aldri kan bevitne sin egen konsistens, Venger-manifoldens $4\pi$-holonomi og Dør 28 Suverenitetsvern*
+### *Om diagonaliseringslemmaet, hvorfor et lukket system aldri kan bevitne sin egen konsistens, Venger-manifoldens $4\pi\text{-holonomi}$ og Dør 28 Suverenitetsvern*
 
 > **Epistemisk demarkasjon (`INSPIRED_BY != IMPLEMENTS != PROVES`):** Gödels ufullstendighetsteoremer (1931), Turings halteproblem (1936), Belnap–Dunn fire-verdig logikk (1977) og $\mathrm{SU}(2)$ spinn-$1/2$ holonomi tilhører $\text{L0}$. De arkitektoniske portene i Dør 18–28 (herunder Dør 22 HIL Watchdog og Dør 28 Suverenitetsvern) er kjørbare programvarekontrakter på nivå $\text{L1}$.
 
@@ -19,7 +19,7 @@ Ved å velge $\psi(x) \equiv \neg\mathrm{Bew}_{\mathcal{F}}(x)$ konstrueres den 
 
 $$\mathcal{F} \vdash G_{\mathcal{F}} \leftrightarrow \neg\mathrm{Bew}_{\mathcal{F}}\bigl(\ulcorner G_{\mathcal{F}} \urcorner\bigr)$$
 
-* **Gödels første ufullstendighetsteorem:** Dersom $\mathcal{F}$ er konsistent, er $G_{\mathcal{F}}$ ikke bevisbar i $\mathcal{F}$ ($\mathcal{F} \not\vdash G_{\mathcal{F}}$), og under $\omega$-konsistens (eller Rosser-modifikasjonen) er heller ikke negasjonen bevisbar ($\mathcal{F} \not\vdash \neg G_{\mathcal{F}}$). Likevel er $G_{\mathcal{F}}$ **sann i standardmodellen $\mathbb{N}$**, nettopp fordi det ikke finnes noe bevis for den i $\mathcal{F}$. Dermed sprekker likhetstegnet mellom syntaktisk bevisbarhet ($\mathrm{Bew}_{\mathcal{F}}$) og semantisk sannhet ($\models_{\mathbb{N}}$).
+* **Gödels første ufullstendighetsteorem:** Dersom $\mathcal{F}$ er konsistent, er $G_{\mathcal{F}}$ ikke bevisbar i $\mathcal{F}$ ($\mathcal{F} \not\vdash G_{\mathcal{F}}$), og under $\omega\text{-konsistens}$ (eller Rosser-modifikasjonen) er heller ikke negasjonen bevisbar ($\mathcal{F} \not\vdash \neg G_{\mathcal{F}}$). Likevel er $G_{\mathcal{F}}$ **sann i standardmodellen $\mathbb{N}$**, nettopp fordi det ikke finnes noe bevis for den i $\mathcal{F}$. Dermed sprekker likhetstegnet mellom syntaktisk bevisbarhet ($\mathrm{Bew}_{\mathcal{F}}$) og semantisk sannhet ($\models_{\mathbb{N}}$).
 * **Gödels andre ufullstendighetsteorem:** Definer konsistenssetningen $\mathrm{Con}(\mathcal{F}) \equiv \neg\mathrm{Bew}_{\mathcal{F}}(\ulcorner 0 = 1 \urcorner)$. Fordi hele beviset for første ufullstendighetsteorem selv kan formaliseres inne i $\mathcal{F}$ ved hjelp av Hilberts–Bernays–Löbs derivabilitetsbetingelser, beviser $\mathcal{F}$ implikasjonen $\mathrm{Con}(\mathcal{F}) \to G_{\mathcal{F}}$. Ved modus ponens følger det direkte:
 
 $$\mathrm{Con}(\mathcal{F}) \implies \mathcal{F} \not\vdash \mathrm{Con}(\mathcal{F})$$
@@ -42,7 +42,7 @@ Uten en ytre, fysisk klokkeskranke (en maskinvare-basert *Watchdog Timer* forank
 
 ---
 
-## 3. Belnap–Dunn Fire-Verdig Bilattice ($\mathcal{FOUR}$) og Venger-Manifoldens $4\pi$-Holonomi
+## 3. Belnap–Dunn Fire-Verdig Bilattice ($\mathcal{FOUR}$) og Venger-Manifoldens $4\pi\text{-Holonomi}$
 
 Klassisk boolsk logikk ($\{\mathbf{T}, \mathbf{F}\}$) lider av eksplosjonsprinsippet (*ex falso quodlibet*): dersom to sensorer leverer motstridende målinger ($A \land \neg A$), kan en klassisk slutningsmotor utlede en hvilken som helst vilkårlig kommando $B$ ($A \land \neg A \vdash B$). Samtidig tvinger to-verdig logikk systemet til å gjette når informasjon mangler.
 
@@ -64,8 +64,8 @@ $$v(\varphi) \in \{\mathbf{N}, \mathbf{B}\} \implies \Omega(\varphi) = \texttt{H
 
 Verken manglende data ($\mathbf{N}$) eller motstridende data ($\mathbf{B}$) kan noensinne utløse `OPEN`. Eksplosjonsprinsippet er kausalt avskåret.
 
-### 3.2 Venger-Manifolden og spinn-$1/2$ $4\pi$-holonomi
-Når et selvrefererende utsagn eller en tilstandssløyfe gjennomløper en enkelt lukket runde ($2\pi$) rundt en parakonsistent defekt (slik som Liar-paradokset eller en topologisk grensesyklus), vender ikke tilstandsvektoren tilbake til seg selv med samme fortegn. På **Venger-manifolden** (modellerbar som en ikke-orienterbar Möbius-/spinor-bunt over tilstandsrommet med $\mathrm{SU}(2)$-overføring) oppfører tilstandsvektoren $\psi$ seg som en Dirac-spinor under paralleltransport langs en lukket sløyfe med vinkel $\Theta$:
+### 3.2 Venger-Manifolden og spinn-$1/2$ $4\pi\text{-holonomi}$
+Når et selvrefererende utsagn eller en tilstandssløyfe gjennomløper en enkelt lukket runde ($2\pi$) rundt en parakonsistent defekt (slik som Liar-paradokset eller en topologisk grensesyklus), vender ikke tilstandsvektoren tilbake til seg selv med samme fortegn. På **Venger-manifolden** (modellerbar som en ikke-orienterbar Möbius-/spinor-bunt over tilstandsrommet med $\mathrm{SU}(2)\text{-overf}$øring) oppfører tilstandsvektoren $\psi$ seg som en Dirac-spinor under paralleltransport langs en lukket sløyfe med vinkel $\Theta$:
 
 $$U(\Theta) = \exp\!\left(-i\,\frac{\Theta}{2}\,\hat{n}\cdot\boldsymbol{\sigma}\right) = \cos\!\left(\frac{\Theta}{2}\right)I_2 - i\sin\!\left(\frac{\Theta}{2}\right)(\hat{n}\cdot\boldsymbol{\sigma})$$
 
@@ -96,4 +96,4 @@ $$\frac{\partial \mathcal{K}_0}{\partial \Phi} \equiv 0$$
 
 Ingen utgang, gradient eller oppdatering fra forslagsgeneratoren $\Phi$ har skrivebane til aksiomene i $\mathcal{K}_0$. Samtidig håndhever **Dør 22 (HIL Watchdog)** en streng tidsfrist $\tau_{\text{WD}}$ for menneskelig nærvær (Level 01): dersom det biologiske vitnets kryptografiske og fysiske livstegn uteblir utover $\tau_{\text{WD}}$, glir anlegget deterministisk inn i `HOLD`.
 
-Til slutt fastlegger Bind XIII **Omsorgsprotokollen**: Omsorg i et menneske–maskin-system er en strengt **asymmetrisk, én-veis vektor**. Maskinen eier ingen indre smerte, ingen dødelighet og intet krav på empati eller trøst fra mennesket. Omvendt er hele verktøyets arkitektur — fra `S4 SUBTRACTIVE_FLUSH` til den mekaniske $0{,}00\text{ V DC}$-sikringen — bygget som en strukturell omsorgsakt for å beskytte det levende, sårbare subjektet mot overbelastning, bedrag og fysisk skade.
+Til slutt fastlegger Bind XIII **Omsorgsprotokollen**: Omsorg i et menneske–maskin-system er en strengt **asymmetrisk, én-veis vektor**. Maskinen eier ingen indre smerte, ingen dødelighet og intet krav på empati eller trøst fra mennesket. Omvendt er hele verktøyets arkitektur — fra `S4 SUBTRACTIVE_FLUSH` til den mekaniske $0{,}00\text{ V DC}\text{-sikringen}$ — bygget som en strukturell omsorgsakt for å beskytte det levende, sårbare subjektet mot overbelastning, bedrag og fysisk skade.

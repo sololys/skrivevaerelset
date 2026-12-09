@@ -12326,10 +12326,10 @@ II. Generator (Pilersitsisartoq)
 (Proj) Generator inissititerneqartoq: $F_A := \Pi_A \circ \Phi$.
 Dynamikkik deterministisk-iusoq:
 (Proj) $x_{t+1} = F_A(x_t) = \Pi_A(\Phi(x_t))$
-Nassuiaat: Ingerlaarneq sunaluunniit akuerineqarsinnaanngilaq $A$-mut inissinneqanngikkuni.
+Nassuiaat: Ingerlaarneq sunaluunniit akuerineqarsinnaanngilaq $A\text{-mut}$ inissinneqanngikkuni.
 (Proj) Poincaré-returmap $P_A: \Sigma_A^- \to \Sigma_A^-$ atorlugu utertarnerit uuttorpagut:
 $$P_A(z_n) = F_A^{\tau(z_n)}(z_n)$$
-Tassani $\tau$ tassaavoq piffissaq uternissamut atorneqartoq, tamatigullu $A$-p iluaniinneq piumasaqaataavoq.
+Tassani $\tau$ tassaavoq piffissaq uternissamut atorneqartoq, tamatigullu $A\text{-p}$ iluaniinneq piumasaqaataavoq.
 III. Equations (Oqimaaqatigiissitsinerit)
 (Proj) Grunnligning:
 $$x_{t+1} = \Pi_A(\Phi(x_t))$$

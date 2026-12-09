@@ -1,5 +1,5 @@
 # KJERNEPRØVE V: ORGELET I GRUNNFJELLET
-### *Underkritisk nøytronikk ($k_{\text{eff}} = 0{,}960$), $^{233}\text{Pa}$-tidslås, radiolyse, Haldal–Soret-cermet ($293\text{ mV}$) og lukket støkiometrisk massebalanse ($\Delta R = 0$)*
+### *Underkritisk nøytronikk ($k_{\text{eff}} = 0{,}960$), $^{233}\text{Pa}\text{-tidsl}$ås, radiolyse, Haldal–Soret-cermet ($293\text{ mV}$) og lukket støkiometrisk massebalanse ($\Delta R = 0$)*
 
 ```text
 ========================================================================================
@@ -22,7 +22,7 @@ Den termiske primærkilden i den prospektive **OrgelKraft™**-referansearkitekt
 
 $$k_{\text{eff}} = 0{,}960 < 1{,}000, \qquad M_{\text{sub}} = \frac{1}{1 - k_{\text{eff}}} = \frac{1}{1 - 0{,}960} = 25{,}0\times, \qquad \rho_{\text{reaktivitet}} = \frac{k_{\text{eff}} - 1}{k_{\text{eff}}} \approx -0{,}04167$$
 
-Reaktoren er $100\,\%$ avhengig av et kontinuerlig, eksternt spallasjonsvitne (en protonstråle mot et flytende $\text{Pb}/\text{Pb–Bi}$-mål) som forsterkes $25{,}0\times$ i den underkritiske kjernen. Ved strømbrudd, overspenning eller sensorfeil slokner spallasjonsstrålen elektronisk til $0{,}00\text{ V DC}$ på mikrosekunder ($W = 0$), bølgetallet blir rent imaginært ($k = i\kappa$), og nøytronfluksen kollapser momentant.
+Reaktoren er $100\,\%$ avhengig av et kontinuerlig, eksternt spallasjonsvitne (en protonstråle mot et flytende $\text{Pb}/\text{Pb–Bi}\text{-m}$ål) som forsterkes $25{,}0\times$ i den underkritiske kjernen. Ved strømbrudd, overspenning eller sensorfeil slokner spallasjonsstrålen elektronisk til $0{,}00\text{ V DC}$ på mikrosekunder ($W = 0$), bølgetallet blir rent imaginært ($k = i\kappa$), og nøytronfluksen kollapser momentant.
 
 Etter Enrico Fermis alders-diffusjonsligning (**Nivå $\text{L0}$**) bestemmes den effektive multiplikasjonsfaktoren $k_{\text{eff}}$ av uendelig multiplikasjonsfaktor $k_\infty$, termisk diffusjonslengde $L$, Fermi-alder $\tau_F$ og den *geometriske bucklingen* $B_g^2$:
 
@@ -47,14 +47,14 @@ $$^{232}_{90}\text{Th} + \,^1_0\text{n} \;\longrightarrow\; ^{233}_{90}\text{Th}
 
 ## II. Pipe 2 (`K-POD v2.0`): Radiolyse, selvtettende kvarts ($\text{SiO}_2$) og $2{,}7\text{ \AA}$ selektivitet
 
-I andre kaskadetrinn (`K-POD v2.0`, **Nivå $\text{L3}$, `HOLD`**) utnyttes $\text{MeV}$-gammastrålingen og prosessvarmen ($\Delta T = 70\text{ K}$) fra `T-POD` i to kjemiske delsløyfer:
+I andre kaskadetrinn (`K-POD v2.0`, **Nivå $\text{L3}$, `HOLD`**) utnyttes $\text{MeV}\text{-gammastr}$ålingen og prosessvarmen ($\Delta T = 70\text{ K}$) fra `T-POD` i to kjemiske delsløyfer:
 
 1. **Radiolytisk vannsplitting og kvartstetting ($\text{SiO}_2$):**
    Gammastrålingen og prosessvarmen fra kjernen spalter vann ved radiolyse og produserer eksakt:
    $$\dot{m}_{\text{H}_2} = 0{,}3588\text{ kg H}_2/\text{døgn}$$
    Samtidig felles oppløst kiselsyre ($\text{H}_4\text{SiO}_4$) i de hydrotermale kanalene ut som faste kvartskrystaller ($\text{SiO}_2$) langs kjølegradienten, noe som kontinuerlig tetter mikrosprekker i det omgivende berget innenfra.
 2. **Subtraktiv elektrokjemisk fiksering ved $0{,}998\text{ V DC}$ og $2{,}7\text{ \AA}$:**
-   Ved bruk av en funksjonalisert $18\text{-Crown-6}$-membran med hulromsdiameter $d_{\text{cavity}} = 2{,}7\text{ \AA}$ ($\log K \approx 6$ for kaliumioner $\text{K}^+$ med ionisk diameter $2{,}66\text{ \AA}$) og anodisk urea-depolarisering (UOR ved $+0{,}37\text{ V}$, faradaisk virkningsgrad $89{,}2\,\%$), holdes cellespenningen låst under taket for parasittisk vannsplitting:
+   Ved bruk av en funksjonalisert $18\text{-Crown-6}\text{-membran}$ med hulromsdiameter $d_{\text{cavity}} = 2{,}7\text{ \AA}$ ($\log K \approx 6$ for kaliumioner $\text{K}^+$ med ionisk diameter $2{,}66\text{ \AA}$) og anodisk urea-depolarisering (UOR ved $+0{,}37\text{ V}$, faradaisk virkningsgrad $89{,}2\,\%$), holdes cellespenningen låst under taket for parasittisk vannsplitting:
    $$V_{\text{cell}} \le 0{,}998\text{ V DC}$$
 
 ---

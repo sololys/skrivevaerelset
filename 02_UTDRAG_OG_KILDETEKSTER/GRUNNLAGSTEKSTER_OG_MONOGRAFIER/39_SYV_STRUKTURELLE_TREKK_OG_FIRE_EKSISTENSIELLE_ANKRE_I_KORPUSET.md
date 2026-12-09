@@ -81,7 +81,7 @@ Det kanskje aller mest slående når man leser **Bind X–XIV** i ett strekk, er
 * **Gravitasjon (Bind X)** skaper ikke baner; den *skjærer bort* Gödels tidsreiser med Moreau-clutchen.
 * **Involusjon (Bind XI)** skaper ikke sannhet; den *speiler* forslaget i luftslusen og kutter alt som lekker entropi før $t^*$.
 * **Faserommet (Bind XII)** krever ikke at banen går i ring; det *skjærer* banen med $\Sigma_k$ og sender alle forkastede drømmer til *Rommet for urealiserte liv* (Dør 19).
-* **Logikken (Bind XIII)** kan ikke krone seg selv ($\mathcal{F} \nvdash \mathrm{Con}(\mathcal{F})$); den *fryser* paradokset i en $4\pi$-spinnvirvel og venter ydmykt på mennesket utenfor maskinen.
+* **Logikken (Bind XIII)** kan ikke krone seg selv ($\mathcal{F} \nvdash \mathrm{Con}(\mathcal{F})$); den *fryser* paradokset i en $4\pi\text{-spinnvirvel}$ og venter ydmykt på mennesket utenfor maskinen.
 * **Vakuumet (Bind XIV)** dytter ikke Casimir-platene sammen med en positiv kraft; platene presses sammen med $P_C = -\pi^2\hbar c/(240a^4)$ fordi bølgene som var for store ($\lambda > 2a$), ble **subtrahert bort**.
 
 Som det står i prologen til Bind X: ***Non generatur, sed admittitur*** – virkeligheten genereres ikke; den *slippes inn*.

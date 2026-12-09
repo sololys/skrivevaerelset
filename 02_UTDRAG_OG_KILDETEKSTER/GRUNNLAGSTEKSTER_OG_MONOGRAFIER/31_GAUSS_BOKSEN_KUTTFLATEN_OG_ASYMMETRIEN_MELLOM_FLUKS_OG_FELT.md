@@ -43,7 +43,7 @@ Det betyr at hvis du *bare* kjenner den totale ladningen $Q$ på innsiden, finne
 
 Se nå på de **to måtene** teksten din viser at fysikken skjærer bort disse «vilkårlig kompliserte mønstrene» på:
 
-### A. Lederens Kuttflate (Den fysiske $0{,}00\text{ V}$-grensen)
+### A. Lederens Kuttflate (Den fysiske $0{,}00\text{ V}\text{-grensen}$)
 Når du har en elektrisk leder i likevekt, påtvinger metallet to knallharde fysiske grensebetingelser:
 1. **Inne i lederen er feltet dødt ($\mathbf{E}_{\text{innside}} = \mathbf{0}$):** Dette er det fysiske nullpunktet ($0{,}00\text{ V/m}$) – ingen indre støy overlever.
 2. **Langs overflaten er det tangentielle feltet null ($\mathbf{E}_{\parallel} = \mathbf{0}$):** Overflaten er en ekvipotensialflate ($\nabla \times \mathbf{E} = \mathbf{0}$). Alle skrå og virvlende komponenter som ville «gått inn og ut i kompliserte mønstre», er kortsluttet av metallet!
@@ -53,7 +53,7 @@ Når du nå legger en bitteliten **Gauss-boks** (en sylinder med grunnflate $\pi
 * Sideveggene av boksen (vinkelrett på overflaten) gir **null fluks** fordi $\mathbf{E}_{\parallel} = \mathbf{0}$.
 * Kun topplokket rett utenfor kuttflaten slipper fluks gjennom: $\Phi_E = \pi a^2 E_{\perp}$.
 
-Dermed faller hele det tre-dimensjonale integralet sammen til en ren $O(1)$-likhet på selve kuttflaten:
+Dermed faller hele det tre-dimensjonale integralet sammen til en ren $O(1)\text{-likhet}$ på selve kuttflaten:
 
 $$\pi a^2 E_{\perp} = \frac{\pi a^2 \sigma}{\varepsilon_0} \quad \Longrightarrow \quad \sigma = \varepsilon_0 E_{\perp}$$
 
@@ -93,4 +93,4 @@ Dette er en enormt viktig formel for koplingen mellom **Einstein/Poincaré** og 
 | **Volumet på innsiden ($V$) med $Q=0$** | Et lukket, reversibelt rom: feltlinjer kan svinge på innsiden, men netto fluks ut i verden er eksakt $0$. |
 | **Vilkårlige inn/ut-mønstre ($\nabla\times\mathbf{A}$)** | Ubeskåret støy i $\Phi$ når sideveggene ikke er låst av symmetri eller ekvipotensialkrav. |
 | **Lederens overflate ($\mathbf{E}_{\text{innside}}=\mathbf{0}, \mathbf{E}_\parallel=\mathbf{0}$)** | Den fysiske kuttflaten ($0{,}00\text{ V}$ jord på innsiden, null sidelekkasje). |
-| **Gauss-boksen ($\sigma = \varepsilon_0 E_\perp$)** | Den lokale $O(1)$-porten i $\mathcal{P}$ som isolerer nøyaktig hvor mye ladning/konsekvens som sitter på snittet. |
+| **Gauss-boksen ($\sigma = \varepsilon_0 E_\perp$)** | Den lokale $O(1)\text{-porten}$ i $\mathcal{P}$ som isolerer nøyaktig hvor mye ladning/konsekvens som sitter på snittet. |

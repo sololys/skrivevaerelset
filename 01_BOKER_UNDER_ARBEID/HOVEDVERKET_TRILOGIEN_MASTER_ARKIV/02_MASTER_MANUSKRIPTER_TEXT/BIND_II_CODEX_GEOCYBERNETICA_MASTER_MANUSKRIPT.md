@@ -326,7 +326,7 @@ When the geocybernetic intervention is complete, when the theoretical steering b
    The admissible domain $\mathcal{A}_{\text{geo}} \subset \mathbb{R}^n$ represents the viability kernel of the terrain (geomechanical stability, watershed preservation, thermal equilibrium). The system evolution satisfies:
    $$-\dot{x}(t) \in N_{\mathcal{A}_{\text{geo}}}(x(t))$$
    Trajectories that attempt to violate the normal cone are instantly swept back or shut down fail-closed.
-3. **The Irreversibility Boundary ($R$-Limit):**  
+3. **The Irreversibility Boundary ($R\text{-Limit}$):**  
    Let $g(x)$ define the material yield function of the geological layer:
    - $g(x) < 0$: Reversible domain ($D_0/D_1$). Simulations, sensor buffers, reversible phase memory ($F(F(s)) \equiv s$).
    - $g(x) = 0$: The lithic boundary. The point of no return.
@@ -508,7 +508,7 @@ The structural geometry of the projection operator $\Pi_K$ is formally realized 
 
 $$-dx_t \in N_{\mathcal{A}}(x_t) + \nabla H_{\text{int}}(x_t)dt$$
 
-sweeps the state trajectory along the boundary, where $N_{\mathcal{A}}(x_t)$ denotes the normal cone to $\mathcal{A}$ at $x_t$. Deterministic stability along this boundary requires that the internal energy landscape $H_{\text{int}}(x)$ exhibits $\mu$-strict convexity:
+sweeps the state trajectory along the boundary, where $N_{\mathcal{A}}(x_t)$ denotes the normal cone to $\mathcal{A}$ at $x_t$. Deterministic stability along this boundary requires that the internal energy landscape $H_{\text{int}}(x)$ exhibits $\mu\text{-strict}$ convexity:
 
 $$\nabla^2 H_{\text{int}}(x) \succeq \mu I, \quad \mu = \min(k_q, k_p, 2k_\lambda) > 0$$
 
@@ -668,8 +668,8 @@ Når kontrollteori løsrives fra jordskorpen og fysikkens treghet, inntreffer **
 
 ---
 
-### SØYLE II: REALISERING SOM RESTMENGDEN ETTER FYSISK ELIMINERING ($T_{KY}$-OPERATØREN)
-**$T_{KY}$-operatøren** (også kalt *kuttoperatøren* eller *den kinetiske realiseringsoperatoren*) utgjør det matematiske og kybernetiske fundamentet i verket. Den beskriver den uunngåelige prosessen der uendelig, vektløs beregning eller mulighet tvinges over i materiell og historisk konsekvens.
+### SØYLE II: REALISERING SOM RESTMENGDEN ETTER FYSISK ELIMINERING ($T_{KY}\text{-OPERAT}$ØREN)
+**$T_{KY}\text{-operat}$øren** (også kalt *kuttoperatøren* eller *den kinetiske realiseringsoperatoren*) utgjør det matematiske og kybernetiske fundamentet i verket. Den beskriver den uunngåelige prosessen der uendelig, vektløs beregning eller mulighet tvinges over i materiell og historisk konsekvens.
 
 Den kanoniske masterformelen for operatøren skrives som:
 $$\mathbf{T_{KY} = \Omega \circ \Pi_K \circ \Phi}$$
@@ -699,7 +699,7 @@ $$d_{t+1} = \Omega(\tilde{x}_{t+1}) \in \{\text{OPEN}, \text{HOLD}, \text{KILL}\
 $$x_{t+1} = \begin{cases} \tilde{x}_{t+1}, & \text{hvis } d_{t+1} = \text{OPEN} \\ x_t, & \text{hvis } d_{t+1} = \text{HOLD} \\ \bot, & \text{hvis } d_{t+1} = \text{KILL} \end{cases}$$
 
 #### 3. Ontologisk kjerne: Virkelighet som eliminering
-$T_{KY}$-operatøren etablerer en **negativ ontologi**: Systemet velger ikke aktive løsninger i tradisjonell forstand; det **eliminerer det ulovlige**. 
+$T_{KY}\text{-operat}$øren etablerer en **negativ ontologi**: Systemet velger ikke aktive løsninger i tradisjonell forstand; det **eliminerer det ulovlige**. 
 * **Aksiom:** **«Admissibility determines existence»** (Admissibilitet bestemmer eksistens).
 * **Eksistens** defineres ikke som det som kan beregnes av $\Phi$, men som *admitted persistence* — det som overlever eliminasjon under overgangsloven uten å bli drept. Virkeligheten er restmengden etter at gaten har fylt sin funksjon.
 
@@ -709,7 +709,7 @@ Mønsteret $T_{KY} = \Omega \circ \Pi_K \circ \Phi$ er isomorft på tvers av all
 │ — [ Blad skåret ut ved bokryggen ] —
 
 ### SØYLE III: DEN GALVANISKE SKRANKEN OG KONSEKVENSENS TREGHET
-Den galvaniske barrieren skiller beregningspotensial ($D_0/D_1$) fra irreversibel konsekvens ($D_2/D_3$). I silisiumet kan minne overskrives, pekere nullstilles og baner rulles tilbake med $O(1)$-kostnad. I jordskorpen etterlater enhver bevegelse et uomstøtelig termodynamisk arr. Porten forhindrer at maskinens vektløse panikk eller hyperaktive optimeringer overføres til fysiske motorer uten eksplisitt fysisk warrant.
+Den galvaniske barrieren skiller beregningspotensial ($D_0/D_1$) fra irreversibel konsekvens ($D_2/D_3$). I silisiumet kan minne overskrives, pekere nullstilles og baner rulles tilbake med $O(1)\text{-kostnad}$. I jordskorpen etterlater enhver bevegelse et uomstøtelig termodynamisk arr. Porten forhindrer at maskinens vektløse panikk eller hyperaktive optimeringer overføres til fysiske motorer uten eksplisitt fysisk warrant.
 
 ---
 

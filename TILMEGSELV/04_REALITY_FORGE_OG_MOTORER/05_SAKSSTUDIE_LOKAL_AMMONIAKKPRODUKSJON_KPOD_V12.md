@@ -99,7 +99,7 @@ def evaluate_door_18_19_gate(
 > * **Kjøtt, stål og sludd:** Når blikket begynner å gli over de partielle deriverte, åpner vi verksteddøren ut mot Skagerrak. Kjenn lukten av kald diesel og våt furunål; hør det tørre smellet av stålfjæra som holder kobberkontaktene fem millimeter fra hverandre ved $0{,}00\text{ V DC}$, eller se for deg spedbarnets brystkasse som hever seg en brøkdel av en millimeter under radaren i kuvøsen.  
 > * **Dom ved porten:** Hvis en differensialform ikke lar seg oversette til et trykk i en ventil, et løft i en brystkasse eller et fotfeste på frossen grus, har den ennå ikke forlatt kandidatrommet ($\Phi$).
 
-### 3.3 Dør 20: Golden Record (`door20_golden_record`), $KY_{v1}$-Tuppelen og Organene W1–W10
+### 3.3 Dør 20: Golden Record (`door20_golden_record`), $KY_{v1}\text{-Tuppelen}$ og Organene W1–W10
 
 Dør 20 sammenstiller realiseringskjeden i kjernetuppelen $KY_{v1} = (X, A_K, \Phi, \Pi_K, \Omega, T_K, W)$ med tilstandsgrammatikk $T_K = \{\circ \rightarrow \diamond \rightarrow \triangle \rightarrow \bullet\}$ og levedyktighetskjerne $\Gamma_K = \text{Viab}(A_K) = \{x_0 \in X \mid M^n(x_0) \in A_K, \forall n \ge 0\}$ over det triangulære skjeve produktet $S_{\text{tot}} = Y \times H$ ($\frac{\partial y_{t+1}}{\partial W_t} = 0$, jf. Kap. 2.9).
 
@@ -160,7 +160,7 @@ $$\Delta V_{\text{fuel, min}}(T) = \frac{\frac{C_0}{\text{AF}(r, T)} + \text{OPE
 
 ### 4.3 Nasjonalt Utrullingsveikart (2026–2031, L3 i `HOLD`)
 
-* **Fase 1 (År 1–2 / 2026–2027 — Pilotkvalifisering):** Etablering av kalibreringsanlegg i Spektralkammeret i Det fennoskandiske skjold ($-3\,400\text{ m}$ granittdybde, $9\,350\text{ m.w.e.}$ myonskjerming), $^{15}\text{N}_2/\text{NMR}$-våtlabvalidering og utrulling av de første $500$ pilotnodene (modellert payback ved måned 21 i 5-årsflåten, $\text{PV} = +5{,}813\text{ mrd. NOK}$).
+* **Fase 1 (År 1–2 / 2026–2027 — Pilotkvalifisering):** Etablering av kalibreringsanlegg i Spektralkammeret i Det fennoskandiske skjold ($-3\,400\text{ m}$ granittdybde, $9\,350\text{ m.w.e.}$ myonskjerming), $^{15}\text{N}_2/\text{NMR}\text{-v}$åtlabvalidering og utrulling av de første $500$ pilotnodene (modellert payback ved måned 21 i 5-årsflåten, $\text{PV} = +5{,}813\text{ mrd. NOK}$).
 * **Fase 2 (År 3–4 / 2028–2029 — Regional Skalering):** Skalering til $> 5\,000$ regionale landbruksknutepunkt med $20\text{ m}$ UWB geofence, Ancestry Handshake og RTDRA logistikkport ($\text{PV} = +11{,}524\text{ mrd. NOK}$ ved År 4; diskret 25-års break-even passert ved $T_{\text{min}} = 6{,}27\text{ år}$).
 * **Fase 3 (År 5 / 2030–2031 — Full Nasjonal Dekning):** Permanent eliminering av $257\,280\text{--}289\,440\text{ tCO}_2/\text{år}$ fra tungtransport og full datamessig og termodynamisk suverenitet ($\text{NPV} = +9{,}335\text{ mrd. NOK}, \text{BCR}_{\text{netto}} = 2{,}87, \text{BCR}_{\text{brutto}} = 1{,}96$).
 

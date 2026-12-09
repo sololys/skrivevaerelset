@@ -1,10 +1,10 @@
-# $\kappa_{27}$-Arkitekturen: L1-Kjøretid, Cook–Levin-Spatialisering, CNF-Derivasjon og E-TOR Tri-State-Topologi
+# $\kappa_{27}\text{-Arkitekturen}$: L1-Kjøretid, Cook–Levin-Spatialisering, CNF-Derivasjon og E-TOR Tri-State-Topologi
 
 ---
 
 ## Del I: Operasjonelt sammendrag — $\kappa_{27}$ L1-Kjøretid og Type-Tilstandsmaskin
 
-Referanseimplementasjonene i Rust og Python validerer $\kappa_{27}$-arkitekturen som en deterministisk, fail-closed tilstandsmaskin. L1-motoren håndhever det aksiomatiske skillet mellom generering og autorisasjon ved å tvinge ethvert tilstandspotensial gjennom projeksjonsoperatoren $\Pi_K$ før beslutningsporten $\Omega$ kan tillate projeksjon i den fysiske verdensmodellen. Implementasjonen viser at en bit ikke fødes som $1$; den forblir i en udefinert eller holografisk mellomtilstand ($\diamond$, $\square$, $\hexagon$) inntil den autoriseres mot et validert vitne.
+Referanseimplementasjonene i Rust og Python validerer $\kappa_{27}\text{-arkitekturen}$ som en deterministisk, fail-closed tilstandsmaskin. L1-motoren håndhever det aksiomatiske skillet mellom generering og autorisasjon ved å tvinge ethvert tilstandspotensial gjennom projeksjonsoperatoren $\Pi_K$ før beslutningsporten $\Omega$ kan tillate projeksjon i den fysiske verdensmodellen. Implementasjonen viser at en bit ikke fødes som $1$; den forblir i en udefinert eller holografisk mellomtilstand ($\diamond$, $\square$, $\hexagon$) inntil den autoriseres mot et validert vitne.
 
 ### Arkitektonisk mapping: Aksiomer mot L1-Kjøretid
 
@@ -43,7 +43,7 @@ Håndteringen av `GateStatus::Hold` i `KyEngine::step` forhindrer forurensing av
 
 ### Operasjonelt sammendrag
 
-Cook–Levin-teoremet spatialiserer tid ved å oversette en sekvensiell beregningshistorikk til et statisk, topologisk rutenett (et *tableau*). I $\kappa_{27}$-arkitekturen anvendes dette for å verifisere opprinnelse: Et objekt i `world_state` er matematisk ekvivalent med en boolsk formel som evaluerer til SANN ($1$). `WitnessLog` fungerer som det eksakte NP-vitnet (*satisfying assignment*) som fyller dette rutenettet. Uten et ubrutt, matematisk verifiserbart vitne for hele historikken, kan ikke representasjonen av objektet i `world_state` eksistere, fordi formelen da mangler autorisasjon for å folde seg ut som realisert tilstand.
+Cook–Levin-teoremet spatialiserer tid ved å oversette en sekvensiell beregningshistorikk til et statisk, topologisk rutenett (et *tableau*). I $\kappa_{27}\text{-arkitekturen}$ anvendes dette for å verifisere opprinnelse: Et objekt i `world_state` er matematisk ekvivalent med en boolsk formel som evaluerer til SANN ($1$). `WitnessLog` fungerer som det eksakte NP-vitnet (*satisfying assignment*) som fyller dette rutenettet. Uten et ubrutt, matematisk verifiserbart vitne for hele historikken, kan ikke representasjonen av objektet i `world_state` eksistere, fordi formelen da mangler autorisasjon for å folde seg ut som realisert tilstand.
 
 Dette formaliserer aksiomet: *Virkelighet genereres ikke lokalt; virkelighet innrømmes lokalt.*
 
@@ -157,29 +157,29 @@ CNF-topologien $\phi_{\square \to \hexagon}$ kan spatialiseres som et nettverk a
 * **Konjunksjon ($\land$):** Representerer de 7 klausul-blokkene koblet i **serie**. Strømmen for autorisasjonssignalet (som skal lade latch-kretsen for $\hexagon$) må passere gjennom *samtlige* 7 blokker.
 
 **Fail-Closed Gjennomføring:**
-Hvis $\Delta_K$ overskrider $\tau_K$, vil pinnen for $a$ falle til $0{,}00\text{ V}$. I blokk $C_2: (\neg v \lor a)$, vil $a$-reléet åpne. For at strømmen fremdeles skal passere $C_2$, kreves det at $\neg v$ (*Normally Closed*) fører strøm – noe som betyr at systemet tvinges til å opprettholde $0{,}00\text{ V}$ (avslått tilstand) for VIABILITY-output. Hvis systemet forsøker å tvinge $v = 1$ samtidig som $a = 0$, brytes kretsen.
+Hvis $\Delta_K$ overskrider $\tau_K$, vil pinnen for $a$ falle til $0{,}00\text{ V}$. I blokk $C_2: (\neg v \lor a)$, vil $a\text{-rel}$éet åpne. For at strømmen fremdeles skal passere $C_2$, kreves det at $\neg v$ (*Normally Closed*) fører strøm – noe som betyr at systemet tvinges til å opprettholde $0{,}00\text{ V}$ (avslått tilstand) for VIABILITY-output. Hvis systemet forsøker å tvinge $v = 1$ samtidig som $a = 0$, brytes kretsen.
 
 ---
 
-## Del IV: $\Omega$-Portens Fysiske Tri-State Topologi i E-TOR
+## Del IV: $\Omega\text{-Portens}$ Fysiske Tri-State Topologi i E-TOR
 
 ### Operasjonelt sammendrag
 
-$\Omega$-porten (*Gate Decision*) modelleres som en gjensidig utelukkende tri-state ruteringskrets i E-TOR-arkitekturen. Etter at $\phi_{\square \to \hexagon}$ har ladet VIABILITY-latchen med en drivspenning ($V_{\text{viability}}$), fungerer $\Omega$ ikke som en beregningsenhet, men som en sporveksler. Spenningen kan kun rutes til én av tre endestasjoner: Hovedbussen (`world_state`), en isolert kapasitiv sløyfe (`blueprints`), eller en $0{,}00\text{ V DC}$ nullleder (`KILL`).
+$\Omega\text{-porten}$ (*Gate Decision*) modelleres som en gjensidig utelukkende tri-state ruteringskrets i E-TOR-arkitekturen. Etter at $\phi_{\square \to \hexagon}$ har ladet VIABILITY-latchen med en drivspenning ($V_{\text{viability}}$), fungerer $\Omega$ ikke som en beregningsenhet, men som en sporveksler. Spenningen kan kun rutes til én av tre endestasjoner: Hovedbussen (`world_state`), en isolert kapasitiv sløyfe (`blueprints`), eller en $0{,}00\text{ V DC}$ nullleder (`KILL`).
 
 Parametere som *Value of Witness* ($\text{VoW}$) og Schrödinger-katt-vitnet ($W(x, C_{\text{cat}})$) representeres som kontrollreléer som avgjør hvilken bane $V_{\text{viability}}$ får lov til å ta.
 
 ### Fysisk Tri-State Topologi i E-TOR
 
-Spenningen $V_{\text{viability}}$ fungerer som strømkilde for $\Omega$-kretsen. Arkitekturen håndhever at $\text{AUTHORIZATION}$ krever lukking av brytere for at strømmen skal nå frem til utførelse.
+Spenningen $V_{\text{viability}}$ fungerer som strømkilde for $\Omega\text{-kretsen}$. Arkitekturen håndhever at $\text{AUTHORIZATION}$ krever lukking av brytere for at strømmen skal nå frem til utførelse.
 
-| $\Omega$-Vedtak | Ruting i E-TOR | Termodynamisk Konsekvens |
+| $\Omega\text{-Vedtak}$ | Ruting i E-TOR | Termodynamisk Konsekvens |
 | --- | --- | --- |
 | **OPEN** ($\odot$) | $V_{\text{viability}}$ kobles direkte til `WORLD_STATE_BUS`. Latch-signal for konsekvens aktiveres. | Realisering. Utfører arbeid (Projeksjon innrømmes i `world_state`). |
 | **HOLD** (Blueprint) | $V_{\text{viability}}$ rutes til en isolert relé-latch (SRAM/holografisk minne) koblet fra hovedbussen. | Statisk dissipasjon. Forbruker energi ($h$) kun for å opprettholde minnetilstanden uten å handle. |
 | **KILL** ($\bot$) | Drivspenningen rutes via en *Normally Closed* (NC) feilbane direkte til $0{,}00\text{ V DC}$ GND. | Tilstandsutslettelse. Kandidattilstanden avvises deterministisk. |
 
-### Logikk for $\Omega$-Porten
+### Logikk for $\Omega\text{-Porten}$
 
 La $v$ være VIABILITY-signalet. For å avgjøre portens ruting, introduseres tre eksterne kontrollpinner i E-TOR:
 
@@ -212,6 +212,6 @@ Dette realiseres med et XOR/NAND-oppsett der strømmen fra $v$ avledes til HOLD-
 
 ### Håndhevelse av «Sovereignty Invariant Theorem»
 
-$\Omega$-portens ruting håndhever at generatoren ($\Phi$) og type-sjekkeren ($\Pi_K$) fratas autonom autorisasjonsmakt ($0{,}00\,\%$). De kan kun produsere potensialet $V_{\text{viability}}$. Modellen *kan ikke* generere signalet for $w$ (Vitnet). Pinne $w$ er isolert fra generatorens beregningsbuss, og kan utelukkende drives av grensesnittet for *Level 01 Supreme Human Authority*.
+$\Omega\text{-portens}$ ruting håndhever at generatoren ($\Phi$) og type-sjekkeren ($\Pi_K$) fratas autonom autorisasjonsmakt ($0{,}00\,\%$). De kan kun produsere potensialet $V_{\text{viability}}$. Modellen *kan ikke* generere signalet for $w$ (Vitnet). Pinne $w$ er isolert fra generatorens beregningsbuss, og kan utelukkende drives av grensesnittet for *Level 01 Supreme Human Authority*.
 
 Siden $P_{\text{OPEN}}$ har $w$ som en seriell komponent, kan ikke motoren generere en $1$ på `WORLD_STATE_BUS` alene. Den kan kun bygge en HOLD-tilstand («blueprint») i påvente av menneskelig autorisasjon.

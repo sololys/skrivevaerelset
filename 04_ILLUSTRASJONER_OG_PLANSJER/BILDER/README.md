@@ -125,7 +125,7 @@ KANONISK IDENTIFIKASJON:
 30. **`30_reality_is_admitted_not_generated_master.jpg`** (og `reality_is_admitted.jpg`)
     * **Tittel:** The Promethean Delusion — Demarkasjonslinjen mellom $\mathcal{NP}$ og $\mathcal{P}$
     * **Konsept:** *«Virkeligheten genereres ikke. Den innrømmes.» — 0.00% maskinautonomi, fail-closed terskel og det biologiske vitnet.*
-    * **Motiv:** 16:9 filmatisk mesterverk i chiaroscuro. Til venstre: det vektløse, glødende cyan- og fiolettfargede $n$-dimensjonale polytopgitteret i uendelig matematisk stillstand ($\mathcal{NP}$). I sentrum: en monumental, frostdekket industriell titanport og konsekvensgate forankret direkte i svart kystbasalt. Til høyre: den nådeløse termodynamiske virkeligheten ($\mathcal{P}$) med frådende arktisk brenning, sjøsprøyt og kryogene nitrogen-tåkedunster, der det enslige biologiske vitnet i losfrakk står på grunnfjellet ved terskelen og bærer konsekvensen. (Alternativ giljotin-variant: `30_reality_is_admitted_variant_guillotine.jpg`).
+    * **Motiv:** 16:9 filmatisk mesterverk i chiaroscuro. Til venstre: det vektløse, glødende cyan- og fiolettfargede $n\text{-dimensjonale}$ polytopgitteret i uendelig matematisk stillstand ($\mathcal{NP}$). I sentrum: en monumental, frostdekket industriell titanport og konsekvensgate forankret direkte i svart kystbasalt. Til høyre: den nådeløse termodynamiske virkeligheten ($\mathcal{P}$) med frådende arktisk brenning, sjøsprøyt og kryogene nitrogen-tåkedunster, der det enslige biologiske vitnet i losfrakk står på grunnfjellet ved terskelen og bærer konsekvensen. (Alternativ giljotin-variant: `30_reality_is_admitted_variant_guillotine.jpg`).
     * **Bruk:** Hovedbilde og banner for manifestet/artikkelen *The Promethean Delusion: Why Reality is Admitted, Not Generated*, foredrag og publisering.
     * **Publisert lenke:** [LinkedIn Pulse Artikkel](https://www.linkedin.com/pulse/promethean-delusion-why-reality-admitted-generated-marius-torjusen-id1me/)
 
@@ -157,14 +157,14 @@ KANONISK IDENTIFIKASJON:
 
 40. **`40_the_non_expansive_gate_p_vs_np.jpg`** (og `the_non_expansive_gate_p_vs_np.jpg`)
     * **Tittel:** The Non-Expansive Gate: Computational Complexity as the Boundary Condition of Spacetime
-    * **Konsept:** *Ikke-ekspansiv projeksjon ($\|\Pi_K(x) - \Pi_K(y)\| \le \|x - y\|$) som metrisk horisont mellom ubegrenset $\mathcal{NP}$-faserom og kausal, fysisk realisering ($\mathcal{P}$).*
-    * **Motiv:** 16:9 vitenskapelig plansje på mørk skiferblå bunn. Venstre side viser et hvitt og cyan toroidalt $\mathcal{NP}$-faseromsgitter med komplekse trajektorier. I sentrum skjærer en gyllen, glødende vertikal grensehorisont (*Non-Expansive Gate*) alle divergerende baner og kontraherer dem på høyre side inn i én konsentrert, gyllen kausal verdenslinje i fysisk romtid.
+    * **Konsept:** *Ikke-ekspansiv projeksjon ($\|\Pi_K(x) - \Pi_K(y)\| \le \|x - y\|$) som metrisk horisont mellom ubegrenset $\mathcal{NP}\text{-faserom}$ og kausal, fysisk realisering ($\mathcal{P}$).*
+    * **Motiv:** 16:9 vitenskapelig plansje på mørk skiferblå bunn. Venstre side viser et hvitt og cyan toroidalt $\mathcal{NP}\text{-faseromsgitter}$ med komplekse trajektorier. I sentrum skjærer en gyllen, glødende vertikal grensehorisont (*Non-Expansive Gate*) alle divergerende baner og kontraherer dem på høyre side inn i én konsentrert, gyllen kausal verdenslinje i fysisk romtid.
     * **Bruk:** Hovedplansje for projeksjonsdynamikk, kompleksitetsgrenser og *The Non-Expansive Gate*.
 
 41. **`41_marius_arkitekten_kuttflaten_og_konsekvensporten.jpg`** (og `marius_portrett_kuttflaten_omega.jpg`, manipulert fra `marius_portrett.png`)
     * **Tittel:** Arkitekten mellom Kuttflaten, Punktet og Konsekvensporten ($\Omega$)
     * **Konsept:** *Syntese av forfatterportrettet (`marius_portrett.png`) og Hovedverkets kjernegeometri (`05_punkt_og_bane_kobolt_gul.jpg` & `06_kuttflaten_og_steinen_rod_kobolt.jpg`): $x_{t+1} = \Omega(\Pi_K(\Phi(x_t)))$.*
-    * **Motiv:** 3:4 redaksjonelt portrett av Marius Egerhei Torjusen med eksakt bevarte ansiktstrekk, blikk og mørk jakke fra originalportrettet, innrammet i et konstruktivistisk spenningsfelt av dyp koboltblå og vermilionrød kuttflate-geometri. I kuttflatene bryter blottlagt, mørk fennoskandisk granitt og anortositt-grunnfjell frem. Gyldne tekniske vektorer tegner opp banen og punktet, kausalløkken $x_{t+1} = \Omega(\Pi_K(\Phi(x_t)))$, $5.00\text{V DC}$-låsen og projeksjonskravet $\Delta_K \le 10^{-6}$.
+    * **Motiv:** 3:4 redaksjonelt portrett av Marius Egerhei Torjusen med eksakt bevarte ansiktstrekk, blikk og mørk jakke fra originalportrettet, innrammet i et konstruktivistisk spenningsfelt av dyp koboltblå og vermilionrød kuttflate-geometri. I kuttflatene bryter blottlagt, mørk fennoskandisk granitt og anortositt-grunnfjell frem. Gyldne tekniske vektorer tegner opp banen og punktet, kausalløkken $x_{t+1} = \Omega(\Pi_K(\Phi(x_t)))$, $5.00\text{V DC}\text{-l}$åsen og projeksjonskravet $\Delta_K \le 10^{-6}$.
     * **Bruk:** Kanonisk forfatterportrett for Hovedverket (Bind I–III), Reality Forge $\kappa_{27}$, omslagsflik og presse.
 
 ---

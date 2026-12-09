@@ -50,7 +50,7 @@ I skranken håndheves derfor den ikke-forhandlingsbare regelen:
 
 $$L < p + q - \gcd(p, q) \implies \Omega(\mathtt{S}_L) = \texttt{GATE :: HOLD}$$
 
-Ingen flerfrekvent bølge innvilges `OPEN` før den har passert $L^*$-terskelen uten fasekollisjon.
+Ingen flerfrekvent bølge innvilges `OPEN` før den har passert $L^*\text{-terskelen}$ uten fasekollisjon.
 
 ---
 
@@ -100,7 +100,7 @@ For at kognitive og cyber-fysiske sløyfer ikke skal rives i stykker av parametr
 3. **Borda–Carnot-tapet ved brå tverrsnittsutvidelse:** Når en strøm med tetthet $\rho$ tvinges gjennom en brå geometrisk ekspansjon fra hastighet $v_1$ til $v_2$ uten gradvis konisk tilpasning, går den kinetiske energidifferansen tapt til irreversibel virveldissipasjon:
    $$\Delta E_{\text{Borda}} = \frac{1}{2}\rho(v_1 - v_2)^2 > 0$$
    I prosess- og arbeidssløyfer forbyr dette umiddelbare kontekst- og regimehopp uten dempet overgangsrampe.
-4. **Klagemuren og Sorgens Termodynamikk ($\Omega_{\text{wall}}$):** Når et stort antall genererte $\mathcal{NP}$-kandidater ($\mathcal{NP}_{\text{lost}}$) kuttes bort av skranken, eller når en irreversibel fysisk feil har inntruffet, må restenergien absorberes uten å reflekteres tilbake som destruktiv oscillasjon i systemet:
+4. **Klagemuren og Sorgens Termodynamikk ($\Omega_{\text{wall}}$):** Når et stort antall genererte $\mathcal{NP}\text{-kandidater}$ ($\mathcal{NP}_{\text{lost}}$) kuttes bort av skranken, eller når en irreversibel fysisk feil har inntruffet, må restenergien absorberes uten å reflekteres tilbake som destruktiv oscillasjon i systemet:
    $$\Omega_{\text{wall}}(\bot) = \mathrm{ABSORB}(Q_{\text{diss}}), \qquad Q_{\text{diss}} \ge k_B T \ln\bigl|\mathcal{NP}_{\text{lost}}\bigr|$$
 
 ---
@@ -129,7 +129,7 @@ For å håndheve isotropi på $H = [h_1, \dots, h_N] \in \mathbb{R}^{N \times D}
 
 $$\mathcal{L}_{\text{iso}}(H) = \frac{1}{D}\sum_{j=1}^{\min(N,D)} (\sigma_j - 1)^2 + \frac{\max(0,\, D - N)}{D}$$
 
-Der klassiske $\log\sigma$-tap divergerer som $-1/\sigma \to -\infty$ når en dimensjon kollapser ($\sigma \to 0$), gir Bures–Wasserstein-prioren en endelig, velkondisjonert gjenopprettende kraft:
+Der klassiske $\log\sigma\text{-tap}$ divergerer som $-1/\sigma \to -\infty$ når en dimensjon kollapser ($\sigma \to 0$), gir Bures–Wasserstein-prioren en endelig, velkondisjonert gjenopprettende kraft:
 
 $$\left.\frac{\partial}{\partial \sigma_j}(\sigma_j - 1)^2\right|_{\sigma_j \to 0} = 2(\sigma_j - 1) \longrightarrow -2$$
 
@@ -141,7 +141,7 @@ $$\hat{s}_{t+1} = s_t + \Delta t\Bigl[\bigl(J - R_\theta(c_t)\bigr)\nabla_s H_\t
 der:
 * $J = \begin{pmatrix} 0 & I_{r/2} \\ -I_{r/2} & 0 \end{pmatrix} = -J^\top$ er den kanoniske symplektiske strukturen ($z^\top J z = 0$, konservativ energiflyt),
 * $R_\theta(c_t) = L_\theta(c_t)L_\theta(c_t)^\top \succeq 0$ (lav-rang faktor $L_\theta \in \mathbb{R}^{r \times m}$) garanterer ikke-negativ dissipasjon $\nabla_s H^\top R_\theta \nabla_s H = \|L_\theta^\top \nabla_s H\|_2^2 \ge 0$ i samsvar med termodynamikkens andre hovedsetning,
-* $H_\theta(s_t, v_t) = \frac{1}{2}\|v_t\|_2^2 + U_\theta(s_t) \ge 0$ er den separerte Hamilton-energien med $\mathrm{softplus}$-utgang på potensialet $U_\theta(s_t)$,
+* $H_\theta(s_t, v_t) = \frac{1}{2}\|v_t\|_2^2 + U_\theta(s_t) \ge 0$ er den separerte Hamilton-energien med $\mathrm{softplus}\text{-utgang}$ på potensialet $U_\theta(s_t)$,
 * $G_\theta(c_t) \in \mathrm{St}(r, d_a) = \{G \in \mathbb{R}^{r \times d_a} \mid G^\top G = I_{d_a}\}$ er inngangsporten, holdt eksakt ortonormal på **Stiefel-manifolden** via QR-retraksjon $G = Q\,\mathrm{diag}(\mathrm{sign}(\mathrm{diag}(R_{\text{QR}})))$.
 
 ### 5.4 Port-Inverse Consistency (`PIC`) og eksakt feil-revekting

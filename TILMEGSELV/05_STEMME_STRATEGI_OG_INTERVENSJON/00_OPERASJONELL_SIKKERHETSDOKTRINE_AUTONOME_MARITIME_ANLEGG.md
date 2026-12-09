@@ -19,13 +19,13 @@ DOKUMENTSTATUS & KANONISK METADATA:
 
 ## 1. Operasjonell Ramme og Bevisstatus
 
-Denne sikkerhetsdoktrinen styrer risikohåndtering og feilsikker tilstandskontroll i autonome og maritime anlegg underlagt $\mathcal{R} = (\Phi, \Pi_K, \Omega, W)$. Alle prospektive $\text{L3}$-utplasseringer — herunder dypvannsnoden `SPEC-250` ($500\text{ m}$ dyp i Skagerrak) og prosessnodene `K-POD`/`P-POD`/`T-POD` — fastholdes i disiplinert `HOLD` ($0{,}00\text{ V DC}$) inntil hyperbarisk trykkammer-, HIL- og myndighetssertifisering (DNV / DSA / SFI NORCICS) foreligger. Enhver maskinell komponent har $0{,}00\,\%$ autonom juridisk myndighet under **Level 01 Supreme Human Authority**.
+Denne sikkerhetsdoktrinen styrer risikohåndtering og feilsikker tilstandskontroll i autonome og maritime anlegg underlagt $\mathcal{R} = (\Phi, \Pi_K, \Omega, W)$. Alle prospektive $\text{L3}\text{-utplasseringer}$ — herunder dypvannsnoden `SPEC-250` ($500\text{ m}$ dyp i Skagerrak) og prosessnodene `K-POD`/`P-POD`/`T-POD` — fastholdes i disiplinert `HOLD` ($0{,}00\text{ V DC}$) inntil hyperbarisk trykkammer-, HIL- og myndighetssertifisering (DNV / DSA / SFI NORCICS) foreligger. Enhver maskinell komponent har $0{,}00\,\%$ autonom juridisk myndighet under **Level 01 Supreme Human Authority**.
 
 ---
 
 ## 2. Eliminering av «Ghost Wins» gjennom KY-Nash Moreau-Logikk
 
-I konvensjonell nytteoptimalisering i $\mathcal{NP}$-rommet maksimerer autonome agenter en målfunksjon ($\max U_i$) uten harde fysiske levedyktighetsgrenser ($\text{Viab}$), hvilket frembringer destruktive «spøkelsesseire» (*Ghost Wins*) i materien ($\mathcal{P}$-rommet) (jf. **Kap. 2.6**).
+I konvensjonell nytteoptimalisering i $\mathcal{NP}\text{-rommet}$ maksimerer autonome agenter en målfunksjon ($\max U_i$) uten harde fysiske levedyktighetsgrenser ($\text{Viab}$), hvilket frembringer destruktive «spøkelsesseire» (*Ghost Wins*) i materien ($\mathcal{P}\text{-rommet}$) (jf. **Kap. 2.6**).
 
 Doktrinen erstatter fri nyttemaksimering med **KY-Nash Moreau-håndhevelse** og **minuskatalyse** (systematisk subtraksjon av ulovlige frihetsgrader før eksekvering). Tilstandsrommet låses til det kompakte domenet $K \subset \mathbb{R}^n$, der utviklingen langs randen $\partial K$ må tilfredsstille Nagumos tangentkjeglebetingelse under Skorokhod-refleksjon:
 

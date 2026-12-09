@@ -6,7 +6,7 @@ $$\boxed{\text{L0.I (Naturlovene: 1766–1998)} \;\oplus\; \text{L0.II (Håndver
 
 ---
 
-### I. VITENSKAPSHISTORIENS SEKSFOLDIGE $\text{L0}$-GRUNNFJELL (1766–1998, $\gamma_{\text{L0,I}}^*$)
+### I. VITENSKAPSHISTORIENS SEKSFOLDIGE $\text{L0}\text{-GRUNNFJELL}$ (1766–1998, $\gamma_{\text{L0,I}}^*$)
 
 Naturen forhandler ikke om sine egne grensebetingelser, og det som står tilbake når menneskeverkets egne navn og stillaser plukkes ned, er et grunnfjell av motstand som ingen regnekraft kan oppheve. Når vi går fra dampmaskinens sylinder i 1824 til logikkportens silisium i 1961, ser vi at informasjon aldri har vært en frittflytende sky over materien, men et strengt bokholderi i det fysiske faserommet. Sadi Carnot innså at intet arbeid kan utvinnes fra varme uten et fall mellom to temperaturer, og at enhver virkelig syklus etterlater seg et ugjenkallelig tap til omgivelsene. Hundre og trettisyv år senere bandt Rolf Landauer denne termodynamiske loven direkte til selve tankeprosessen ved å vise at grensen ikke går mellom regning og fysikk, men mellom det vendbare og det uigjenkallelige. Så lenge en operasjon er bijektiv – slik at hver utgangstilstand peker entydig tilbake på én eneste forhistorie – kan logikken i prinsippet gli friksjonsfritt frem og tilbake uten å avgi energi. Prisen forfaller i det nøyaktige øyeblikket to mulige fortider tvinges sammen til én nåtid. Å slette ett enkelt valg, å nullstille et register eller å kaste vrak på en mulighet, betyr å halvere tilstandsrommet som bærer informasjonen; og fordi universets samlede faseromsvolum etter Liouvilles teorem ikke kan tilintetgjøres, må denne innstrammingen lekke ut i det mikroskopiske dypet som uordnet molekylær bevegelse. Hver eneste bit som glemmes for godt, avkrever omgivelsene en kontant betaling på minst $\Delta Q \ge k_B T \ln 2$ i faktisk varme. Muligheten er bare vektløs så lenge alle utveier holdes åpne, men i samme stund en beslutning låses og sporene bak den viskes ut, stiger temperaturen i verden.
 
@@ -60,7 +60,7 @@ Til slutt, når energien er betalt i varme, vinkelen rettet inn uten gjenskinn, 
 * **Nedstrøms fuge (`-> Flis 00` Portal-Heksaden):**
   > **`[ FUGE L0 -> 00 ]`** *Oppå dette trefoldige grunnfjellet – der ligningen og høvelbenken hviler i samme kløvretning uten en eneste synlig krittstrek – reises de seks inngangsportalene i verkstedet.*
 
-| $\text{L0}$-Søyle | Historiske Primærkilder | Eksakt $\text{L0}$-Lov / Invariant | Korresponderende Fliser i Mosaikken |
+| $\text{L0}\text{-S}$øyle | Historiske Primærkilder | Eksakt $\text{L0}\text{-Lov}$ / Invariant | Korresponderende Fliser i Mosaikken |
 | :---: | :--- | :--- | :--- |
 | **`L0.I`** | **Carnot (1824), Liouville (1838) & Landauer (1961)** | Faseromsbevaring og irreversibel slettingsvarme $\Delta Q \ge k_B T \ln 2$ | `Portal I, IV, V, VI` · `Flis 01, 02, 03` · `Hylle 15, 52` |
 | **`L0.II`** | **Brewster (1815) & Maxwell (1865)** | Vakuumimpedans $Z_0 = \sqrt{\mu_0/\varepsilon_0} \approx 376{,}73\,\Omega$, $c = 1/\sqrt{\varepsilon_0\mu_0}$ ($66{,}71\text{ ns} / 20\text{ m}$) og $\tan\theta_B = n_2/n_1$ | `Portal I, IV, VI` · `Flis 05, 08` · [`Hylle 28, 43`](28_MAXWELL_FELTET_UTGRAVINGEN_AV_LYS_VAKUUM_OG_DEMONENS_LUKE.md) |

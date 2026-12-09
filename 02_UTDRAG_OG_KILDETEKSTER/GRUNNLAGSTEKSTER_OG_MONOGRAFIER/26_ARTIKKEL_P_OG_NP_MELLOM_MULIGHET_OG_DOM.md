@@ -31,7 +31,7 @@ De tok en beregningsprosess som utfolder seg i *tid* ($t = 0, 1, \dots, T$), og 
 
 Det avgjørende ved Cook–Levin-konstruksjonen er asymmetrien mellom de to sidene av rutenettet:
 * **Å lete blinde veier gjennom mulighetsrommet** skalerer eksponentielt ($2^N$) med antall frihetsgrader.
-* **Å kontrollere om et fremlagt rutenett $\mathcal{T}$ faktisk følger reglene**, krever bare at en lokal portvakt ($\Pi_K$) sjekker hvert lokale $2 \times 3$-vindu fra start til slutt:
+* **Å kontrollere om et fremlagt rutenett $\mathcal{T}$ faktisk følger reglene**, krever bare at en lokal portvakt ($\Pi_K$) sjekker hvert lokale $2 \times 3\text{-vindu}$ fra start til slutt:
 
 $$\phi_{\text{valid}}(\mathcal{T}) = \phi_{\text{init}} \;\land\; \left(\bigwedge_{t=0}^{T-1} \phi_{\text{step}}(x_t, x_{t+1})\right) \;\land\; \phi_{\text{goal}}$$
 
@@ -55,13 +55,13 @@ Når vi skriver ned kvantemekanikkens grunnligninger, bruker vi det samme flate 
    * **Gamows barriere ($E < V_0$):** En evanescent `HOLD`-tilstand ($\psi \sim e^{-\kappa x}$) inne i et klassisk forbudt område.
    * **Einsteins kvante ($E = h\nu$):** Den diskrete terskelen som må krysses før en kontinuerlig bølgeamplitude kan forpliktes til en lokal, irreversibel hendelse i en detektor.
 
-På **CERN** er dette skillet ikke filosofi, men konkret maskinvare: I Large Hadron Collider (LHC) produseres rundt 40 millioner kollisjoner i sekundet – et enormt, høyfrekvent mulighetsrom. For at lagringssystemene ikke skal bryte sammen, sitter en hardkodet **Level-1 Hardware Trigger** som en polynomisk $O(1)$-portvakt. Den verifiserer energiterskler og bevaringssymmetrier på mikrosekunder, kaster $99{,}9\,\%$ av støyen til jord, og slipper kun bevitnede hendelser gjennom til permanent lagring.
+På **CERN** er dette skillet ikke filosofi, men konkret maskinvare: I Large Hadron Collider (LHC) produseres rundt 40 millioner kollisjoner i sekundet – et enormt, høyfrekvent mulighetsrom. For at lagringssystemene ikke skal bryte sammen, sitter en hardkodet **Level-1 Hardware Trigger** som en polynomisk $O(1)\text{-portvakt}$. Den verifiserer energiterskler og bevaringssymmetrier på mikrosekunder, kaster $99{,}9\,\%$ av støyen til jord, og slipper kun bevitnede hendelser gjennom til permanent lagring.
 
 ---
 
 ## 4. Den termodynamiske prisen: Landauer-skatten ved porten
 
-Hvorfor kan ikke et fysisk eller biologisk system bare la alle mulige grener i $\mathcal{NP}$-rommet leve videre?
+Hvorfor kan ikke et fysisk eller biologisk system bare la alle mulige grener i $\mathcal{NP}\text{-rommet}$ leve videre?
 
 Informasjon er en fysisk entitet, og eksistens krever et oppgjør.
 

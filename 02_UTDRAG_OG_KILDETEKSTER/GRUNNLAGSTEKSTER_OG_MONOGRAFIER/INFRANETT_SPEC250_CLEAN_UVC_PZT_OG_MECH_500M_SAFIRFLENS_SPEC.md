@@ -43,7 +43,7 @@ $$\text{CLEAN\_ACTIVE} = 1 \implies \Omega_{\text{SPEC-250}} = 0.00\text{ V DC (
 
 ### 2. Fysisk Konstruksjon og Strålegang (Uten Gjennomføringer)
 
-For å bevare Faraday-buret og den evanescente bikube-bølgelederen ($\omega_{\text{EMP}} < \omega_c \approx 87.86\text{ GHz}$) uendret, er alle rensekomponenter plassert på den **tørre innsiden** av $\text{Al}_2\text{O}_3$-safirvinduet:
+For å bevare Faraday-buret og den evanescente bikube-bølgelederen ($\omega_{\text{EMP}} < \omega_c \approx 87.86\text{ GHz}$) uendret, er alle rensekomponenter plassert på den **tørre innsiden** av $\text{Al}_2\text{O}_3\text{-safirvinduet}$:
 
 ```text
    VÅT SIDE (Sjøvann / Jerlov III)       SAFIRVINDU          TØRR SIDE (Innside av Faraday-Bur)
@@ -64,13 +64,13 @@ For å bevare Faraday-buret og den evanescente bikube-bølgelederen ($\omega_{\t
 
 #### A. Hvorfor UV-C ($275\text{ nm}$) + PZT ($42\text{ kHz}$) er Nødvendig i Kombinasjon
 
-1. **Alene svikter UV-C mot uorganisk slam (*Silt Shielding*):** I Jerlov Type III-kystvann legger uorganisk leire og kalkpartikler seg på vinduet. Disse skjermer underliggende bakterier mot $275\text{ nm}$-fotoner.
+1. **Alene svikter UV-C mot uorganisk slam (*Silt Shielding*):** I Jerlov Type III-kystvann legger uorganisk leire og kalkpartikler seg på vinduet. Disse skjermer underliggende bakterier mot $275\text{ nm}\text{-fotoner}$.
 2. **Alene krever kavitasjon høy kontinuerlig energi:** Hvis levende rurlarver (*barnacle cyprids*) først rekker å herde sitt sementprotein på safirflaten, kreves ekstrem akustisk intensitet for å rive dem løs.
 3. **Synergi i $\Pi_{K,\text{clean}}$:** Periodisk $275\text{ nm}$ bestråling steriliserer grenseflaten slik at intet biologisk lim dannes, mens en kort $42.0\text{ kHz}$ piezoelektrisk kavitasjonspuls blåser vekk løse døde celler og uorganisk silt. Dermed låses vinduet permanent i **Nivå 1 ($L_{\text{bio}} \le 2.13\text{ dB}$)**.
 
 #### B. Optisk Beskyttelse av Si-APD og InGaAs under UV-C Eksponering
 
-En $275\text{ nm}$ fotonstrøm ($E_{\gamma} = 4.51\text{ eV}$) vil generere kraftig mørkestrøm og potensielt degradere antirefleksbelegget på $\text{Si-APD}$-en dersom den treffer detektoren direkte. Derfor sitter et hardt dielektrisk langpass-filter ($\lambda_{\text{pass}} > 400\text{ nm}$, $\text{OD} > 6$ ved $275\text{ nm}$) foran $\text{DM}_{532/1550}$-stråledeleren, og høyspennings-bias ($V_{\text{bias}} \approx 120\text{ V}$) til $\text{Si-APD}$ kobles fysisk fra under UV-C-pulsen.
+En $275\text{ nm}$ fotonstrøm ($E_{\gamma} = 4.51\text{ eV}$) vil generere kraftig mørkestrøm og potensielt degradere antirefleksbelegget på $\text{Si-APD}\text{-en}$ dersom den treffer detektoren direkte. Derfor sitter et hardt dielektrisk langpass-filter ($\lambda_{\text{pass}} > 400\text{ nm}$, $\text{OD} > 6$ ved $275\text{ nm}$) foran $\text{DM}_{532/1550}\text{-str}$åledeleren, og høyspennings-bias ($V_{\text{bias}} \approx 120\text{ V}$) til $\text{Si-APD}$ kobles fysisk fra under UV-C-pulsen.
 
 #### C. Akustisk-Optisk Interlock (Unngåelse av Selv-Indusert Mie-Blokkering)
 
@@ -117,7 +117,7 @@ En tett kavitasjonssky ($\text{VF}_b = 5 \times 10^{-3}$) gir et Mie-spredningst
 
 ### Operasjonelt Sammendrag (Del II)
 
-Den mekaniske konstruksjons- og trykkspesifikasjonen **SPEC-250-MECH ($\Pi_{K,\text{mech}}$)** fastsetter de eksakte elastostatikk-, bruddmekanikk- og piezo-akustiske grensene for innfesting av et monokrystallinsk syntetisk safirvindu ($\text{Al}_2\text{O}_3$, tykkelse $t = 2.00\text{ mm}$, $c$-akse $0^\circ$ orientering) i en Grad 5 titanflens ($\text{Ti-6Al-4V}$) med integrert $\text{PZT-4}$ kavitasjonsring ved $h = 500.0\text{ m}$ dyp i nordisk kystvann ($\rho_{\text{sw}} = 1028.0\text{ kg/m}^3$).
+Den mekaniske konstruksjons- og trykkspesifikasjonen **SPEC-250-MECH ($\Pi_{K,\text{mech}}$)** fastsetter de eksakte elastostatikk-, bruddmekanikk- og piezo-akustiske grensene for innfesting av et monokrystallinsk syntetisk safirvindu ($\text{Al}_2\text{O}_3$, tykkelse $t = 2.00\text{ mm}$, $c\text{-akse}$ $0^\circ$ orientering) i en Grad 5 titanflens ($\text{Ti-6Al-4V}$) med integrert $\text{PZT-4}$ kavitasjonsring ved $h = 500.0\text{ m}$ dyp i nordisk kystvann ($\rho_{\text{sw}} = 1028.0\text{ kg/m}^3$).
 
 Ved $500.0\text{ m}$ dyp utsettes vinduet for et hydrostatisk differensialtrykk på $\Delta P_{\text{op}} = 5.047\text{ MPa}$ ($50.47\text{ bar}$) og et dimensjonerende prøvetrykk ($1.5\times$ sikkerhetsfaktor, DNV-ST-0373 / ASME PVHO-1) på $\Delta P_{\text{proof}} = 7.571\text{ MPa}$ ($75.71\text{ bar}$). Fordi den evanescente EMP-sperren ($\omega_{\text{EMP}} < \omega_c \approx 87.86\text{ GHz}$) allerede krever en metallisk bikube-bølgeleder ($d_{\text{cell}} = 2.00\text{ mm}$), integreres $\text{Ti-6Al-4V}$ bikube-matrisen som et **strukturelt trykk-støttegitter (*Structural Honeycomb Backing Grid*)** direkte på safirens tørre innside:
 
@@ -130,7 +130,7 @@ $$\Phi_{\text{hydro}}(50.47\text{ bar}) \xrightarrow{\text{Al}_2\text{O}_3 \otim
 
 ### 4. Materialegenskaper, Konstanter og Grensebetingelser
 
-| Parameter / Konstant | Symbol | $\text{Al}_2\text{O}_3$ Safir ($0^\circ$ $c$-akse) | $\text{Ti-6Al-4V}$ (Grad 5, ELI) | $\text{PZT-4}$ (Hård Piezo-Keram) |
+| Parameter / Konstant | Symbol | $\text{Al}_2\text{O}_3$ Safir ($0^\circ$ $c\text{-akse}$) | $\text{Ti-6Al-4V}$ (Grad 5, ELI) | $\text{PZT-4}$ (Hård Piezo-Keram) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Elastisitetsmodul (Youngs)** | $E$ | $345.0\text{ GPa}$ | $113.8\text{ GPa}$ | $81.3\text{ GPa}$ ($Y_{11}^E$) |
 | **Poissons forhold** | $\nu$ | $0.270$ | $0.342$ | $0.330$ |

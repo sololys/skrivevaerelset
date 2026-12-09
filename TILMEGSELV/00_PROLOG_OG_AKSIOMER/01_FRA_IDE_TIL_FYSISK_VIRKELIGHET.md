@@ -65,7 +65,7 @@ Samspillet, funksjonene og eksemplene for de fire rollene er oppstilt i tabellen
 | Rolle | Symbol | Funksjon i systemet | Teknisk og fysisk ekvivalent |
 | :--- | :--- | :--- | :--- |
 | **Kandidat** | $\Phi$ | Genererer forslag, hypoteser og muligheter i minnet uten fysisk forpliktelse. | Vektløs bølge, simulert bane i minnet eller uforpliktende kildekode. |
-| **Skranke** | $\Pi_K$ | Fungerer som et nådeløst filter/domstol som sjekker fysiske, matematiske og levedyktige skranker. | $2{,}7\,\text{Å}$-selektivitetsfilter ($\text{KcsA}$/`18-Crown-6`), Alexandrov-kausalgrense ($\tau_{\text{ToF}} \le 133{,}425\text{ ns}$). |
+| **Skranke** | $\Pi_K$ | Fungerer som et nådeløst filter/domstol som sjekker fysiske, matematiske og levedyktige skranker. | $2{,}7\,\text{Å}\text{-selektivitetsfilter}$ ($\text{KcsA}$/`18-Crown-6`), Alexandrov-kausalgrense ($\tau_{\text{ToF}} \le 133{,}425\text{ ns}$). |
 | **Vedtak** | $\Omega$ | Utfører den faktiske fysiske endringen dersom overgangen autoriseres ($5{,}00\text{ V DC}$). | Påtrykt $5{,}00\text{ V DC}$ drivspenning til et relé, en Super Duplex 2507-ventil eller en aktuator. |
 | **Vitne** | $W$ | Registrerer og forsegler hendelsen uavhengig i en etterprøvbar, append-only logg. | Append-only SHA-256-hashkjede med `os.fsync()` (`L1`), samt prospektivt fysisk WORM-silisium / anti-fuse (`L2/L3` i `HOLD`). |
 

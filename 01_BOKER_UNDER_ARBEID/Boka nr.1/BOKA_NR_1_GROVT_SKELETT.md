@@ -181,7 +181,7 @@ Inter kommer med blikket som ser stjernene; Infra kommer med sålen som kjenner 
 ### 6.3 Det Kvantemekaniske Vitnemålet (4-Faktors Kvantelås)
 Ingen ammoniakk forlater reaktoren uten at dens kjernefysiske spinn beviser opphavet:
 * Reaktoren fôres med isotopmerket $^{15}\text{N}_2$ ($I = 1/2$).
-* Syntetisert $^{15}\text{NH}_4^+$ gir en sylskarp **dublett** i $^1\text{H}$-NMR med koblingskonstant **$^1J = 73{,}2\text{ Hz}$**.
+* Syntetisert $^{15}\text{NH}_4^+$ gir en sylskarp **dublett** i $^1\text{H}\text{-NMR}$ med koblingskonstant **$^1J = 73{,}2\text{ Hz}$**.
 * Hvis sensoren fanger en $1:1:1$ triplett ($52{,}0\text{ Hz}$ fra naturlig $^{14}\text{N}$), settes systemet umiddelbart i **`HOLD / INVALID`**. Bakgrunnsforurensning aksepteres ikke.
 
 **Vernet mot Zero-Day Forfalskning:**  

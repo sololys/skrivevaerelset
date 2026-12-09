@@ -81,7 +81,7 @@ Når man isolerer stabilitet via Hills ligning og sporet $\Delta = \mathrm{Tr}(\
 
 ---
 
-## 5. Konklusjon: Hills ligning som den ultimate $\mathcal{P}$-isolatoren
+## 5. Konklusjon: Hills ligning som den ultimate $\mathcal{P}\text{-isolatoren}$
 
 Hills ligning viser i ren matematikk hvordan **ekskavering og egenskapsisolering** fungerer:
 * Du trenger **ikke** å simulere en partikkel til tidens ende.

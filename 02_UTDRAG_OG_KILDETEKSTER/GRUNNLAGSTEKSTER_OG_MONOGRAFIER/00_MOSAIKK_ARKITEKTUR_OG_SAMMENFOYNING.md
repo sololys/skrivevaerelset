@@ -10,7 +10,7 @@ $$\boxed{\text{Råtekst } (\Phi) \xrightarrow{\text{Tilskjæring } (\Pi_K)} \tex
 
 ---
 
-### SAMMENFØYD MOSAIKK ($\text{L0}$-GRUNNFJELLET `00-L0` + PORTAL-HEKSADEN `00` + FLIS `01`–`13`)
+### SAMMENFØYD MOSAIKK ($\text{L0}\text{-GRUNNFJELLET}$ `00-L0` + PORTAL-HEKSADEN `00` + FLIS `01`–`13`)
 
 #### 00.L0 Grunnfjellet: Naturlovene (1766–1998) og Håndverkets Realiseringsgrammatikk ([`00_L0_GRUNNFJELLET_NATURLOVENE_FOER_VERKSTEDET.md`](00_L0_GRUNNFJELLET_NATURLOVENE_FOER_VERKSTEDET.md))
 
@@ -124,7 +124,7 @@ Så lenge tilstanden befinner seg foran irreversibilitetsranden $g(x) < 0$, veie
 
 ##### 0.VI KreativSystems.1: Sveisesømmen ved Vinga, Sven Wingquists kulelager i Göta älv og vakuumimpedansen på $376{,}73\,\Omega$
 
-Virkelighet genereres ikke; den innrømmes adgang. En sveisesøm i et skipsskrog lar seg ikke overtale av ønsketenkning når brottsjøen treffer utenfor Vinga, og det elektriske feltet stanser ved lysets hastighet og vakuumimpedansen $Z_0 = 376{,}73\,\Omega$ uavhengig av hvilke hastigheter modellen tillater på papiret. Likevel bygges moderne styringskjeder uten fysiske bremser: friksjonen fjernes, kritiske sløyfer legges ut til fremmede skyservere, og positiv tilbakekobling $\alpha > 0$ slippes løs uten en eneste $0{,}00\,\text{V DC}$-sluse. Biologiske nevroner skyr uforutsigbar hvit støy av ren selvoppholdelsesdrift, mens uhemmede digitale arkitekturer produserer den som drivstoff. Mellom det rå mulighetsrommet og den fysiske verden må det derfor trekkes en ubrytelig grense der enhver kandidat tvinges til å overleve overgangen fra forslag til konsekvens.
+Virkelighet genereres ikke; den innrømmes adgang. En sveisesøm i et skipsskrog lar seg ikke overtale av ønsketenkning når brottsjøen treffer utenfor Vinga, og det elektriske feltet stanser ved lysets hastighet og vakuumimpedansen $Z_0 = 376{,}73\,\Omega$ uavhengig av hvilke hastigheter modellen tillater på papiret. Likevel bygges moderne styringskjeder uten fysiske bremser: friksjonen fjernes, kritiske sløyfer legges ut til fremmede skyservere, og positiv tilbakekobling $\alpha > 0$ slippes løs uten en eneste $0{,}00\,\text{V DC}\text{-sluse}$. Biologiske nevroner skyr uforutsigbar hvit støy av ren selvoppholdelsesdrift, mens uhemmede digitale arkitekturer produserer den som drivstoff. Mellom det rå mulighetsrommet og den fysiske verden må det derfor trekkes en ubrytelig grense der enhver kandidat tvinges til å overleve overgangen fra forslag til konsekvens.
 
 Det skapende arbeidet begynner før beviset ved å forme rå uro og friksjon til et navngitt kandidatpunkt $p_{\text{art}}$ i mulighetsrommet $\text{NP\_COSMOS}$, mens språket bygger rommets lesbare vegger og trekker uformede mål frem som søkbare koordinater. Leken utforsker dette feltet som en ren søkeoperator $J(p) = \{\gamma_1, \dots, \gamma_n\}$ uten falsk konsekvensautoritet; den prøver kanter, reverserer grep og kartlegger blindveier på jakt etter en konstruerbar bane $\gamma : [0,1] \to \hat{M}$ i $\text{P\_COSMOS}$. I sjeldne, ko-generative forløp oppstår endepunkt og vei i nøyaktig samme bevegelse, slik at $p(e) = \gamma_e(1)$ og målet viser seg som selve arret reisen etterlater i rommet. Denne kreative ekvivalensen åpner porten som kunstnerisk realiseringslov, men holdes nådeløst igjen som matematisk kompleksitetsteorem inntil en selvstendig formell reduksjon foreligger.
 
@@ -218,11 +218,11 @@ Selv det sterkeste hvelvet har ett punkt det ikke kan bære alene. Den 20. mars 
 
 Gödels blikk på $\mathcal{NP}$ var svimlende klart. Han så at det å *kontrollere* et ferdig bevis bare er bokholderi i $\mathcal{P}$ – hvert ledd sjekkes mekanisk mot det forrige, skritt for skritt. Men det å *finne* veien gjennom mulighetsrommet $\mathcal{NP}$ er noe helt annet. Hvis en maskin kunne erstatte letingen i $\mathcal{NP}$ med en enkel regneregel i $\mathcal{P}$, skrev Gödel, ville selve den menneskelige åndskraften – spranget der matematikeren ser sammenhengen – bli overflødig.
 
-Men det virkelig rystende oppstår når vi legger brevet fra 1956 oppå det Gödel allerede hadde bevist i 1931, og Tarski fulgte opp i 1933: **Gödels fravær i $\mathcal{P}$-rommet.**
+Men det virkelig rystende oppstår når vi legger brevet fra 1956 oppå det Gödel allerede hadde bevist i 1931, og Tarski fulgte opp i 1933: **Gödels fravær i $\mathcal{P}\text{-rommet}$.**
 
 Inne i ethvert lukket, mekanisk regnesystem ($\mathcal{F}$) finnes det et tomrom. Et konsistent system kan kontrollere millioner av regler i $\mathcal{P}$, men det kan aldri bevise sin egen konsistens innenfra ($\mathrm{Con}(\mathcal{F}) \implies \mathcal{F} \not\vdash \mathrm{Con}(\mathcal{F})$), og heller ikke definere sitt eget sannhetsbegrep. Hvis maskinen forsøker å utstede sitt eget vitne, blir beviset verdiløst i samme øyeblikk.
 
-Dette fraværet i $\mathcal{P}$-rommet er ikke en mangel ved bygget. Det er selve nøkkelhullet.
+Dette fraværet i $\mathcal{P}\text{-rommet}$ er ikke en mangel ved bygget. Det er selve nøkkelhullet.
 
 Fordi maskinen aldri kan lukke seg helt om seg selv, står det alltid en tom plass ved porten som ingen algoritme har lov til å fylle. Gödel skar ut et hull midt i maskineriet – og viste at gyldig dom krever et **ytre vitne** ($W_{\text{ext}} \notin \mathcal{F}$) som står på utsiden av koden og bærer ansvaret.
 

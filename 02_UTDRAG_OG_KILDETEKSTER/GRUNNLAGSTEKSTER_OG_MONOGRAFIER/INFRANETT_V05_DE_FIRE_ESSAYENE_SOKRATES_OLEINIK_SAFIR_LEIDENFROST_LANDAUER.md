@@ -146,7 +146,7 @@ I arkitekturens fysiske ankerfeste (**BAR $\rightleftarrows$ NLK** og **K-POD v1
 * **$898\,900{,}0\text{ Newton}$** i kontant mekanisk kontaktkraft ($F = dp/dt$).
 * **$15\,250\text{ Joule}$** i bekreftet elastisk arbeid.
 * **Nøyaktig $141{,}100998\text{ kg}$** i lukket døgnmasse ($\sum m_{\text{inn}} - \sum m_{\text{ut}} = 0{,}000000\text{ kg/døgn}$).
-* En elektrokjemisk reaktorcelle der anodisk UOR-depolarisering senker potensialet med $0{,}86\text{ V}$ (fra $1{,}23\text{ V}$ OER ned til $0{,}37\text{ V}$ UOR ved $V_{\text{cell}} = 0{,}998\text{ V}$ og $5{,}282\text{ kWh/kg }\text{NH}_3$), slik at en $[\text{Fe}_7\text{MoS}_9\text{C}]$-katalysator kan binde nitrogen rett ut av luften på et gårdsbruk i fullstendig oksygenfrihet ($0{,}0\text{ ppm }\text{O}_2$).
+* En elektrokjemisk reaktorcelle der anodisk UOR-depolarisering senker potensialet med $0{,}86\text{ V}$ (fra $1{,}23\text{ V}$ OER ned til $0{,}37\text{ V}$ UOR ved $V_{\text{cell}} = 0{,}998\text{ V}$ og $5{,}282\text{ kWh/kg }\text{NH}_3$), slik at en $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-katalysator}$ kan binde nitrogen rett ut av luften på et gårdsbruk i fullstendig oksygenfrihet ($0{,}0\text{ ppm }\text{O}_2$).
 
 Det er her Marius Egerhei Torjusens arbeider løfter seg fra ren systemteori til en stille, men skarp sivilisasjonskritikk – oppgjøret med det han kaller *Skrivebordsøkonomien*.
 
@@ -200,7 +200,7 @@ I tilstandsmaskinen `SapphireCleanController` håndheves en gjensidig ortogonal 
 
 $$\text{CLEAN\_ACTIVE} = 1 \implies \Omega_{\text{SPEC-250}} = 0{,}00\text{ V DC} \quad (\text{GATE::HOLD})$$
 
-Så lenge UV-C-lampen lyser eller $\text{PZT-4}$-ringen synger på $42\text{ kHz}$, er konsekvensporten fysisk jordet i hvile. Men enda viktigere: I det øyeblikket piezodriveren slås av, nekter systemet å åpne øynene med det samme. Tilstandsmaskinen tvinges inn i den dedikerte karantenetilstanden `HoldBubbleDegassingWait` i et ufravikelig tidsintervall:
+Så lenge UV-C-lampen lyser eller $\text{PZT-4}\text{-ringen}$ synger på $42\text{ kHz}$, er konsekvensporten fysisk jordet i hvile. Men enda viktigere: I det øyeblikket piezodriveren slås av, nekter systemet å åpne øynene med det samme. Tilstandsmaskinen tvinges inn i den dedikerte karantenetilstanden `HoldBubbleDegassingWait` i et ufravikelig tidsintervall:
 
 $$\Delta t_{\text{post\_pzt}} \ge \tau_{\text{clear}} = 2500\text{ ms}$$
 
@@ -243,11 +243,11 @@ Hva om man snur dette prinsippet på hodet fem hundre meter nede i Norskerenna o
 
 Hvis Leidenfrost-hinnen på innsiden faktisk fungerer som en perfekt gasspute ($\kappa_{\text{N}_2\text{-damp}} \approx 0{,}01\text{ til } 0{,}02\text{ W/(m}\cdot\text{K)}$), *isolerer* den det flytende nitrogenet fra safirvinduet. Da holder safirens utside nøyaktig samme temperatur som sjøvannet rundt seg ($\approx +6\,^\circ\text{C}$), fordi sjøvann på utsiden leder varme hundre ganger mer effektivt enn gassfilmen på innsiden.
 
-Og hvis man tvinger kulden *gjennom* safiren, slutter gittervibrasjonene (fononene) å kollidere ved $77\text{ K}$, slik at varmeledningsevnen til safir eksploderer fra $\kappa \approx 35\text{ W/(m}\cdot\text{K)}$ til over $1000\text{ W/(m}\cdot\text{K)}$ – mer enn dobbelt så høyt som rent kobber. Da fryser sjøvannet på utsiden øyeblikkelig til en tykk, hvit skorpe av porøs saltis (*brine pockets*) som blinder $532\text{ nm}$-laseren, samtidig som et varmetap på bare $50\text{ Watt}$ koker bort over $21\text{ kilo}$ flytende nitrogen i døgnet ($L_{\text{vap}} \approx 199\text{ kJ/kg}$).
+Og hvis man tvinger kulden *gjennom* safiren, slutter gittervibrasjonene (fononene) å kollidere ved $77\text{ K}$, slik at varmeledningsevnen til safir eksploderer fra $\kappa \approx 35\text{ W/(m}\cdot\text{K)}$ til over $1000\text{ W/(m}\cdot\text{K)}$ – mer enn dobbelt så høyt som rent kobber. Da fryser sjøvannet på utsiden øyeblikkelig til en tykk, hvit skorpe av porøs saltis (*brine pockets*) som blinder $532\text{ nm}\text{-laseren}$, samtidig som et varmetap på bare $50\text{ Watt}$ koker bort over $21\text{ kilo}$ flytende nitrogen i døgnet ($L_{\text{vap}} \approx 199\text{ kJ/kg}$).
 
 #### 2. Den lukkede boksen og loven om $PV = nRT$
 
-Når flytende nitrogen ($\rho_{\text{l}} = 808\text{ kg/m}^3$) går over til romtemperert gass ved én atmosfæres trykk ($\rho_{\text{g}} = 1{,}165\text{ kg/m}^3$), utvider det seg med en volumfaktor på **694 til 1**. I en hermetisk lukket undervannsnode som når termisk likevekt med Skagerrak på $+6\,^\circ\text{C}$, bygger det seg opp et innvendig trykk på **$700\text{ til } 800\text{ bar}$** ($70\text{–}80\text{ MPa}$) som presser safiren *utover*, vekk fra $\text{Ti-6Al-4V}$-bikubegitteret.
+Når flytende nitrogen ($\rho_{\text{l}} = 808\text{ kg/m}^3$) går over til romtemperert gass ved én atmosfæres trykk ($\rho_{\text{g}} = 1{,}165\text{ kg/m}^3$), utvider det seg med en volumfaktor på **694 til 1**. I en hermetisk lukket undervannsnode som når termisk likevekt med Skagerrak på $+6\,^\circ\text{C}$, bygger det seg opp et innvendig trykk på **$700\text{ til } 800\text{ bar}$** ($70\text{–}80\text{ MPa}$) som presser safiren *utover*, vekk fra $\text{Ti-6Al-4V}\text{-bikubegitteret}$.
 
 #### 3. Der Leidenfrost faktisk hører hjemme: 4,12 Kelvin
 
@@ -258,7 +258,7 @@ $$T_0 = 4{,}12\text{ K}, \qquad f_0 = 442{,}892\text{ MHz}, \qquad \tau_a = 14\t
 *Der* – rundt den indre beregningskjernen, vakuumisolert fra ytterveggen som en russisk matrioshka-dukke (`SPEC-250-CRYO-MATRIOSHKA`) – gir en kryogen kappe fullstendig mening:
 1. **Lag 1 (Ytre sjøside, Skagerrak):** $50{,}47\text{ bar}$ flytende sjøvann ($+6\,^\circ\text{C}$), holdt isfritt og biologisk dødt med $275\text{ nm}$ UV-C og $42\text{ kHz}$ kavitasjon ($\tau_{\text{clear}} = 2500\text{ ms}$).
 2. **Lag 2 (Safirflensen $\text{Al}_2\text{O}_3$):** Fast krystall på $\text{Ti-6Al-4V}$ bikube ($\text{SF} = 422{,}8$, $\Delta\tau_{\text{RT}} \approx -0{,}27\text{ fs}$).
-3. **Lag 3 (Optisk mellomsjikt):** Tørr, høyren $\text{N}_2$-gass ved $1{,}0\text{ bar}$ ($0{,}0\text{ ppm }\text{O}_2$), som hindrer kondens og ozon ($\text{O}_3$).
+3. **Lag 3 (Optisk mellomsjikt):** Tørr, høyren $\text{N}_2\text{-gass}$ ved $1{,}0\text{ bar}$ ($0{,}0\text{ ppm }\text{O}_2$), som hindrer kondens og ozon ($\text{O}_3$).
 4. **Lag 4 (Indre Phronesis-kjerne):** Vakuum- og kryogenisk isolert celle ($T_0 = 4{,}12\text{ K}$) som holder støygulvet ($k_B T \ln 2$) nede under den $14\text{ ms}$ lange kognitive luftslusen.
 
 ---
@@ -317,17 +317,17 @@ I over hundre år har moderne industri blitt bygget etter det motsatte prinsippe
 
 Nederst i orgelet, dypt nede i det skurte grunnfjellet av anortositt, står basunen som bærer hele verket: **`T-POD`** – en underkritisk smeltesaltsylinder ($\text{LiF–BeF}_2\text{–ThF}_4$) med thorium og bly, låst til $k_{\text{eff}} = 0{,}960$ ($M_{\text{sub}} = 25{,}0\times$). Den mangler fire prosent på noensinne å kunne brenne alene. Kutter man strålerøret til $0{,}00\text{ V DC}$, blir bølgetallet rent imaginært ($k = i\kappa$), og nøytronfluksen slukner på mikrosekunder.
 
-Når en kjerne av naturlig thorium-232 ($^{232}_{90}\text{Th}$) fanger et autorisert nøytron, blir den via thorium-233 til **protaktinium-233 ($^{233}_{91}\text{Pa}$)**. Og der stanser klokken i **$t_{1/2} = 26{,}97\text{ døgn}$** ($\approx 647\text{ timer}$). Det er Sokrates i snøen ved Potidaia, støpt rett inn i det periodiske systemet som en fysisk **$\text{HOLD}$-sluse** mellom $\mathcal{NP}$ og $\mathcal{P}$. Samtidig hviler det uforstyrrede $4n$-henfallet i universets tyngste, dobbelt-magiske anker: **bly-208 ($^{208}_{82}\text{Pb}$, $Z=82, N=126$)** pluss seks utpust av heliumgass ($^4_2\text{He}$) til kryobadet.
+Når en kjerne av naturlig thorium-232 ($^{232}_{90}\text{Th}$) fanger et autorisert nøytron, blir den via thorium-233 til **protaktinium-233 ($^{233}_{91}\text{Pa}$)**. Og der stanser klokken i **$t_{1/2} = 26{,}97\text{ døgn}$** ($\approx 647\text{ timer}$). Det er Sokrates i snøen ved Potidaia, støpt rett inn i det periodiske systemet som en fysisk **$\text{HOLD}\text{-sluse}$** mellom $\mathcal{NP}$ og $\mathcal{P}$. Samtidig hviler det uforstyrrede $4n\text{-henfallet}$ i universets tyngste, dobbelt-magiske anker: **bly-208 ($^{208}_{82}\text{Pb}$, $Z=82, N=126$)** pluss seks utpust av heliumgass ($^4_2\text{He}$) til kryobadet.
 
 #### 2. Den strømløse steinen på tusen bars dyp
 
-Fra `T-POD` strømmer $\Delta T = 70\text{ K}$, $\text{MeV}$-gammastråler og nysmidd **molybden ($\text{Mo}$)** videre uten en eneste pumpe. I **Pipe 2 (`K-POD v2.0`)** klipper strålingen porevann direkte ved radiolyse og leverer nøyaktig $0{,}3588\text{ kg/døgn }\text{H}_2$, mens utfelt kvarts ($\text{SiO}_2$, $\Delta G = -48{,}82\text{ kJ/mol}$) tetter bergveggen innenfra. I **Pipe 3 (`Hadal-Soret-Cermet`)** holder Invar-36-skjelettet ($\text{Fe}_{62}\text{Ni}_{35}\text{Mo}_{2{,}5}\text{S}_{0{,}5}$) den termiske skjærspenningen nede på $14{,}0\text{ MPa} \le 25{,}0\text{ MPa}$, mens Ludwig–Soret-fellen ($73\,130\times$) og Nernst-spenningen ($293{,}0\text{ mV}$) forvandler $3{,}9317\text{ kg }\text{CO}_2$ og $0{,}3588\text{ kg }\text{H}_2$ til **$2{,}6816\text{ kg}$ eddiksyre (acetat)** og **$1{,}6089\text{ kg}$ ferskvann** ved $0{,}0\text{ W}$ ekstern effekt ($\Delta R = 0{,}000000000000\text{ kg}$).
+Fra `T-POD` strømmer $\Delta T = 70\text{ K}$, $\text{MeV}\text{-gammastr}$åler og nysmidd **molybden ($\text{Mo}$)** videre uten en eneste pumpe. I **Pipe 2 (`K-POD v2.0`)** klipper strålingen porevann direkte ved radiolyse og leverer nøyaktig $0{,}3588\text{ kg/døgn }\text{H}_2$, mens utfelt kvarts ($\text{SiO}_2$, $\Delta G = -48{,}82\text{ kJ/mol}$) tetter bergveggen innenfra. I **Pipe 3 (`Hadal-Soret-Cermet`)** holder Invar-36-skjelettet ($\text{Fe}_{62}\text{Ni}_{35}\text{Mo}_{2{,}5}\text{S}_{0{,}5}$) den termiske skjærspenningen nede på $14{,}0\text{ MPa} \le 25{,}0\text{ MPa}$, mens Ludwig–Soret-fellen ($73\,130\times$) og Nernst-spenningen ($293{,}0\text{ mV}$) forvandler $3{,}9317\text{ kg }\text{CO}_2$ og $0{,}3588\text{ kg }\text{H}_2$ til **$2{,}6816\text{ kg}$ eddiksyre (acetat)** og **$1{,}6089\text{ kg}$ ferskvann** ved $0{,}0\text{ W}$ ekstern effekt ($\Delta R = 0{,}000000000000\text{ kg}$).
 
 #### 3. Soppen ved femti watt
 
-Oppe på gården fanger **Pipe 4A (`K-POD v1.2`)** luftens nitrogen over $[\text{Fe}_7\text{MoS}_9\text{C}]$-klyngen ved $V_{\text{cell}} = 0{,}998\text{ V}$ (med anodisk ureadepolarisering ved $+0{,}37\text{ V}$) og leverer $10{,}0\text{ kg }\text{NH}_3\text{/døgn}$, mens **Pipe 4B (`P-POD`)** feller ut $96{,}4\,\%$ av fosforet som ren struvitt ($S_{\text{struvitt}} \in [1{,}8, 3{,}2]$).
+Oppe på gården fanger **Pipe 4A (`K-POD v1.2`)** luftens nitrogen over $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-klyngen}$ ved $V_{\text{cell}} = 0{,}998\text{ V}$ (med anodisk ureadepolarisering ved $+0{,}37\text{ V}$) og leverer $10{,}0\text{ kg }\text{NH}_3\text{/døgn}$, mens **Pipe 4B (`P-POD`)** feller ut $96{,}4\,\%$ av fosforet som ren struvitt ($S_{\text{struvitt}} \in [1{,}8, 3{,}2]$).
 
-I **Pipe 4C (`POD-MYCELIN`)** arbeider *Pleurotus ostreatus* og *Trametes versicolor* i mørke og stillhet ved $26{,}0\,^\circ\text{C}$, foret med acetatet fra dypet og nitrogenkrystallene fra `K-POD`. De klipper opp $\beta\text{-O-4}$-eterbindingene i halm og bygger *Michelin-fôret* ($85{,}0\,\%$ fordøyelighet, $\le 35\,\%$ metankutt) mot en ufravikelig Landauer-skatt:
+I **Pipe 4C (`POD-MYCELIN`)** arbeider *Pleurotus ostreatus* og *Trametes versicolor* i mørke og stillhet ved $26{,}0\,^\circ\text{C}$, foret med acetatet fra dypet og nitrogenkrystallene fra `K-POD`. De klipper opp $\beta\text{-O-4}\text{-eterbindingene}$ i halm og bygger *Michelin-fôret* ($85{,}0\,\%$ fordøyelighet, $\le 35\,\%$ metankutt) mot en ufravikelig Landauer-skatt:
 
 $$P_{\text{el}} = 50{,}0\text{ W} \pm 0{,}5\text{ W}, \qquad T \in [24{,}0,\; 28{,}0]\,^\circ\text{C}, \qquad \text{RQ} \in [0{,}85,\; 1{,}05], \qquad m_{\text{imported}} = 0\text{ mg}$$
 

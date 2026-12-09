@@ -24,7 +24,7 @@ $$\Delta s_{\mathrm{irr}} \equiv 0, \qquad \Omega = \mathbf{NO\_EFFECT}$$
 
 ## II. Skalaenes Likevekt: Butler-Volmer-Kinetikk og Bell-Singlettens Barysentriske Stasis ($j_{\mathrm{netto}} = 0, S = 0$)
 
-Innenfor denne slusen er $\mathbf{HOLD}$-tilstanden aldri en passiv ventetid eller en død stase, men tvert imot et domene preget av maksimal intern, toveis rotasjon:
+Innenfor denne slusen er $\mathbf{HOLD}\text{-tilstanden}$ aldri en passiv ventetid eller en død stase, men tvert imot et domene preget av maksimal intern, toveis rotasjon:
 
 $$s \rightleftarrows_{\mathcal{F}} s'$$
 

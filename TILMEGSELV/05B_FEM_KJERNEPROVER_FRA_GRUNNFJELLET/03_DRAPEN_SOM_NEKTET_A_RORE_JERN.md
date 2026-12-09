@@ -53,13 +53,13 @@ På bakgrunn av disse tre fysiske skrankene forkaster $\Pi_K$ ekstern bruk av kr
 
 | Skjoldlag | Materiale og funksjon | Operasjonell temperatur | Dominerende varmetransportmekanisme |
 | :---: | :--- | :---: | :--- |
-| **Lag 4 (Ytterskrog)** | $\text{Ti-6Al-4V}$ trykkskrog + Super Duplex $2507$-gjennomføringer mot sjøvann ($51{,}42\text{ bar}$) | $T_4 = 277{,}15\text{ K}$ ($+4{,}0\,^\circ\text{C}$) | Konveksjon mot havstrøm; holder $50{,}47\text{ bar}$ mekanisk ute. |
+| **Lag 4 (Ytterskrog)** | $\text{Ti-6Al-4V}$ trykkskrog + Super Duplex $2507\text{-gjennomf}$øringer mot sjøvann ($51{,}42\text{ bar}$) | $T_4 = 277{,}15\text{ K}$ ($+4{,}0\,^\circ\text{C}$) | Konveksjon mot havstrøm; holder $50{,}47\text{ bar}$ mekanisk ute. |
 | **Lag 3 (Ytre strålingsskjold)** | Gullbelagt kobberskjold ($\varepsilon \approx 0{,}02$) + 40-lags MLI i høyvakuum ($P_{\text{vac}} < 10^{-5}\text{ mbar}$) | $T_3 = 180{,}0\text{ K}$ | Stefan–Boltzmann strålingsdemping: $q''_{\text{rad}} = \frac{\sigma_{\text{SB}}(T_4^4 - T_3^4)}{\frac{1}{\varepsilon_4} + \frac{1}{\varepsilon_3} - 1}$. |
-| **Lag 2 (Mellomskjold)** | Termisk forankret kryokjøler-trinn 1 med lavkonduktive $\text{G-10}$/$\text{Ti}$-opphengsstag | $T_2 = 55{,}0\text{ K}$ | Fanger opp $>98\,\%$ av reststråling og stag-konduksjon ($\int k(T)\,\mathrm{d}T$). |
+| **Lag 2 (Mellomskjold)** | Termisk forankret kryokjøler-trinn 1 med lavkonduktive $\text{G-10}$/$\text{Ti}\text{-opphengsstag}$ | $T_2 = 55{,}0\text{ K}$ | Fanger opp $>98\,\%$ av reststråling og stag-konduksjon ($\int k(T)\,\mathrm{d}T$). |
 | **Lag 1 (Indre kjerne / Phronesis)** | Tørr faststoffkjølt kjerne (uten fritt flytende kryogen-reservoar) | $T_0 \le 4{,}12\text{ K}$ | Netto parasittisk varmeinnlekkasje $Q_{\text{leak,0}} < 15\text{ mW}$. |
 
 ### Mekanisk isolasjonslås i Super Duplex $2507$ og $\text{Ti-6Al-4V}$ ($\tau_{\text{close}} = 38{,}4\text{ ms}$)
-Alle fluid- og vakuumgjennomføringer mellom ytterskroget og instrumentkammeret sikres av fjærbelastede, normal-lukkede (*Normally Closed*, NC) mekaniske seteventiler i **Super Duplex $2507$-stål** ($\text{UNS S32750}$, PREN $> 42$, flytegrense $\ge 550\text{ MPa}$) og **grad 5 titan ($\text{Ti-6Al-4V}$)**.
+Alle fluid- og vakuumgjennomføringer mellom ytterskroget og instrumentkammeret sikres av fjærbelastede, normal-lukkede (*Normally Closed*, NC) mekaniske seteventiler i **Super Duplex $2507\text{-st}$ål** ($\text{UNS S32750}$, PREN $> 42$, flytegrense $\ge 550\text{ MPa}$) og **grad 5 titan ($\text{Ti-6Al-4V}$)**.
 
 Ved ethvert vakuumtap ($P_{\text{vac}} > 10^{-3}\text{ mbar}$), trykkgradientbrudd eller bortfall av holde-spenning ($0{,}00\text{ V DC}$) driver de forspente returfjærene ventilsetet til full mekanisk lukking på:
 
@@ -72,4 +72,4 @@ Under dette $38{,}4\text{ ms}$ lange lukkevinduet overvåker det ortogonale vitn
 >
 > **`[ `$\perp$` SOMA-ANKER // `$\Pi_{\text{orth}}$` // Kontrastvæske ]`** Men havet på fem hundre meters dyp er ikke en stekepanne på kjøkkenet. Der nede klemmer femti atmosfærer med $+4{,}0\,^\circ\text{C}$ iskald tyngde gasskappen flat før den rekker å bli født, og i det sekund strømmen går i et innesluttet kammer, forvandles kjølevæsken til et prosjektil som flerrer stålet innenfra.
 >
-> **`[ `$\equiv$` ROSETTA-SVEIS // `$A_5 \cong \text{Matrioshka}$` ]` & `[ `!$\times\odot$` // NARRATIV GILJOTIN // 38,4 ms // 0,00 V DC ]` & `[ `$\odot \prec 1$` // POINCARÉ-LÅS // `$T_0 \le 4{,}12\text{ K}$` ]`** Derfor trekker Kjerneprøve III kulden *inn* i skallet i stedet for å presse den ut mot havet: fire lag med vakuum og gullbelagt kobber bygger en **Matrioshka-dukke** rundt *Phronesis*-kjernen ved $4{,}12\text{ K}$, voktet av fjærbelastede Super Duplex $2507$-seteventiler som smekker i lås på $38{,}4\text{ ms}$ ved første tegn til vakuumtap. Vi lot dråpen eksplodere på papiret i $(I - P)x$, slik at kjernen i $Px$ kunne overleve i stillhet.
+> **`[ `$\equiv$` ROSETTA-SVEIS // `$A_5 \cong \text{Matrioshka}$` ]` & `[ `!$\times\odot$` // NARRATIV GILJOTIN // 38,4 ms // 0,00 V DC ]` & `[ `$\odot \prec 1$` // POINCARÉ-LÅS // `$T_0 \le 4{,}12\text{ K}$` ]`** Derfor trekker Kjerneprøve III kulden *inn* i skallet i stedet for å presse den ut mot havet: fire lag med vakuum og gullbelagt kobber bygger en **Matrioshka-dukke** rundt *Phronesis*-kjernen ved $4{,}12\text{ K}$, voktet av fjærbelastede Super Duplex $2507\text{-seteventiler}$ som smekker i lås på $38{,}4\text{ ms}$ ved første tegn til vakuumtap. Vi lot dråpen eksplodere på papiret i $(I - P)x$, slik at kjernen i $Px$ kunne overleve i stillhet.

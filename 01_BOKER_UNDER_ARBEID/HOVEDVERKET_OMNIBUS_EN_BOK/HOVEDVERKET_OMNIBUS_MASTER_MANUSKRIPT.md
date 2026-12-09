@@ -326,7 +326,7 @@ When the geocybernetic intervention is complete, when the theoretical steering b
    The admissible domain $\mathcal{A}_{\text{geo}} \subset \mathbb{R}^n$ represents the viability kernel of the terrain (geomechanical stability, watershed preservation, thermal equilibrium). The system evolution satisfies:
    $$-\dot{x}(t) \in N_{\mathcal{A}_{\text{geo}}}(x(t))$$
    Trajectories that attempt to violate the normal cone are instantly swept back or shut down fail-closed.
-3. **The Irreversibility Boundary ($R$-Limit):**  
+3. **The Irreversibility Boundary ($R\text{-Limit}$):**  
    Let $g(x)$ define the material yield function of the geological layer:
    - $g(x) < 0$: Reversible domain ($D_0/D_1$). Simulations, sensor buffers, reversible phase memory ($F(F(s)) \equiv s$).
    - $g(x) = 0$: The lithic boundary. The point of no return.
@@ -508,7 +508,7 @@ The structural geometry of the projection operator $\Pi_K$ is formally realized 
 
 $$-dx_t \in N_{\mathcal{A}}(x_t) + \nabla H_{\text{int}}(x_t)dt$$
 
-sweeps the state trajectory along the boundary, where $N_{\mathcal{A}}(x_t)$ denotes the normal cone to $\mathcal{A}$ at $x_t$. Deterministic stability along this boundary requires that the internal energy landscape $H_{\text{int}}(x)$ exhibits $\mu$-strict convexity:
+sweeps the state trajectory along the boundary, where $N_{\mathcal{A}}(x_t)$ denotes the normal cone to $\mathcal{A}$ at $x_t$. Deterministic stability along this boundary requires that the internal energy landscape $H_{\text{int}}(x)$ exhibits $\mu\text{-strict}$ convexity:
 
 $$\nabla^2 H_{\text{int}}(x) \succeq \mu I, \quad \mu = \min(k_q, k_p, 2k_\lambda) > 0$$
 
@@ -668,8 +668,8 @@ Når kontrollteori løsrives fra jordskorpen og fysikkens treghet, inntreffer **
 
 ---
 
-### SØYLE II: REALISERING SOM RESTMENGDEN ETTER FYSISK ELIMINERING ($T_{KY}$-OPERATØREN)
-**$T_{KY}$-operatøren** (også kalt *kuttoperatøren* eller *den kinetiske realiseringsoperatoren*) utgjør det matematiske og kybernetiske fundamentet i verket. Den beskriver den uunngåelige prosessen der uendelig, vektløs beregning eller mulighet tvinges over i materiell og historisk konsekvens.
+### SØYLE II: REALISERING SOM RESTMENGDEN ETTER FYSISK ELIMINERING ($T_{KY}\text{-OPERAT}$ØREN)
+**$T_{KY}\text{-operat}$øren** (også kalt *kuttoperatøren* eller *den kinetiske realiseringsoperatoren*) utgjør det matematiske og kybernetiske fundamentet i verket. Den beskriver den uunngåelige prosessen der uendelig, vektløs beregning eller mulighet tvinges over i materiell og historisk konsekvens.
 
 Den kanoniske masterformelen for operatøren skrives som:
 $$\mathbf{T_{KY} = \Omega \circ \Pi_K \circ \Phi}$$
@@ -699,7 +699,7 @@ $$d_{t+1} = \Omega(\tilde{x}_{t+1}) \in \{\text{OPEN}, \text{HOLD}, \text{KILL}\
 $$x_{t+1} = \begin{cases} \tilde{x}_{t+1}, & \text{hvis } d_{t+1} = \text{OPEN} \\ x_t, & \text{hvis } d_{t+1} = \text{HOLD} \\ \bot, & \text{hvis } d_{t+1} = \text{KILL} \end{cases}$$
 
 #### 3. Ontologisk kjerne: Virkelighet som eliminering
-$T_{KY}$-operatøren etablerer en **negativ ontologi**: Systemet velger ikke aktive løsninger i tradisjonell forstand; det **eliminerer det ulovlige**. 
+$T_{KY}\text{-operat}$øren etablerer en **negativ ontologi**: Systemet velger ikke aktive løsninger i tradisjonell forstand; det **eliminerer det ulovlige**. 
 * **Aksiom:** **«Admissibility determines existence»** (Admissibilitet bestemmer eksistens).
 * **Eksistens** defineres ikke som det som kan beregnes av $\Phi$, men som *admitted persistence* — det som overlever eliminasjon under overgangsloven uten å bli drept. Virkeligheten er restmengden etter at gaten har fylt sin funksjon.
 
@@ -709,7 +709,7 @@ Mønsteret $T_{KY} = \Omega \circ \Pi_K \circ \Phi$ er isomorft på tvers av all
 │ — [ Blad skåret ut ved bokryggen ] —
 
 ### SØYLE III: DEN GALVANISKE SKRANKEN OG KONSEKVENSENS TREGHET
-Den galvaniske barrieren skiller beregningspotensial ($D_0/D_1$) fra irreversibel konsekvens ($D_2/D_3$). I silisiumet kan minne overskrives, pekere nullstilles og baner rulles tilbake med $O(1)$-kostnad. I jordskorpen etterlater enhver bevegelse et uomstøtelig termodynamisk arr. Porten forhindrer at maskinens vektløse panikk eller hyperaktive optimeringer overføres til fysiske motorer uten eksplisitt fysisk warrant.
+Den galvaniske barrieren skiller beregningspotensial ($D_0/D_1$) fra irreversibel konsekvens ($D_2/D_3$). I silisiumet kan minne overskrives, pekere nullstilles og baner rulles tilbake med $O(1)\text{-kostnad}$. I jordskorpen etterlater enhver bevegelse et uomstøtelig termodynamisk arr. Porten forhindrer at maskinens vektløse panikk eller hyperaktive optimeringer overføres til fysiske motorer uten eksplisitt fysisk warrant.
 
 ---
 
@@ -4337,7 +4337,7 @@ Før du kan tre inn i kontrollområdet, må du gjennom tre drakoniske sluser:
 ### Kontrollrommet
 Når den siste døren glir opp, møtes du av noe som minner mer om et katedral-alter enn et laboratorium. Det er ingen høye lyder, ingen vifter, bare den svake, rytmiske pulseringen fra kryo-pumpene. Skjermene gløder svakt med data fra Mössbauer-skiftene og KIE-utregningene.
 
-I midten av rommet, bak tretti centimeter med blyglass, ser du *Det Flyktige Spektralkammer*. Når laserne pulserer for å lese av $\mathrm{N \equiv N}$-strekkfrekvensen, bades rommet et brøkdel av et sekund i et kaldt, grønt lys.
+I midten av rommet, bak tretti centimeter med blyglass, ser du *Det Flyktige Spektralkammer*. Når laserne pulserer for å lese av $\mathrm{N \equiv N}\text{-strekkfrekvensen}$, bades rommet et brøkdel av et sekund i et kaldt, grønt lys.
 
 Du kjenner vekten av fjellet over deg, og vissheten om at du står i sentrum av universets mest krevende flaskehals. Her finnes ingen kompromisser. Her finnes kun Sektor 1 til 4. Vi har lukket ute hele verden, kun for å lytte til splittelsen av én enkelt trippelbinding.
 
@@ -5757,7 +5757,7 @@ Bidraget er ikke ny GR, men et realisation layer: *solvability $\neq$ physical p
 * **Realiserbarhet er forward invariance, ikke bare løsning:** En geodesikk kan være lokalt skrivbar, men fysisk persistent bare hvis den forblir i $A_{\mathrm{Kerr}}$ for alle relevante affine parametere. Dette er den samme PCD-loven: fysisk realitet = viability kernel av projection-constrained dynamics.
 * **Kerr-paperet har riktig claim-boundary:** Det sier eksplisitt at Einstein-feltligningene ikke modifiseres, Kerr-metrikken ikke endres, og geodesikkligningene ikke erstattes. Det som tilføyes er en grammatikk for å skille formal solution space fra physically persistent sectors.
 * **Relasjonell observabel er mulig, men bør holdes som diagnostic extension:** Noen filer introduserer twist/principal null congruence og $\rho_{\mathrm{NP}}=-1/(r-ia \cos\theta)$ som representasjon av Kerrs relasjonelle struktur. Dette kan bli en observabel for transient deformation, men bør presenteres som diagnostikk, ikke som ny grunnlov.
-* **$\Psi_2$-only-sporet er elegant, men må avgrenses:** Kerr er Petrov type D, og i en Kinnersley-tetrade er $\Psi_2=-M/(r-ia \cos\theta)^3$ den komprimerte frie Weyl-kjernen. Trygg formulering: $\Psi_2$ kan representere den geometriske kjernen, mens $\{E,L_z,Q,\mu^2\}$ er dynamiske invariants på denne geometrien. Ikke si at alt Kerr reduseres fysisk til én invariant.
+* **$\Psi_2\text{-only-sporet}$ er elegant, men må avgrenses:** Kerr er Petrov type D, og i en Kinnersley-tetrade er $\Psi_2=-M/(r-ia \cos\theta)^3$ den komprimerte frie Weyl-kjernen. Trygg formulering: $\Psi_2$ kan representere den geometriske kjernen, mens $\{E,L_z,Q,\mu^2\}$ er dynamiske invariants på denne geometrien. Ikke si at alt Kerr reduseres fysisk til én invariant.
 * **Schwarzschild/Kerr-bevislinjen bør brukes som theorem-support, ikke hype:** Satsen “ingen falske attractors under eksplisitt admissibility” viser at ikke-terminal attractors må ligge i admissible set, mens inadmissible initialdata ender i $\bot$. Dette støtter PCD/KY generelt, men er ikke spesifikt et nytt Kerr-fysikkbevis.
 * **Supersymmetrisk Hamiltonian/Kerr-interface er spekulativ systemarkitektur:** Tensorproduktet $\mathcal H_{\mathrm{phys}}\otimes\mathcal H_{\mathrm{logic}}\otimes\mathcal H_{\mathrm{epistemic}}\otimes\mathcal H_{\mathrm{commit}}$ er en interessant operatoralgebraisk modell for kontinuerlig dynamikk + bistabil logikk + epistemikk + commit, men bør ligge i speculative/interface, ikke i GR-paperets formal core.
 * **Phi-/gyldent snitt-Kerr-dokumentene er ikke klare for formal core:** Påstanden om en $\phi^3\approx4.236$ dempingsfaktor som “beviser” fundamental dynamisk stabilitet er langt svakere begrunnet enn viability/Kerr-geodesikksporet. Den bør merkes mythic/speculative eller fjernes fra paper-sporet inntil den er derivert og testet.
@@ -5774,7 +5774,7 @@ Bidraget er ikke ny GR, men et realisation layer: *solvability $\neq$ physical p
   | PCD theorem | No false attractors, fail-closed terminal $\bot$ | Matematisk støtte |
   | Engine/game | Reality Forge, KY Engine | Separat applikasjon |
   | SUSY/Kerr interface | Hilbert sectors, commit Hamiltonian | Spekulativt grensesnitt |
-  | Phi/Kerr/golden ratio | $\phi$-damped curvature | Hold/speculative |
+  | Phi/Kerr/golden ratio | $\phi\text{-damped}$ curvature | Hold/speculative |
 * **Den viktigste grensedisiplinen:** $A_{\mathrm{Kerr}}$ er ikke en ny kraft. Det er en eksplisitt navngivning av betingelsene for at geodesisk kandidatdynamikk kan fortsette som fysisk relevant bane.
 * **Kerr gir KY en naturlig “proof of placement”:** KY trenger ikke late som det oppdager Kerr-strukturene; det viser hvordan eksisterende Kerr-strukturer kan ordnes i realiseringsgrammatikken:
   $$\text{generator} \rightarrow \text{admissible set} \rightarrow \text{viability kernel} \rightarrow \text{physical sector}$$
@@ -16520,7 +16520,7 @@ Denne banen sikres av en **dobbeltfase-forsegling**:
 I relasjonell kybernetikk forfaller systemer når en part oppsluker eller invaderer den andre. Kjerneaksiomet:
 $$\boxed{L = \mathrm{Viab}(A_{\text{jeg}} \cap A_{\text{du}})}$$
 definerer kjærlighet som *«nærhet under bevart frihet»*. For å beskytte denne kjerne kreves den **Doble Porten ($\text{SUSY}^2$)**:
-1. **Første port (Kandidat $\to$ Konsekvens):** Hindrer at blind impuls eller indre stormer velter ukontrollert inn over den andre uten $\Pi_K$-prøving.
+1. **Første port (Kandidat $\to$ Konsekvens):** Hindrer at blind impuls eller indre stormer velter ukontrollert inn over den andre uten $\Pi_K\text{-pr}$øving.
 2. **Andre port (Speil $\to$ Kilde):** Hindrer at man reduserer den andre til et ekkokammer eller et speil for sine egne projeksjoner. Den bevarer en ikke-null avstand som garanterer den andres suverene annerledeshet.
 
 Å hoppe over leddene er et kausalt kjedebrudd — *[...]*
@@ -17793,7 +17793,7 @@ I den kontinuerlige banen ($\mathcal{P}$) må et system leve gjennom tiden ($\De
 > ### Proposisjon 1 (Holografisk Tidsabsorpsjon)
 > I stasjonær likevekt ($\partial_t = 0$) absorberes tidsaksen fullstendig inn i de tre romlige dimensjonenes geometri:
 > $$\boxed{\mathrm{Dim}(\mathcal{NP}) = 3 \quad (\text{ikke } 4)}$$
-> Et $NP$-sertifikat krever ingen varighet; hele årsakskjeden (før, under, etter) er lagt flat som et ferdig relasjonelt kart. Man verifiserer $NP$ i polynomisk tid fordi man slipper å gå veien; man måler utelukkende rommets krumning og randflate.
+> Et $NP\text{-sertifikat}$ krever ingen varighet; hele årsakskjeden (før, under, etter) er lagt flat som et ferdig relasjonelt kart. Man verifiserer $NP$ i polynomisk tid fordi man slipper å gå veien; man måler utelukkende rommets krumning og randflate.
 
 ### 3.2 Geometri er Bevissthet i $P$ (Phronesis)
 Uten geometri er en fysisk bane bare død, ubevisst materie som driver mot maksimal entropi. Hva er det som forhindrer banen $\gamma(t)$ i å krasje inn i barrierene?

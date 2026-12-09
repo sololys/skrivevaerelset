@@ -102,7 +102,7 @@ En evanescent bølge transporterer **eksakt null netto aktiv effekt** gjennom ba
 ### 3.1 Hvorfor Grenser Skaper Kraft Gjennom Fravær
 I klassisk tenkning oppstår krefter ved at man *legger til* partikler eller kilder i et rom. Hendrik Casimir beviste i 1948 det stikk motsatte for det kvantemekaniske elektromagnetiske vakuumet: **Selve innføringen av en grenseflate som forbyr bestemte moder å eksistere, frembringer et reelt, målbart mekanisk trykk.**
 
-Betrakt to uendelig utstrakte, perfekt ledende plater plassert parallelt i $xy$-planet ved $z = 0$ og $z = a$. Grensebetingelsen $\mathbf{n} \times \mathbf{E} = \mathbf{0}$ på platene tvinger den transversale bølgevektoren langs $z$-aksen til å være diskret kvantisert:
+Betrakt to uendelig utstrakte, perfekt ledende plater plassert parallelt i $xy\text{-planet}$ ved $z = 0$ og $z = a$. Grensebetingelsen $\mathbf{n} \times \mathbf{E} = \mathbf{0}$ på platene tvinger den transversale bølgevektoren langs $z\text{-aksen}$ til å være diskret kvantisert:
 
 $$k_z = \frac{n\pi}{a}, \qquad n = 0, 1, 2, \dots$$
 
@@ -184,4 +184,4 @@ Under aksiomet $\text{INSPIRED\_BY} \neq \text{IMPLEMENTS} \neq \text{PROVES}$ g
 4. **Dokument 146:** *Casimir-Kuttet — Vakuumets Subtraktive Trykk ($P_C = -\pi^2\hbar c / 240 a^4$).*
 5. **Dokument 100:** *Den Langsomme Heisen — Bæreevne og Termodynamisk Ansvarlighet (Dør 18).*
 6. **Traktat 08 & 09:** *The Architecture of Realization & The Three Canvases (Causal Inertia and Thermodynamic Sovereignty).*
-*(Merk: Dokument 74 om det relativistiske $\text{sech}^4$-projeksjonsstresset $\Sigma_{\mu\nu}^{\text{irr}}$ i Einsteins feltligninger er kanonisk plassert i Bind X: Kapittel 3).*
+*(Merk: Dokument 74 om det relativistiske $\text{sech}^4\text{-projeksjonsstresset}$ $\Sigma_{\mu\nu}^{\text{irr}}$ i Einsteins feltligninger er kanonisk plassert i Bind X: Kapittel 3).*

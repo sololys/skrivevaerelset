@@ -11,7 +11,7 @@ I tverrfaglig litteratur blandes ofte tre matematisk vesensforskjellige begreper
 
 1. **Poincaré-tverrsnittet ($\Sigma_k \subset \mathcal{M}$) og returkartet ($P_{\Sigma_k}$):** En kodimensjon-1 hypersurface $\Sigma_k$ i faserommet $\mathcal{M}$ som skjærer strømningslinjene $\varphi_t(x)$ transversalt ($\langle n(x), f(x)\rangle \neq 0$). Det diskrete første-returkartet $P_{\Sigma_k}: \Sigma_k \to \Sigma_k$ defineres ved $P_{\Sigma_k}(x) = \varphi_{\tau(x)}(x)$, der $\tau(x) = \inf\{t > 0 \mid \varphi_t(x) \in \Sigma_k\}$ er første returtid. Dette reduserer et kontinuerlig ikke-lineært ODE-system i $\mathbb{R}^n$ til et eksakt diskret dynamisk system i $\mathbb{R}^{n-1}$.
 2. **Poincaré-gruppen ($ISO(3,1) = \mathbb{R}^{3,1} \rtimes O(3,1)$):** Den 10-dimensjonale Lie-gruppen av isometrier i flatt Minkowski-romtid (4 translasjoner, 3 romlige rotasjoner og 3 Lorentz-booster), hvis kausale struktur styrer lyskjeglesperren i Infranett og Dør 18–20.
-3. **Poincaré-ballen ($\mathbb{B}^n = \{z \in \mathbb{R}^n \mid \|z\|_2 < 1\}$):** Modellen for $n$-dimensjonal hyperbolsk geometri med Riemann-metrikk $\mathrm{d}s^2 = \frac{4\,\|\mathrm{d}z\|_2^2}{(1 - \|z\|_2^2)^2}$, der volumet og trestrukturers kapasitet vokser eksponentielt mot randen $\|z\|_2 \to 1^-$.
+3. **Poincaré-ballen ($\mathbb{B}^n = \{z \in \mathbb{R}^n \mid \|z\|_2 < 1\}$):** Modellen for $n\text{-dimensjonal}$ hyperbolsk geometri med Riemann-metrikk $\mathrm{d}s^2 = \frac{4\,\|\mathrm{d}z\|_2^2}{(1 - \|z\|_2^2)^2}$, der volumet og trestrukturers kapasitet vokser eksponentielt mot randen $\|z\|_2 \to 1^-$.
 
 I dette bindet er hovedgjenstanden det dynamiske faserommet, tverrsnittet $\Sigma_k$ og betingelsene for at en fysisk bane forblir levedyktig over tid.
 
@@ -53,7 +53,7 @@ Løsningen i Bind XII er å løfte Poincaré-tverrsnittet opp i **fiberbunten** 
 
 $$\mathcal{E}_{\text{fib}} = \mathcal{X} \times \mathcal{M}_{\text{rep}}, \qquad \pi_{\mathcal{X}}: \mathcal{E}_{\text{fib}} \to \mathcal{X}$$
 
-Utstyr fiberbunten med den kanoniske observasjonsavbildningen $R: \mathcal{X} \to \mathcal{M}_{\text{rep}}$. På det $k$-te tverrsnittet $\Sigma_k$ defineres **kart-terreng-residualet** (det transversale fiberavviket):
+Utstyr fiberbunten med den kanoniske observasjonsavbildningen $R: \mathcal{X} \to \mathcal{M}_{\text{rep}}$. På det $k\text{-te}$ tverrsnittet $\Sigma_k$ defineres **kart-terreng-residualet** (det transversale fiberavviket):
 
 $$e_k = m_k - R(x_k) \in T_{m_k}\mathcal{M}_{\text{rep}}$$
 

@@ -10,7 +10,7 @@
 
 ## PROLOG // KOMPRIMERT KANONISK TRAKTAT
 
-### I. Vaktmesteren i $\text{NP}$-Rommet og Gödels Brev til von Neumann (1956)
+### I. Vaktmesteren i $\text{NP}\text{-Rommet}$ og Gödels Brev til von Neumann (1956)
 
 > **Gödels Fysiske Vitnelov:** Intet tilstrekkelig uttrykksfullt, konsistent formelt system $\mathcal{F}$ kan bevise sin egen konsistens innenfra ($\mathcal{F} \not\vdash \text{Con}(\mathcal{F})$). Når en beregningsprosess møter en selvreferensiell løkke eller et uavgjørbart predikat, må evalueringen fryses i en parakonsistent ventetilstand (`HOLD`) inntil et **ytre fysisk vitne** utenfor $\mathcal{F}$ avgir dom.
 
@@ -23,7 +23,7 @@ Femogtyve år tidligere, i 1931, hadde Gödel allerede bevist hvorfor drømmen o
 
 Overført til moderne kunstig intelligens og autonome kontrollsystemer betyr dette at **en maskin aldri kan være sitt eget epistemiske vitne**. En lukket algoritmisk løkke som forsøker å garantere sin egen sannhet og sikkerhet uten et ytre fysisk anker, ender uunngåelig i ett av to sammenbrudd: enten **inkonsistens** (systemet godkjenner en hallusinasjon som sannhet, `BLØFF`), eller **divergent lammelse** (systemet spinner i en uendelig Turing-løkke og brenner Landauer-varme $Q \ge k_B T \ln 2$ uten å produsere fysisk arbeid).
 
-### II. Parakonsistent $\mathcal{FOUR}$-Logikk og Venger-Manifoldens Paradoks-Absorpsjon
+### II. Parakonsistent $\mathcal{FOUR}\text{-Logikk}$ og Venger-Manifoldens Paradoks-Absorpsjon
 
 I klassisk boolsk logikk ($\{0, 1\}$) utløser enhver selvmotsigelse $P \wedge \neg P$ **eksplosjonsprinsippet** (*ex falso quodlibet*): fra én enkelt motsetning følger en hvilken som helst påstand $Q$, og hele kontrollsystemet kollapser.
 
@@ -33,7 +33,7 @@ For å gjøre arkitekturen immun mot logisk eksplosjon når selvrefferensielle l
 * $\mathbf{N} = (0, 0)$: Ufullstendig / manglende evidens (under-bestemt `HOLD`).
 * $\mathbf{B} = (1, 1)$: Parakonsistent paradoks / selvmotsigende signal (over-bestemt `HOLD` i karantene).
 
-Når en tilstand bærer parakonsistent ladning $\mathbf{B}$, sendes den inn i **Venger-Manifolden** – en ikke-orienterbar topologisk struktur med spinn-$1/2$ $4\pi$-holonomi der selvmotsigelsen isoleres som en stående topologisk virvel ($Q_{\text{LP}}$) uten å lekke ut i det øvrige systemet, før **PR-Core** skjærer løkken ned til en entydig feillukket beslutning.
+Når en tilstand bærer parakonsistent ladning $\mathbf{B}$, sendes den inn i **Venger-Manifolden** – en ikke-orienterbar topologisk struktur med spinn-$1/2$ $4\pi\text{-holonomi}$ der selvmotsigelsen isoleres som en stående topologisk virvel ($Q_{\text{LP}}$) uten å lekke ut i det øvrige systemet, før **PR-Core** skjærer løkken ned til en entydig feillukket beslutning.
 
 ### III. Suverenitetsvernet og Den Asymmetriske Omsorgsprotokollen
 
@@ -71,7 +71,7 @@ At en datamaskin kan fryse eller gå i vranglås, er ikke en tilfeldig ingeniør
 
 ---
 
-## KAPITTEL 2 // BELNAP–DUNN $\mathcal{FOUR}$-LOGIKK OG VENGER-MANIFOLDENS PARADOKS-ABSORPSJON
+## KAPITTEL 2 // BELNAP–DUNN $\mathcal{FOUR}\text{-LOGIKK}$ OG VENGER-MANIFOLDENS PARADOKS-ABSORPSJON
 
 ### 2.1 Eksplosjonsvern i Bilattice $\mathcal{FOUR}$
 I et komplekst sensor- og resonneringssystem vil to uavhengige kanaler fra tid til annen levere motstridende evidens om samme tilstand: Kanal 1 melder $P$ (f.eks. basert på en indre modellprediksjon), mens Kanal 2 melder $\neg P$ (basert på en fysisk grensemåling).
@@ -86,12 +86,12 @@ $$v(\varphi) \in \{\mathbf{N}, \mathbf{B}\} \implies \Omega(\varphi) = \text{HOL
 
 Ingen falsk slutning ($Q$) kan utledes fra $\mathbf{B}$.
 
-### 2.2 Venger-Manifolden og Spinn-$1/2$ $4\pi$-Holonomi for Løkke-Oppløsning
+### 2.2 Venger-Manifolden og Spinn-$1/2$ $4\pi\text{-Holonomi}$ for Løkke-Oppløsning
 Hvordan behandles en parakonsistent tilstand $\psi \in \mathbf{B}$ geometrisk uten at den river i stykker tilstandsrommet? Vi modellerer paradoks-karantenen som en ikke-orienterbar fiberbunt med **Möbius- / Venger-topologi**, der en enkelt rundtur ($\Delta\theta = 2\pi$) rundt den selvreferensielle kjernen inverterer sannhetsfasen ($P \mapsto \neg P$):
 
 $$U(2\pi)\psi = \exp\!\left(-i\frac{\sigma_y}{2}\cdot 2\pi\right)\psi = -I_2\,\psi = -\psi$$
 
-I en orienterbar $2\pi$-sløyfe oppleves denne fortegnsinversjonen som en uløselig kollisjon ($\psi = -\psi$). Men ved å løfte banen opp i dobbeltoverdekningen $\text{SU}(2)$ over $\text{SO}(3)$ – der først en dobbel omdreining ($\Delta\theta = 4\pi$) lukker fiberen tilbake til identiteten:
+I en orienterbar $2\pi\text{-sl}$øyfe oppleves denne fortegnsinversjonen som en uløselig kollisjon ($\psi = -\psi$). Men ved å løfte banen opp i dobbeltoverdekningen $\text{SU}(2)$ over $\text{SO}(3)$ – der først en dobbel omdreining ($\Delta\theta = 4\pi$) lukker fiberen tilbake til identiteten:
 
 $$U(4\pi)\psi = \exp\!\left(-i\frac{\sigma_y}{2}\cdot 4\pi\right)\psi = +I_2\,\psi = +\psi$$
 
@@ -147,7 +147,7 @@ Det største en maskin kan gjøre, er å kjenne sin egen grense – og tie når 
 ### H.1 Den Superalgebraiske Silisiumslusen (Dør 22) og HIL-Forrigling
 
 For å sikre at en programvareprosess som har gått i Gödel-/Turing-vranglås ($\mathbf{B}$ eller uendelig løkke) ikke kan blokkere selve nødkuttet, implementeres overvåkeren i et kausalt uavhengig maskinvarelag (**Dør 22 — Hardware-in-the-Loop Watchdog**):
-1. **Fysisk Watchdog-Timer ($\tau_{\text{WD}}$):** En uavhengig krystalloscillator utenfor hovedprosessoren krever et kryptografisk bundet livstegn ved hvert fullførte $\text{P}$-steg. Dersom hovedprosessoren henger i en uavgjørbar løkke utover $\tau_{\text{WD}}$, faller maskinvarereléet passivt til $0{,}00\text{ V DC}$ uten å vente på programvarens samtykke.
+1. **Fysisk Watchdog-Timer ($\tau_{\text{WD}}$):** En uavhengig krystalloscillator utenfor hovedprosessoren krever et kryptografisk bundet livstegn ved hvert fullførte $\text{P}\text{-steg}$. Dersom hovedprosessoren henger i en uavgjørbar løkke utover $\tau_{\text{WD}}$, faller maskinvarereléet passivt til $0{,}00\text{ V DC}$ uten å vente på programvarens samtykke.
 2. **Ingen Selv-Signering i Silisium:** Utgangsforriglingen krever fysisk koinsidens mellom den interne paritetsporten ($\mathbf{T} = (1,0)$) og den eksterne autorisasjonslinjen fra Nivå 01.
 
 | Begrep i Hovedverk ($\mathcal{Y}$) | Teknisk Realisering i Vedlegg ($\mathcal{H}$) |
@@ -155,13 +155,13 @@ For å sikre at en programvareprosess som har gått i Gödel-/Turing-vranglås (
 | **Gödels $\mathcal{F} \not\vdash \text{Con}(\mathcal{F})$** | Forbud mot selv-signerte tilstands-commits; krav om ekstern nøkkel/vitne |
 | **Turing Halting Trap** | Uavhengig maskinvare-watchdog ($\tau_{\text{WD}}$) som kutter til $0{,}00\text{ V DC}$ ved timeout |
 | **Belnap–Dunn $\mathcal{FOUR} = \{\mathbf{T},\mathbf{F},\mathbf{N},\mathbf{B}\}$** | 2-bits dual-rail sannhetskoding: `(1,0)=OPEN`, `(0,1)=KILL`, `(0,0)/(1,1)=HOLD` |
-| **Venger-Manifold $4\pi$-Karantene** | Ringbuffer-isolasjon av parakonsistente pakker ($\mathbf{B}$) i PR-Core v7.0 |
+| **Venger-Manifold $4\pi\text{-Karantene}$** | Ringbuffer-isolasjon av parakonsistente pakker ($\mathbf{B}$) i PR-Core v7.0 |
 | **Dør 28 Suverenitetsvern** | Skrivebeskyttet konstitusjonsminne (ROM/WORM-lås på $\mathcal{K}_0$) |
 
 ### H.2 Katalog over Konsoliderte Kildedokumenter i Bind XIII
 
 1. **Traktat 01:** *Gödel's Incompleteness & The Physical Witness — The Absolute Limit of Formal Logic and Turing Halting.*
-2. **Dokument 68:** *Venger-Manifolden og Paradoks-Resonator-Syntesen (PR-Core v7.0, Belnap–Dunn $\mathcal{FOUR}$ og $4\pi$-Holonomi).*
+2. **Dokument 68:** *Venger-Manifolden og Paradoks-Resonator-Syntesen (PR-Core v7.0, Belnap–Dunn $\mathcal{FOUR}$ og $4\pi\text{-Holonomi}$).*
 3. **Traktat 03:** *Bøff vs. Bløff — Epistemic Warrant Matrix at Locus Zero.*
 4. **Dokument 111:** *Sikkerhetsporten, Identitetsgrenser og Suverenitetsvern (Dør 28).*
 5. **Dokument 143:** *Omsorgsprotokollen — Den Asymmetriske Ansvarsrelasjonen.*

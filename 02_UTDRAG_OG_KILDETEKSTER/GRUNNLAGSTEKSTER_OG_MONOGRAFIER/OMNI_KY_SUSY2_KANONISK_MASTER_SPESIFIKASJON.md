@@ -170,7 +170,7 @@ Hvor:
 
 $$D_K(t) = \frac{\|K_{\gamma,t} - K_{\text{ref}}\|_F}{\|K_{\text{ref}}\|_F + \varepsilon_K}$$
 
-Dersom $D_K(t) > \delta_K$, utløses en umiddelbar $\text{HOLD}$- eller $\text{KILL}$-interlock, uavhengig av hvor gunstig den lokale måleverdien fremstår.
+Dersom $D_K(t) > \delta_K$, utløses en umiddelbar $\text{HOLD}\text{-}$ eller $\text{KILL}\text{-interlock}$, uavhengig av hvor gunstig den lokale måleverdien fremstår.
 
 ---
 
@@ -248,7 +248,7 @@ En tetthetsmatrise kan beskrive kvantetilstanden. Den kan si noe om hva systemet
 
 │ — [ Blad skåret ut ved bokryggen ] —
 
-Her blir $\text{SUSY}^2$s første tekniske lov klar:
+Her blir $\text{SUSY}^2\text{s}$ første tekniske lov klar:
 > **En overgang kan være fysisk genererbar uten å være kontrollmessig autorisert.**
 
 Det er forskjellen mellom *motion* og *warranted motion*. Mellom bevegelse og berettiget bevegelse.

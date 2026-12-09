@@ -25,7 +25,7 @@ Når industribedrifter, rederier, nettselskaper og offentlig beredskap kobler mo
 
 Sololys løser dette ved å plassere en matematisk og maskinvarelåst **konsekvensport ($\Phi \to \Pi_K \to \Omega \to W^2$)** mellom det digitale styringslaget og den fysiske aktuatoren. Ingen digital kommando eller AI-modell får direkte skrivemyndighet til fysisk utstyr (`standalone_commit_authority = NONE`). Fysisk spenning (**$5{,}00\text{ V DC}$**) innvilges kun dersom endringen på forhånd er matematisk bevist innenfor anleggets fysiske bevaringslover; ved ethvert avvik tvinges systemet til en betingelsesløs hviletilstand (**$0{,}00\text{ V DC}$**).
 
-Hele grunnarkitekturen og de kjørbare $\text{L1}$-motorene er utviklet fra Risør. Selskapet går nå over i **kommersialiserings- og pilotfasen**, etter å ha oppnådd konkret faglig anerkjennelse og direkte viderehenvisning til senterledelsen ved **SFI NORCICS (Norwegian Centre for Cybersecurity in Critical Sectors ved NTNU)**.
+Hele grunnarkitekturen og de kjørbare $\text{L1}\text{-motorene}$ er utviklet fra Risør. Selskapet går nå over i **kommersialiserings- og pilotfasen**, etter å ha oppnådd konkret faglig anerkjennelse og direkte viderehenvisning til senterledelsen ved **SFI NORCICS (Norwegian Centre for Cybersecurity in Critical Sectors ved NTNU)**.
 
 ---
 
@@ -71,7 +71,7 @@ Sololys har allerede passert den mest krevende terskelen for et dypteknologisk o
    Konkret henvendelse i oktober 2026 fra seniorforskernivå ved **BTU Cottbus / IHP Microelectronics (Tyskland)** om faglig utforskning og mulig samarbeid innen deterministiske sikkerhetsporter for 6G URLLC trådløs industristyring.
 
 3. **Dokumentert og tidsstemplet IP-grunnlag:**
-   Arkitekturen er dokumentert gjennom en publisert hovedmonografi (*Konseptuell Granitt*, 260 sider), kjørbare $\text{L1}$-testsuiter og over 180 tidsstemplede arbeider på **CERN / Zenodo**, som sikrer Sololys suveren *Background IP* i møte med større konsortier og industrikunder.
+   Arkitekturen er dokumentert gjennom en publisert hovedmonografi (*Konseptuell Granitt*, 260 sider), kjørbare $\text{L1}\text{-testsuiter}$ og over 180 tidsstemplede arbeider på **CERN / Zenodo**, som sikrer Sololys suveren *Background IP* i møte med større konsortier og industrikunder.
 
 ---
 
@@ -92,7 +92,7 @@ Gjennom dialogen med **SFI NORCICS** får Sololys en direkte faglig inngangsport
 
 Sololys opererer etter en **kapitallett «Open-Core»- og IP-lisensieringsmodell** med hovedbase i **Risør**:
 1. **Fase 1 — FoU- og Testbed-partnere (Nåværende fase):** Felles testbed-validering ($\text{L1} \to \text{L2}$ HIL) med forskningsmiljøer (SFI NORCICS / NTNU / UiA / SINTEF) finansiert gjennom nasjonale og europeiske FoU-programmer (Forskningsrådet, ENFIELD, EU-CIP, SkatteFUNN og NATO DIANA).
-2. **Fase 2 — B2B Evaluerings- og PoC-lisenser:** Betalte *Proof-of-Concept*- og HIL-lisenser til industripartnere som tester $\Pi_K$-porten, *Infranett* eller *OrgelKraft* på egne anlegg.
+2. **Fase 2 — B2B Evaluerings- og PoC-lisenser:** Betalte *Proof-of-Concept*- og HIL-lisenser til industripartnere som tester $\Pi_K\text{-porten}$, *Infranett* eller *OrgelKraft* på egne anlegg.
 3. **Fase 3 — Kommersielle produksjonslisenser og Royalties:** Løpende lisensinntekter per installert kontrollnode/FPGA-port i maritim sektor, kraftnett og prosessindustri.
 
 ### Hva søknadsmidlene fra Regionalt næringsfond for Østregionen skal brukes til:

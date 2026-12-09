@@ -56,7 +56,7 @@ Før du kan tre inn i kontrollområdet, må du gjennom tre drakoniske sluser:
 ### Kontrollrommet
 Når den siste døren glir opp, møtes du av noe som minner mer om et katedral-alter enn et laboratorium. Det er ingen høye lyder, ingen vifter, bare den svake, rytmiske pulseringen fra kryo-pumpene. Skjermene gløder svakt med data fra Mössbauer-skiftene og KIE-utregningene.
 
-I midten av rommet, bak tretti centimeter med blyglass, ser du *Det Flyktige Spektralkammer*. Når laserne pulserer for å lese av $\mathrm{N \equiv N}$-strekkfrekvensen, bades rommet et brøkdel av et sekund i et kaldt, grønt lys.
+I midten av rommet, bak tretti centimeter med blyglass, ser du *Det Flyktige Spektralkammer*. Når laserne pulserer for å lese av $\mathrm{N \equiv N}\text{-strekkfrekvensen}$, bades rommet et brøkdel av et sekund i et kaldt, grønt lys.
 
 Du kjenner vekten av fjellet over deg, og vissheten om at du står i sentrum av universets mest krevende flaskehals. Her finnes ingen kompromisser. Her finnes kun Sektor 1 til 4. Vi har lukket ute hele verden, kun for å lytte til splittelsen av én enkelt trippelbinding.
 

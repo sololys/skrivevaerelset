@@ -1,5 +1,5 @@
 # KJERNEPRØVE II: SAFIREN PÅ FEM HUNDRE METERS DYP
-### *Hydrostatisk spenningsanalyse, monokrystallinsk $\text{Al}_2\text{O}_3$, $\text{Ti-6Al-4V}$-bikubegitter, fotoelastisk gruppeforsinkelse ($\Delta \tau_{\text{RT}} = -0{,}27\text{ fs}$) og kavitasjonsstyrt karantene*
+### *Hydrostatisk spenningsanalyse, monokrystallinsk $\text{Al}_2\text{O}_3$, $\text{Ti-6Al-4V}\text{-bikubegitter}$, fotoelastisk gruppeforsinkelse ($\Delta \tau_{\text{RT}} = -0{,}27\text{ fs}$) og kavitasjonsstyrt karantene*
 
 ```text
 ========================================================================================
@@ -41,7 +41,7 @@ Samtidig utsettes den optiske grenseflaten for marin begroing fra rur (*Balanus 
 
 ## II. Monokrystallinsk $\text{Al}_2\text{O}_3$ og $275\text{ nm}$ UV-C-transmisjon
 
-Konvensjonelt borosilikat- eller silikaglass absorberer kortbølget ultrafiolett stråling og slites av kvartsførende bunnstrømmer. Vinduet spesifiseres derfor i syntetisk monokrystallinsk safir ($\alpha\text{-Al}_2\text{O}_3$, $c$-akse-orientert $[0001]$):
+Konvensjonelt borosilikat- eller silikaglass absorberer kortbølget ultrafiolett stråling og slites av kvartsførende bunnstrømmer. Vinduet spesifiseres derfor i syntetisk monokrystallinsk safir ($\alpha\text{-Al}_2\text{O}_3$, $c\text{-akse-orientert}$ $[0001]$):
 
 1. **Mekanisk hardhet og styrke:** Knoop-hardhet $\approx 1800\text{--}2200\text{ kg/mm}^2$ (Mohs $9$), elastisitetsmodul $E = 345\text{ GPa}$, Poisson-tall $\nu = 0{,}27$, karakteristisk bøyestrekkfasthet $\sigma_f = 400\text{ MPa}$ og trykkfasthet $> 2000\text{ MPa}$.
 2. **Optisk båndgap og UV-C-gjennomslipp:** Båndgapet $E_g = 8{,}8\text{ eV}$ ($\lambda_{\text{edge}} \approx 141\text{ nm}$) muliggjør innvendig AlGaN UV-C-bestråling ved den germicide bølgelengden $\lambda_{\text{UV-C}} = 275\text{ nm}$ med strålingsdose $H_{\text{UV}} \ge 25{,}0\text{ mJ/cm}^2$.
@@ -51,7 +51,7 @@ $$T_{275\text{nm}} = (1 - R_1)(1 - R_2) e^{-\alpha t} \approx 86{,}4\,\%$$
 
 ---
 
-## III. Strukturell spenningsreduksjon via $\text{Ti-6Al-4V}$-bikubegitter
+## III. Strukturell spenningsreduksjon via $\text{Ti-6Al-4V}\text{-bikubegitter}$
 
 For en åpen safirblender med tykkelse $t = 2{,}0\text{ mm}$ og uavstivet blenderdiameter $D_s = 12{,}0\text{ mm}$ ($r_s = 6{,}0\text{ mm}$) under $\Delta P = 5{,}047\text{ MPa}$ gir Kirchhoff–Love-plateteorien en maksimal radiell bøyespenning på:
 
@@ -85,7 +85,7 @@ $$\tau_{\text{RT}}(P) = \frac{2 \, n_g(P) \, t(P)}{c}$$
 Ved en hydrostatisk trykkendring $\Delta P$ påvirkes $\tau_{\text{RT}}$ av to konkurrerende fysiske effekter med motsatt fortegn (**Nivå $\text{L0}$**):
 
 1. **Hookes elastiske tynning ($\Delta t < 0$, forkorter lysveien):**
-   Langs $c$-aksen ($E_{33} \approx 345\text{--}400\text{ GPa}$, effektiv enaksial kompresjonsmodul med Poisson-kobling $E_{\text{eff}} \approx 460\text{ GPa}$) trykkes vinduet ($t = 2{,}0\text{ mm}$) sammen med:
+   Langs $c\text{-aksen}$ ($E_{33} \approx 345\text{--}400\text{ GPa}$, effektiv enaksial kompresjonsmodul med Poisson-kobling $E_{\text{eff}} \approx 460\text{ GPa}$) trykkes vinduet ($t = 2{,}0\text{ mm}$) sammen med:
    $$\Delta t = -t \frac{\Delta P}{E_{\text{eff}}} \approx -2{,}0 \times 10^{-3}\text{ m} \times \frac{5{,}047\text{ MPa}}{460\,000\text{ MPa}} \approx -2{,}19 \times 10^{-8}\text{ m} = -21{,}9\text{ nm}$$
    Bidraget fra geometrisk tynning alene reduserer gangtiden med:
    $$\Delta \tau_{\text{geom}} = \frac{2 n_g \Delta t}{c} \approx \frac{2 \times 1{,}768 \times (-2{,}19 \times 10^{-8}\text{ m})}{2{,}9979 \times 10^8\text{ m/s}} \approx -0{,}258\text{ fs}$$
@@ -112,7 +112,7 @@ En ringformet piezoelektrisk transduser i $\text{PZT-4}$ eksiterer safirplaten v
 
 $$P_{\text{ac}} = 180{,}0\text{ kPa} > \Delta P_{\text{Blake,eff}} = 168{,}0\text{ kPa}$$
 
-Når mikroboblene kollapser asymmetrisk mot safirflaten, dannes mikrostråler ($v_{\text{jet}} \approx 110\text{ m/s}$) som sprenger løs rurkalk og slam uten å ripe $\text{Al}_2\text{O}_3$-gitteret.
+Når mikroboblene kollapser asymmetrisk mot safirflaten, dannes mikrostråler ($v_{\text{jet}} \approx 110\text{ m/s}$) som sprenger løs rurkalk og slam uten å ripe $\text{Al}_2\text{O}_3\text{-gitteret}$.
 
 Etter endt kavitasjonspuls håndhever skranken $\Pi_K$ en obligatorisk oppløsnings- og avluftskarantene (`HoldBubbleDegassingWait`) styrt av Epstein–Plesset-diffusjonstiden og Mie-spredningsmonitoren:
 

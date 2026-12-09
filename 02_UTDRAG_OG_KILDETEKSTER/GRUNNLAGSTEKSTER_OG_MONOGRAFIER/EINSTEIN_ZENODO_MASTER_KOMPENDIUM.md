@@ -41,7 +41,7 @@ Identitetsteoremet for analytiske funksjoner medfører at ingen $f \in C^\omega(
    $$g_{k+1} = g_k - S_{\theta_k}\big[D\mathcal{N}(g_k)\big]^{-1}\mathcal{N}(g_k)$$
 2. **Ikke-holomorf avskjæring ($\text{KILL}$):** Ved brudd på konvergensraden lukkes tilstanden diskontinuerlig.
 
-I Boyer–Lindquist Kerr-romtid bestemmes den konforme Weyl-strukturen av $\Psi_2 = -M/(r - ia\cos\theta)^3$, der ergosfæren ($r_+ < r < r_E$), den ytre horisonten ($r_+$) og den indre Cauchy-horisonten ($r_-$) danner kausale grenseflater. Under asymmetrisk horisontprojeksjon av sammenfiltrede tilstander bevares global renhet $\text{Tr}(\rho^2) \equiv 1$ i overensstemmelse med $\text{ER}=\text{EPR}$-relasjonen $b_0 = \sqrt{\alpha_{\text{ER}}I(A:B)}$.
+I Boyer–Lindquist Kerr-romtid bestemmes den konforme Weyl-strukturen av $\Psi_2 = -M/(r - ia\cos\theta)^3$, der ergosfæren ($r_+ < r < r_E$), den ytre horisonten ($r_+$) og den indre Cauchy-horisonten ($r_-$) danner kausale grenseflater. Under asymmetrisk horisontprojeksjon av sammenfiltrede tilstander bevares global renhet $\text{Tr}(\rho^2) \equiv 1$ i overensstemmelse med $\text{ER}=\text{EPR}\text{-relasjonen}$ $b_0 = \sqrt{\alpha_{\text{ER}}I(A:B)}$.
 
 ### IV. Termodynamisk Eksergitap og Kvantemekanisk Fase-Hysterese
 
@@ -68,7 +68,7 @@ At lokal oppfyllelse av feltligningene og energibetingelsene er utilstrekkelig t
 
 $$ds^2 = \frac{1}{2\omega^2}\left[-\left(dt + e^x dy\right)^2 + dx^2 + \frac{1}{2}e^{2x}dy^2 + dz^2\right], \qquad 4\pi G\rho_0 = \omega^2 = -\Lambda$$
 
-Ved overgang til sylindriske koordinater $(t', r, \phi, z)$ gjennom $\sinh(r) = \dots$ tar linjeelementet i $z=0$-planet formen:
+Ved overgang til sylindriske koordinater $(t', r, \phi, z)$ gjennom $\sinh(r) = \dots$ tar linjeelementet i $z=0\text{-planet}$ formen:
 
 $$ds^2 = \frac{2}{\omega^2}\Big[-dt'^2 + dr^2 - 2\sqrt{2}\sinh^2(r)\,dt'\,d\phi + \sinh^2(r)\big(1 - \sinh^2(r)\big)d\phi^2\Big]$$
 
@@ -153,7 +153,7 @@ Ved overgang mot den ustabile fotonsfæren og ergosfæregrensen $r \to r_E(\thet
 
 ---
 
-## KAPITTEL 3 // KRUMNINGENS METRISKE PRIS — EIKONAL-INVARIANS OG $\text{sech}^4$-TENSOREN
+## KAPITTEL 3 // KRUMNINGENS METRISKE PRIS — EIKONAL-INVARIANS OG $\text{sech}^4\text{-TENSOREN}$
 
 ### 3.1 Planck-Skranken $\Delta x \ge 2l_P$ og det Kovariante Eikonal-Feltet
 Anta at en admisjonsgrense $\partial\mathcal{A}$ forsøkes lokalisert med usikkerhet $\Delta x$. For å oppløse $\Delta x$ kreves et prøvekvantum med impuls $p \ge \hbar / (2\Delta x)$. Når energien $E \approx pc$ konsentreres innenfor sfæren med Schwarzschild-radius $r_S = 2GE/c^4 \ge \frac{G\hbar}{c^3 \Delta x} = \frac{l_P^2}{\Delta x}$, kollapser målesonen innenfor sin egen horisont dersom $\Delta x \le r_S$. Dette påtvinger den nedre grensen:
@@ -231,7 +231,7 @@ $$g_{k+1} = g_k - S_{\theta_k}\big[D\mathcal{N}(g_k)\big]^{-1}\mathcal{N}(g_k)$$
 
 **Teorem 4.2 (Kvadratisk Konvergens i Tamme Fréchet-Rom).** *Dersom initialfeilen i lav norm tilfredsstiller $\lVert \mathcal{N}(g_0) \rVert_{s_0} < \delta_{\text{Nash}}$, konvergerer sekvensen $\{g_k\}_{k=0}^\infty$ med superlineær hastighet $\lVert \mathcal{N}(g_k) \rVert_{s_0} \le C \theta_k^{-\mu}$ mot en glatt løsning $g_\infty \in \mathcal{F}$ med $\Delta_{g_\infty} R(g_\infty) = 0$ ($\Omega \to \text{OPEN}$). Dersom $\lVert \mathcal{N}(g_0) \rVert_{s_0} \ge \delta_{\text{Nash}}$, divergerer Sobolev-energien, og porten utløser $\Omega \to \text{KILL}$.*
 
-### 4.3 Kerr-Horisontenes Tre-Trinns Forrigling og $\text{ER}=\text{EPR}$-Unitaritet
+### 4.3 Kerr-Horisontenes Tre-Trinns Forrigling og $\text{ER}=\text{EPR}\text{-Unitaritet}$
 I Boyer–Lindquist-koordinater med horisontrøtter $r_\pm = M \pm \sqrt{M^2 - a^2}$ og ergosfæregrense $r_E(\theta) = M + \sqrt{M^2 - a^2\cos^2\theta}$ fungerer de tre karakteristiske flatene som eksakte fysiske admisjonsgrenser:
 1. **$r_E(\theta)$ (Stasjonærgrensen):** For $r_+ < r < r_E(\theta)$ er $g_{tt} = -(1 - 2Mr/\Sigma) > 0$. Enhver tidslignende fire-hastighet $u^\mu$ ($g_{\mu\nu}u^\mu u^\nu = -1$) påtvinges strikt positiv vinkelhastighet $\Omega = d\phi/dt > 0$ via kryssleddet $g_{t\phi} = -2Mar\sin^2\theta/\Sigma < 0$. Statiske tilstander ($d\phi/dt \le 0$) har $ds^2 > 0$ og er ekskludert fra det tidslignende kjeglerommet.
 2. **$r_+$ (Ytre Hendelseshorisont):** Null-hyperflaten $\Delta(r_+) = 0$ med areal $A_+ = 4\pi(r_+^2 + a^2)$ oppfyller under null-energibetingelsen $T_{\mu\nu}k^\mu k^\nu \ge 0$ Hawkings arealteorem $dA_+/dt \ge 0$.
@@ -288,7 +288,7 @@ La $\mathcal{F} = C^\infty(K, \text{Lor}(K))$ være Fréchet-rommet av glatte Lo
 
 $$\mathcal{J}g (`\tau`) \equiv \frac{\lvert \nabla_u \Psi_2g (`\tau`) \rvert^2}{\lvert \Psi_2g (`\tau`) \rvert^{8/3} + \eta_0}$$
 
-**Teorem A.1 (Fréchet-Derivasjon av Admisjonskjernen $D_{\text{adm}}[g]$).** *Funksjonalet $D_{\text{adm}}g (`\tau`) = \exp(-\alpha\mathcal{J}g (`\tau`))$ er kontinuerlig Fréchet-deriverbart på det åpne området $\mathcal{U} = \{g \in \mathcal{F} : \lvert\Psi_2[g]\rvert > 0\}$, og dets første Fréchet-deriverte i retning av en metrisk perturbasjon $h_{\mu\nu} = \delta g_{\mu\nu}$ er den lineære operatoren $DD_{\text{adm}}[g]\cdot h$:*
+**Teorem A.1 (Fréchet-Derivasjon av Admisjonskjernen $D_{\text{adm}}[g]$).** *Funksjonalet $D_{\text{adm}}g (`\tau`) = \exp(-\alpha\mathcal{J}g (`\tau`))$ er kontinuerlig Fréchet-deriverbart på det åpne området $\mathcal{U} = \{g \in \mathcal{F} : \lvert\Psi_2[g]\rvert > 0\}$, og dets første Fréchet-deriverte i retning av en metrisk perturbasjon \text{h}$_{\mu\nu} = \delta g_{\mu\nu}$ er den lineære operatoren $DD_{\text{adm}}[g]\cdot h$:*
 
 $$DD_{\text{adm}}g (`\tau`)\cdot h = -\alpha\,D_{\text{adm}}g (`\tau`)\left[ \frac{2\,\text{Re}\big( (\overline{\nabla_u\Psi_2}) \, D(\nabla_u\Psi_2)[g]\cdot h \big)}{\lvert\Psi_2\rvert^{8/3} + \eta_0} - \frac{8}{3}\frac{\lvert\nabla_u\Psi_2\rvert^2\,\lvert\Psi_2\rvert^{2/3}\,\text{Re}\big(\bar{\Psi}_2\, D\Psi_2[g]\cdot h\big)}{\big(\lvert\Psi_2\rvert^{8/3} + \eta_0\big)^2} \right]$$
 

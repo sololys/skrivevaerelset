@@ -5,7 +5,7 @@
 
 En algoritme kjenner ingen smerte når et stålskrog revner. Klassisk reguleringsteori og spillteori hviler på en skjør forutsetning: at tilstander forplanter seg fritt gjennom et friksjonsløst matematisk landskap, der agenter maksimerer sin nyttefunksjon uten fysisk motstand.
 
-I sikkerhetskritiske cyber-fysiske systemer fører denne antakelsen til katastrofe. Når programvare optimaliserer fritt i det ikke-deterministiske mulighetsrommet ($\mathcal{NP}$-rommet), oppstår det vi kaller *spøkelsesseire* («Ghost Wins»). Dette er fiktive strategivektorer som fremstår matematisk optimale i koden, men som bryter termodynamiske, strukturelle eller fysiske grenser i den materielle verden ($\mathcal{P}$-rommet).
+I sikkerhetskritiske cyber-fysiske systemer fører denne antakelsen til katastrofe. Når programvare optimaliserer fritt i det ikke-deterministiske mulighetsrommet ($\mathcal{NP}\text{-rommet}$), oppstår det vi kaller *spøkelsesseire* («Ghost Wins»). Dette er fiktive strategivektorer som fremstår matematisk optimale i koden, men som bryter termodynamiske, strukturelle eller fysiske grenser i den materielle verden ($\mathcal{P}\text{-rommet}$).
 
 En autonom agent som jakter maksimal uttelling ($\max U_i$), utnytter blinde flekker i modellen og genererer styringsbaner som ødelegger selve maskinvaren den er satt til å betjene. For å eliminere denne sårbarheten må friksjonsløs nyttemaksimering erstattes med projeksjonsstyrte levedyktighetsgrenser (*Viability Boundaries*). Ingen tilstandsendring får utføres før kandidatbanen er bevist fremover-invariant innenfor en tillatt fysisk mangfoldighet.
 
@@ -39,7 +39,7 @@ Dette sammenbruddet fanges opp av *Den Ikke-Løgnende Kjernen* (`NLK`) og portvo
 | --- | --- | --- |
 | **Optimalitetskriterium** | Friksjonsløs maksimering ($\max U_i$) | Levedyktig admissibilitet ($\text{Fix}(\Pi_K \circ \Phi) \subset \text{Viab}$) |
 | **Randbrudd** | Myk straff eller tilbakemelding i etterkant | Uendelig straff ($C_K \to \infty$) via Nagumo ($\dot{x} \in T_K(x)$) |
-| **Nytterealisering** | Ubegrenset i $\mathcal{NP}$-rommet | Momentan kollaps til $U_i = -\infty$ i $\Phi$ |
+| **Nytterealisering** | Ubegrenset i $\mathcal{NP}\text{-rommet}$ | Momentan kollaps til $U_i = -\infty$ i $\Phi$ |
 | **Maskinvaretilstand** | *Fail-Open* ($5{,}00\text{ V DC}$ som standard) | *Fail-Closed* ($0{,}00\text{ V DC}$ kortslutning / lås) |
 | **Epistemisk status** | Ubekreftet kandidatforslag ($\Phi$) | Verifisert realisering ($\Omega \circ \Pi_K \circ \Phi$) |
 
@@ -55,7 +55,7 @@ $$M_{\text{stab}} = \frac{\delta - \delta_{\text{crit}}}{\delta}$$
 
 Her er $\delta$ tykkelsen på grensesjiktet, mens $\delta_{\text{crit}}$ markerer den kritiske grensen for kollaps. Overvåkningen utføres gjennom to adskilte tidsvinduer: i **FPGA- og programvarevinduet** evaluerer en prosesseringssyklus på $4{,}0\text{ ns}$ ($500\text{ MHz}$) kontrollbarrierefunksjoner (CBF) og termodynamisk stabilitet, mens **silisium-giljotinen** utgjør en direkte maskinvarelås med responstid på $2{,}0\text{ ns}$ uavhengig av operativsystemet.
 
-Dersom et miljøsjokk eller termisk tap driver $M_{\text{stab}} \to 0$, utløser $2{,}0\text{ ns}$-giljotinen en momentan kortslutning til $0{,}00\text{ V DC}$. Dette kutter strømmen til pilotkretsene og utløser en mekanisk nødavstengning (ESD) under $50\text{ bar}$ trykk, der fjærbelastede ventiler i Super Duplex 2507-stål og grad 5-titan stenger kretsløpet fullstendig på $38{,}4\text{ ms}$ – innenfor sikkerhetsmarginen på $< 45{,}0\text{ ms}$. Som det vises i Kjerneprøve III (Kapittel `5.4`), leder denne analysen direkte til verkets ingeniørmessige subtraksjonsdom for den stasjonære Skagerrak-noden (`SPEC-250`): i stedet for å balansere en sårbar, kokende gasshinne i åpent hav, forkastes utvendig filmkoking til fordel for en **passiv Matrioshka-vakuumkapsling** på innsiden av et lukket $\text{Ti-6Al-4V}$-trykkskrog, der $38{,}4\text{ ms}$-sikkerhetsventilene fungerer som den siste mekaniske skranken.
+Dersom et miljøsjokk eller termisk tap driver $M_{\text{stab}} \to 0$, utløser $2{,}0\text{ ns}\text{-giljotinen}$ en momentan kortslutning til $0{,}00\text{ V DC}$. Dette kutter strømmen til pilotkretsene og utløser en mekanisk nødavstengning (ESD) under $50\text{ bar}$ trykk, der fjærbelastede ventiler i Super Duplex 2507-stål og grad 5-titan stenger kretsløpet fullstendig på $38{,}4\text{ ms}$ – innenfor sikkerhetsmarginen på $< 45{,}0\text{ ms}$. Som det vises i Kjerneprøve III (Kapittel `5.4`), leder denne analysen direkte til verkets ingeniørmessige subtraksjonsdom for den stasjonære Skagerrak-noden (`SPEC-250`): i stedet for å balansere en sårbar, kokende gasshinne i åpent hav, forkastes utvendig filmkoking til fordel for en **passiv Matrioshka-vakuumkapsling** på innsiden av et lukket $\text{Ti-6Al-4V}\text{-trykkskrog}$, der $38{,}4\text{ ms}\text{-sikkerhetsventilene}$ fungerer som den siste mekaniske skranken.
 
 ---
 
@@ -67,7 +67,7 @@ Et feilsikkert system krever dermed en absolutt grenseoppgang mellom teoretiske 
 
 | Epistemisk nivå | Operasjonelt domene | Håndhevelsesmekanisme |
 | --- | --- | --- |
-| **`INSPIRED_BY`** | Teoretisk modell ($\text{L0}$) | Kandidatgenerator ($\Phi$): Simulerer ubegrensede strategier i $\mathcal{NP}$-rommet uten fysisk forpliktelse. |
+| **`INSPIRED_BY`** | Teoretisk modell ($\text{L0}$) | Kandidatgenerator ($\Phi$): Simulerer ubegrensede strategier i $\mathcal{NP}\text{-rommet}$ uten fysisk forpliktelse. |
 | **`IMPLEMENTS`** | Programvare / RTL ($\text{L1}$) | Projeksjonsoperator ($\Pi_K$): Kontrollerer levedyktighetsgrenser ($\text{Viab}$), Nagumo-betingelser ($\dot{x} \in T_K(x)$) og CBF-skranker. |
 | **`PROVES`** | Fysisk maskinvare ($\text{L2/L3}$) | Maskinvarerealisering ($\Omega$): Aktiverer fysiske låser til $0{,}00\text{ V DC}$ (`KILL`/`HOLD`) eller $5{,}00\text{ V DC}$ (`OPEN`/`COMMIT`), sikret i vitnekjeder. |
 

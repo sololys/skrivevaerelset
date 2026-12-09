@@ -19,7 +19,7 @@ Port-overgangen mellom en undervanns K-POD-kurer ($\lambda_1 = 532\text{ nm}$, b
 
 Overgangen forbyr enhver elektrisk konduksjon ($I_{\text{galvanisk}} = 0.0\text{ }\mu\text{A}$) og løser den fysiske faseovergangen mellom saltvann ($n_{\text{sw}} \approx 1.338\text{–}1.341$, høy elektrisk ledningsevne $\sigma_{\text{sw}} \approx 4.8\text{ S/m}$) og tørr atmosfære ($n_{\text{air}} \approx 1.0003$) gjennom et syntetisk monokrystallinsk safirvindu ($\text{Al}_2\text{O}_3$, $d = 2.0\text{ mm}$) kombinert med en dikroisk bølgeleder-arkitektur.
 
-Ingen datapakke konverteres direkte fra $532\text{ nm}$ til $1550\text{ nm}$ som en blind analog repeater; transduksjonen krever at den innkommende $532\text{ nm}$-tilstanden passerer den relativistiske kausale diamanten $\mathcal{D}(E_1, E_2)$, består mekanisk spillteoretisk validering ($R_{\text{fork}} = 0$), og autoriseres til $5.00\text{ V DC}$ før den re-emitteres på $1550\text{ nm}$ FSO-bussen.
+Ingen datapakke konverteres direkte fra $532\text{ nm}$ til $1550\text{ nm}$ som en blind analog repeater; transduksjonen krever at den innkommende $532\text{ nm}\text{-tilstanden}$ passerer den relativistiske kausale diamanten $\mathcal{D}(E_1, E_2)$, består mekanisk spillteoretisk validering ($R_{\text{fork}} = 0$), og autoriseres til $5.00\text{ V DC}$ før den re-emitteres på $1550\text{ nm}$ FSO-bussen.
 
 $$\Phi_{532\text{nm}} \xrightarrow{\text{Al}_2\text{O}_3\text{ Dokking}} \Pi_{K}\big(\mathcal{D}(E_1,E_2) \land \text{Nash}\big) \xrightarrow{\Omega\text{ (5.00 V)}} W_{\text{WAL}} \xrightarrow{\text{Transduksjon}} \text{FSO}_{1550\text{nm}} \implies \text{AKUERISAAVOQ}$$
 
@@ -120,13 +120,13 @@ $$\Delta t_{\text{budget, sw}} = \frac{2 \cdot 20.0\text{ m}}{2.2356 \times 10^8
 For å forhindre at den optiske overgangen utnyttes som et passivt optisk relé (*Optical Wormhole Attack*), håndheves tre absolutte regler i maskinvare:
 
 1. **Forbud mot Analog / All-Optisk Transduksjon (Ingen OEO-Repeater):**
-   * En uautorisert fotonstrøm på $532\text{ nm}$ kan aldri direkte-modulere $1550\text{ nm}$-laseren. Strømmen til $1550\text{ nm}$ laser-driveren styres fysisk av utgangen på SPEC-250 NO-MOSFET-slusen ($V_{\text{gate}} \in \{0.00\text{ V}, 5.00\text{ V}\}$).
+   * En uautorisert fotonstrøm på $532\text{ nm}$ kan aldri direkte-modulere $1550\text{ nm}\text{-laseren}$. Strømmen til $1550\text{ nm}$ laser-driveren styres fysisk av utgangen på SPEC-250 NO-MOSFET-slusen ($V_{\text{gate}} \in \{0.00\text{ V}, 5.00\text{ V}\}$).
    * Så lenge $\Pi_K$ ikke har verifisert hele kapselen, ligger $1550\text{ nm}$ TX-trinnet fysisk klampet til $0.00\text{ V DC}$.
 2. **Termodynamisk Kostnad ved Optisk Støy-Injeksjon ($\Delta U_{\text{cheat}} < 0$):**
-   * Dersom en fiendtlig undervannsdrone skyter en kraftig $532\text{ nm}$ blendings- eller spoofing-laser mot safirvinduet, absorberes energien uten at noen prosessering eller videresending skjer på $1550\text{ nm}$-siden.
+   * Dersom en fiendtlig undervannsdrone skyter en kraftig $532\text{ nm}$ blendings- eller spoofing-laser mot safirvinduet, absorberes energien uten at noen prosessering eller videresending skjer på $1550\text{ nm}\text{-siden}$.
    * Ved fotostrøm over metningsterskelen ($I_{\text{PD, 532}} > I_{\text{sat}}$) eller brudd på ekstremal ToF-grense, forblir porten i `GATE :: HOLD / KILL` ($0.00\text{ V DC}$), og angriperen tapper eget batteri i sjøvann uten nettverksmutasjon ($G = 0$).
 3. **Spektral Kryss-Isolasjon (Optisk Bandgap-Sperre):**
-   * Silisium-detektoren ($\text{Si-APD}$, båndgap $E_g \approx 1.12\text{ eV}$, avskjæringsbølgelengde $\lambda_c \approx 1100\text{ nm}$) er fysisk blind for $1550\text{ nm}$-fotoner ($E_{\text{foton}} = 0.80\text{ eV} < E_g$).
+   * Silisium-detektoren ($\text{Si-APD}$, båndgap $E_g \approx 1.12\text{ eV}$, avskjæringsbølgelengde $\lambda_c \approx 1100\text{ nm}$) er fysisk blind for $1550\text{ nm}\text{-fotoner}$ ($E_{\text{foton}} = 0.80\text{ eV} < E_g$).
    * Foran InGaAs-detektoren ($1550\text{ nm}$) sitter et langpass-filter ($\lambda_{\text{pass}} > 1300\text{ nm}$, optisk tetthet $\text{OD} > 6$ ved $532\text{ nm}$). Dette eliminerer enhver mulighet for kryss-bølgelengde injeksjon mellom våt og tørr kanal.
 
 ---
@@ -135,7 +135,7 @@ For å forhindre at den optiske overgangen utnyttes som et passivt optisk relé 
 
 ### Operasjonelt Sammendrag (Del II)
 
-Det optiske effektbudsjettet for $\lambda_1 = 532.0\text{ nm}$ undervanns laser-vitne ($W_{\text{laser}}$) i **Infranett v0.5** etablerer den eksakte radiometriske grensen mellom en lovlig kausal hendelse ($\mathcal{D}(E_1, E_2)$) og optisk kanalbrudd under reelle skandinaviske kystforhold (**Jerlov kystvannstype III**), marin begroing (**biofouling** på $\text{Al}_2\text{O}_3$-safirvinduer) og kavitasjons-/propellbobler (**Mie-spredning**).
+Det optiske effektbudsjettet for $\lambda_1 = 532.0\text{ nm}$ undervanns laser-vitne ($W_{\text{laser}}$) i **Infranett v0.5** etablerer den eksakte radiometriske grensen mellom en lovlig kausal hendelse ($\mathcal{D}(E_1, E_2)$) og optisk kanalbrudd under reelle skandinaviske kystforhold (**Jerlov kystvannstype III**), marin begroing (**biofouling** på $\text{Al}_2\text{O}_3\text{-safirvinduer}$) og kavitasjons-/propellbobler (**Mie-spredning**).
 
 I henhold til den mekaniske spillteorien i SPEC-250 og feil-lukket realiseringsgrammatikk skilles det strengt mellom **fysisk kanalusikkerhet** og **relativistisk/kryptografisk bedrag**:
 
@@ -169,7 +169,7 @@ $$L_{\text{tot}}(r) = L_{\text{opt/Fresnel}} + L_{\text{geom}}(r) + L_{\text{Jer
 
 #### A. Grensesnitt-, Fresnel- og Dikroiske Tap ($L_{\text{opt/Fresnel}}$)
 
-Strålen krysser to syntetiske $\text{Al}_2\text{O}_3$-safirvinduer ($d = 2.0\text{ mm}$, $n_s = 1.772$), to bikube-bølgeledere (honeycomb $\omega < \omega_c$ med åpent arealforhold $\eta_{\text{hc}} \approx 0.82$), og to dikroiske speil ($\text{DM}_{532/1550}$ med $R_{532} = 0.995$):
+Strålen krysser to syntetiske $\text{Al}_2\text{O}_3\text{-safirvinduer}$ ($d = 2.0\text{ mm}$, $n_s = 1.772$), to bikube-bølgeledere (honeycomb $\omega < \omega_c$ med åpent arealforhold $\eta_{\text{hc}} \approx 0.82$), og to dikroiske speil ($\text{DM}_{532/1550}$ med $R_{532} = 0.995$):
 
 1. **Innvendig AR-belagt flate (Luft $\leftrightarrow$ Safir, $\times 2$):** Restrefleksjon $R_{\text{AR}} \approx 0.25\% \implies L_{\text{AR}} = 2 \cdot 0.011\text{ dB} = 0.022\text{ dB}$.
 2. **Utvendig Våt Flate (Safir $\leftrightarrow$ Sjøvann $n_{\text{sw}} = 1.341$, $\times 2$):**
@@ -261,7 +261,7 @@ I tabellen under er $P_{\text{TX}} = +20.00\text{ dBm}$, låsterskelen $P_{\text
   │          └──► [GATE :: OPEN (5.00 V DC)] -> WAL fsync -> AKUERISAAVOQ
 ```
 
-> **Spillteoretisk bevis mot «High-Power Laser Spoofing» i grumsete vann:** I et konvensjonelt optisk system som måler mottatt effekt ($P_{\text{RX}}$), kunne en angriper på $r = 100\text{ m}$ kompensert for Jerlov III-dempingen ved å øke sendereffekten $P_{\text{TX}}$. I Infranett v0.5 er effekten $P_{\text{RX}}$ kun en *nødvendig* betingelse for deteksjon, aldri en *tilstrekkelig* betingelse for autorisasjon. Jo mer effekt angriperen pumper inn i sjøvannet fra utsiden av $20\text{ m}$-sonen, desto større blir det termodynamiske tapet $W_{\text{kinetic/optical}}$, mens porten urokkelig avviser pakken ved $\Delta t_{\text{roundtrip}} > 178.92\text{ ns}$ (`GATE :: KILL`).
+> **Spillteoretisk bevis mot «High-Power Laser Spoofing» i grumsete vann:** I et konvensjonelt optisk system som måler mottatt effekt ($P_{\text{RX}}$), kunne en angriper på $r = 100\text{ m}$ kompensert for Jerlov III-dempingen ved å øke sendereffekten $P_{\text{TX}}$. I Infranett v0.5 er effekten $P_{\text{RX}}$ kun en *nødvendig* betingelse for deteksjon, aldri en *tilstrekkelig* betingelse for autorisasjon. Jo mer effekt angriperen pumper inn i sjøvannet fra utsiden av $20\text{ m}\text{-sonen}$, desto større blir det termodynamiske tapet $W_{\text{kinetic/optical}}$, mens porten urokkelig avviser pakken ved $\Delta t_{\text{roundtrip}} > 178.92\text{ ns}$ (`GATE :: KILL`).
 
 ---
 

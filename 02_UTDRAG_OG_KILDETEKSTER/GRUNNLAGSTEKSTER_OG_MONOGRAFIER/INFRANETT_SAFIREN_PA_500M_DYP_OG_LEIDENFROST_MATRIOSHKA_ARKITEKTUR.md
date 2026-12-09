@@ -56,7 +56,7 @@ I tilstandsmaskinen `SapphireCleanController` håndheves en gjensidig ortogonal 
 
 $$\text{CLEAN\_ACTIVE} = 1 \implies \Omega_{\text{SPEC-250}} = 0{,}00\text{ V DC} \quad (\text{GATE::HOLD})$$
 
-Så lenge UV-C-lampen lyser eller $\text{PZT-4}$-ringen synger på $42\text{ kHz}$, er konsekvensporten fysisk jordet i hvile. Men enda viktigere: I det øyeblikket piezodriveren slås av, nekter systemet å åpne øynene med det samme. Tilstandsmaskinen tvinges inn i den dedikerte karantenetilstanden `HoldBubbleDegassingWait` (`MieDegassWait`) i et ufravikelig tidsintervall:
+Så lenge UV-C-lampen lyser eller $\text{PZT-4}\text{-ringen}$ synger på $42\text{ kHz}$, er konsekvensporten fysisk jordet i hvile. Men enda viktigere: I det øyeblikket piezodriveren slås av, nekter systemet å åpne øynene med det samme. Tilstandsmaskinen tvinges inn i den dedikerte karantenetilstanden `HoldBubbleDegassingWait` (`MieDegassWait`) i et ufravikelig tidsintervall:
 
 $$\Delta t_{\text{post\_pzt}} \ge \tau_{\text{clear}} = 2500\text{ ms}$$
 
@@ -85,7 +85,7 @@ Utledningen i `SPEC-250-MECH` lukker også denne døren. På grunn av safirens e
 
 $$\Delta \tau_{\text{RT}} \approx -0{,}27\text{ femtosekunder} \quad (-2{,}7 \times 10^{-16}\text{ s})$$
 
-Målt mot systemets tidsoppløsning på $15\text{ pikosekunder}$ utgjør avviket mindre enn $0{,}002\text{ prosent}$. Fotonet merker ikke engang at et halvt tusen meter hav hviler på taket. Og skulle selve titanflensen eller innfestingen likevel begynne å miste forspenning over årene, brukes den samme $\text{PZT-4}$-ringen som vasker vinduet, til aktiv strukturhelseovervåkning (SHM): Et skift i egenfrekvensen $\Delta f_{\text{pzt}}$ utenfor det tillatte båndet ruter noden direkte til `HOLD` eller `KILL` før én eneste dråpe vann når elektronikken.
+Målt mot systemets tidsoppløsning på $15\text{ pikosekunder}$ utgjør avviket mindre enn $0{,}002\text{ prosent}$. Fotonet merker ikke engang at et halvt tusen meter hav hviler på taket. Og skulle selve titanflensen eller innfestingen likevel begynne å miste forspenning over årene, brukes den samme $\text{PZT-4}\text{-ringen}$ som vasker vinduet, til aktiv strukturhelseovervåkning (SHM): Et skift i egenfrekvensen $\Delta f_{\text{pzt}}$ utenfor det tillatte båndet ruter noden direkte til `HOLD` eller `KILL` før én eneste dråpe vann når elektronikken.
 
 ---
 
@@ -152,7 +152,7 @@ $$P_{\text{indre}} = \frac{n R T}{V - nb} - \frac{a n^2}{V^2}$$
 
 Hvis hele nodens indre kammer var fylt med flytende nitrogen og deretter nådde termisk likevekt med Skagerrak på $+6\,^\circ\text{C}$, ville det indre trykket forsøkt å passere **$700\text{ til } 800\text{ bar}$** ($70\text{–}80\text{ MPa}$).
 
-Husk hvordan safirflensen og $\text{Ti-6Al-4V}$-bikubegitteret er konstruert: De er bygget for å ta imot et *utvendig* hydrostatisk trykk på $50{,}47\text{ bar}$ som presser safiren *inn* mot den bærende titanskulderen. Et innvendig gasstrykk på $700\text{ bar}$ virker derimot den stikk motsatte veien. Det presser safiren *utover*, vekk fra bikubegitteret, rett mot pakningsringen. I stedet for en uforgjengelig undervannsnode har man bygget en mekanisk tidsinnstilt granat på havbunnen.
+Husk hvordan safirflensen og $\text{Ti-6Al-4V}\text{-bikubegitteret}$ er konstruert: De er bygget for å ta imot et *utvendig* hydrostatisk trykk på $50{,}47\text{ bar}$ som presser safiren *inn* mot den bærende titanskulderen. Et innvendig gasstrykk på $700\text{ bar}$ virker derimot den stikk motsatte veien. Det presser safiren *utover*, vekk fra bikubegitteret, rett mot pakningsringen. I stedet for en uforgjengelig undervannsnode har man bygget en mekanisk tidsinnstilt granat på havbunnen.
 
 ---
 
@@ -174,7 +174,7 @@ Ut mot selve havet, derimot, ved den $2{,}0\text{ millimeter}$ tykke safirgrense
 | :--- | :--- | :--- | :--- |
 | **1. Ytre sjøside (Skagerrak)** | $50{,}47\text{ bar}$ flytende sjøvann ($+6\,^\circ\text{C}$, $T_{\text{sw}} \ge -1{,}8\,^\circ\text{C}$) | Holdes isfri og biologisk død med $275\text{ nm}$ UV-C fotoner og $42\text{ kHz}$ kavitasjon ($\tau_{\text{clear}} = 2500\text{ ms}$). | $T_{\text{safir,ytre}} < -1{,}9\,^\circ\text{C} \implies \text{HOLD\_BRINE\_ICE\_RISK}$ |
 | **2. Safirflensen ($\text{Al}_2\text{O}_3$)** | Fast krystall på $\text{Ti-6Al-4V}$ bikube ($\text{SF} = 422{,}8$, $\Delta P = P_{\text{ytre}} - P_{\text{indre}} > 0$) | Slipper lyset gjennom med $\Delta \tau_{\text{RT}} \approx -0{,}27\text{ fs}$ uten å rikke seg en mikrometer. | $P_{\text{indre}} > P_{\text{ytre}} \implies \text{KILL\_REVERSE\_PRESSURE\_UNSEAT}$ |
-| **3. Optisk mellomsjikt** | Tørr, høyren $\text{N}_2$-gass ved $1{,}0\text{ bar}$ ($0{,}0\text{ ppm }\text{O}_2$, duggpunkt $< -60\,^\circ\text{C}$) | Hindrer kondens mot det kalde vinduet og fjerner oksygen slik at $275\text{ nm}$ UV-C ikke danner etsende ozon ($\text{O}_3$). | $[\text{O}_2] > 10\text{ ppm} \implies \text{HOLD\_OZONE\_CORROSION\_RISK}$ |
+| **3. Optisk mellomsjikt** | Tørr, høyren $\text{N}_2\text{-gass}$ ved $1{,}0\text{ bar}$ ($0{,}0\text{ ppm }\text{O}_2$, duggpunkt $< -60\,^\circ\text{C}$) | Hindrer kondens mot det kalde vinduet og fjerner oksygen slik at $275\text{ nm}$ UV-C ikke danner etsende ozon ($\text{O}_3$). | $[\text{O}_2] > 10\text{ ppm} \implies \text{HOLD\_OZONE\_CORROSION\_RISK}$ |
 | **4. Indre Phronesis-kjerne** | Vakuum- og kryogenisk isolert celle ($T_0 \le 4{,}12\text{ K}$, $P_{\text{vac}} < 10^{-5}\text{ mbar}$) | Holder støygulvet ($k_B T \ln 2$) nede under den $14\text{ ms}$ lange kognitive luftslusen ($N_a = 6\,200\,488\text{ sykluser}$). | $T_{\text{kjerne}} > 4{,}12\text{ K} \implies \text{KILL\_ASYNC\_ISOLATE\_0V0}$ |
 
 Leidenfrost viste oss i 1756 at en dråpe kan sveve over glødende jern så lenge den holder en tynn vegg av damp mellom seg selv og ilden. I en undervannsnode er det vakuumet og den tørre nitrogengassen på innsiden som er denne veggen. Lar man kulden slippe helt frem til safirglasset, bytter man bare ut alger med is – men holder man lagene adskilt, kan kjernen tenke ved fire kelvin i mørket mens krystallen utenfor ser fem hundre meter rett gjennom vannet.

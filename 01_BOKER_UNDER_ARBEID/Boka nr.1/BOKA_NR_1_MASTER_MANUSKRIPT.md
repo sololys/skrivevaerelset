@@ -330,7 +330,7 @@ Dette er ikke et uavgrenset sidesprang inn i biokjemisk reaktordesign, men kolli
 
 │ — [ Blad skåret ut ved bokryggen ] —
 
-1. **Sub-null Butler-Volmer:** Når temperaturen senkes, forstørres den elektrokjemiske spenningsfølsomheten $\frac{nF}{RT}$. Dette gjør det mulig å legge overpotensialet nøyaktig der $\text{N}_2$-spaltingen aktiveres, mens HER-reaksjonsraten fryses fast.
+1. **Sub-null Butler-Volmer:** Når temperaturen senkes, forstørres den elektrokjemiske spenningsfølsomheten $\frac{nF}{RT}$. Dette gjør det mulig å legge overpotensialet nøyaktig der $\text{N}_2\text{-spaltingen}$ aktiveres, mens HER-reaksjonsraten fryses fast.
 2. **Grotthuss-Kveling:** Hydrogenbindingsnettverket i kryo-elektrolytten stivner til en viskøs struktur som dramatisk reduserer protonmobiliteten og sulter HER for reaktanter.
 3. **Kozuch-Shaik Selektivitet:** Det kalkulerte energispannet i den katalytiske syklusen gjør dinitrogenreduksjonen ($\text{N}_2\text{RR}$) over **$3{,}6 \times 10^8$ ganger raskere** enn rekombinasjonen til $\text{H}_2$.
 4. **$84\text{ kHz}$ Dynamisk Avkobling:** Korte spenningspulser på $500\text{ ns}$ bryter opp hydronium-diffusjonslaget ved katodeoverflaten før $\text{H}_2$ rekker å nukleere, og sikrer en Faradaisk virkningsgrad på $\text{FE} \ge 89{,}4\,\%$.
@@ -340,11 +340,11 @@ Dette er ikke et uavgrenset sidesprang inn i biokjemisk reaktordesign, men kolli
 ### 6.4 Det Kvantemekaniske Vitnemålet (4-Faktors Kvantelås)
 Ingen ammoniakk forlater reaktoren uten at dens kjernefysiske spinn beviser opphavet:
 * Reaktoren mates utelukkende med isotopmerket $^{15}\text{N}_2$ ($I = 1/2$).
-* Syntetisert $^{15}\text{NH}_4^+$ gir en sylskarp **dublett** i $^1\text{H}$-NMR med koblingskonstant **$^1J = 73{,}2\text{ Hz}$**.
+* Syntetisert $^{15}\text{NH}_4^+$ gir en sylskarp **dublett** i $^1\text{H}\text{-NMR}$ med koblingskonstant **$^1J = 73{,}2\text{ Hz}$**.
 * Fanger sensoren opp en $1:1:1$ triplett ($52{,}0\text{ Hz}$ fra naturlig forekommende $^{14}\text{N}$), settes systemet umiddelbart i **`HOLD / INVALID`**. Bakgrunnsforurensning tolereres ikke.
 
 **Vernet mot Zero-Day Forfalskning:**  
-For å forhindre at en trusselaktør injiserer ferdigkjøpt $^{15}\text{N}$-ammoniakk i sensorkammeret, er beviset låst i en **fire-faktors kvantemekanisk konjunksjon**:
+For å forhindre at en trusselaktør injiserer ferdigkjøpt $^{15}\text{N}\text{-ammoniakk}$ i sensorkammeret, er beviset låst i en **fire-faktors kvantemekanisk konjunksjon**:
 
 $$\begin{aligned}
 \mathbf{w_{\text{chem}}} = &\; \text{NMR}(73{,}2\text{ Hz}) \;\land\; \text{Raman}(1990\text{ cm}^{-1}) \\

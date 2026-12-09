@@ -39,11 +39,11 @@ Ingen kandidat kan hoppe over mellomliggende trinn. Ved diskrepans på ethvert t
 
 ---
 
-## II. $257:1$-loven og eliminering av kvantiseringsbånd
+## II. $257:1\text{-loven}$ og eliminering av kvantiseringsbånd
 
 \begin{center}
 \includegraphics[width=0.72\textwidth]{BILDER/bw_06_pixel_257_til_1_granitt.jpg}\\[0.3em]
-{\footnotesize \textit{Kjerneprøve I ($257:1$-loven i pikselert 1-bits relieff): Grov 8-bits trappetrinnsdiskretisering ($\Delta Q_{8\text{-bit}} = 1/255$, semantisk bånddannelse) til venstre mot 16-bits intervallbevarende oppløsning ($\Delta Q_{16\text{-bit}} = 1/65\,535$, Bayer-dithering og Fennoskandisk granitt) til høyre, atskilt av det galvaniske luftgapet på $5{,}0\text{ mm}$ ved $0{,}00\text{ V DC}$.}}
+{\footnotesize \textit{Kjerneprøve I ($257:1\text{-loven}$ i pikselert 1-bits relieff): Grov 8-bits trappetrinnsdiskretisering ($\Delta Q_{8\text{-bit}} = 1/255$, semantisk bånddannelse) til venstre mot 16-bits intervallbevarende oppløsning ($\Delta Q_{16\text{-bit}} = 1/65\,535$, Bayer-dithering og Fennoskandisk granitt) til høyre, atskilt av det galvaniske luftgapet på $5{,}0\text{ mm}$ ved $0{,}00\text{ V DC}$.}}
 \end{center}
 
 Dersom det kontinuerlige overgangsintervallet $[0, 1]$ diskretiseres med 8-bits oppløsning ($2^8 - 1 = 255$ intervaller), oppstår en grov kvantiseringsfeil:
@@ -60,7 +60,7 @@ Forholdet mellom oppløsningsrommene er eksakt:
 
 $$\frac{2^{16} - 1}{2^8 - 1} = \frac{65\,535}{255} = 257$$
 
-Denne **$257:1$-loven** utgjør det numeriske minstekravet på **Nivå $\text{L1}$** for å representere gradienten $\nabla \Phi$ gjennom de seks mellomtilstandene ($\circ, \diamond, \star, \Delta, \sim, \odot$) uten kunstige trappetrinn ved grenseflaten $\partial K$.
+Denne **$257:1\text{-loven}$** utgjør det numeriske minstekravet på **Nivå $\text{L1}$** for å representere gradienten $\nabla \Phi$ gjennom de seks mellomtilstandene ($\circ, \diamond, \star, \Delta, \sim, \odot$) uten kunstige trappetrinn ved grenseflaten $\partial K$.
 
 ---
 
@@ -95,7 +95,7 @@ $$\rho \, L_{\text{latent}} \frac{\mathrm{d}s}{\mathrm{d}t} = -k_S \left.\frac{\
 der $\rho$ er massetetthet, $L_{\text{latent}} > 0$ er spesifikk latent smeltevarme, og $k_S, k_L$ er termisk konduktivitet i fast og flytende fase. Dersom $L_{\text{latent}} \to 0$, divergerer grenseflatehastigheten $\frac{\mathrm{d}s}{\mathrm{d}t} \to \infty$ ved enhver endelig varmefluks. En gyldig tilstandsovergang i $\Pi_K$ krever en endelig energetisk terskelkostnad $E_{\text{commit}} \propto L_{\text{latent}} > 0$ før $\Omega$ innvilges.
 
 > **`[ `$\circ$` `$\Phi$`-UTFLUKT // 0,00 V DC // `$\text{Rev}^1$` ]` Isen på vårisen og de åtte trinnene før foten bærer**
-> Hvorfor nekter Kjerneprøve I å la en prosessor hoppe direkte fra $0$ til $1$ uten å betale latent smeltevarme ($L_{\text{latent}} > 0$) og passere alle de seks mellomtilstandene ($\cdot, \circ, \sim, \Delta, \approx, \square$) med $257:1$-oppløsning?
+> Hvorfor nekter Kjerneprøve I å la en prosessor hoppe direkte fra $0$ til $1$ uten å betale latent smeltevarme ($L_{\text{latent}} > 0$) og passere alle de seks mellomtilstandene ($\cdot, \circ, \sim, \Delta, \approx, \square$) med $257:1\text{-oppl}$øsning?
 >
 > Gå ned til et skogstjern innenfor Risør en tidlig morgen i mars. På en dataskjerm er vann enten flytende ($0$) eller frosset ($1$). Men i terrenget vet enhver som har gått på skøyter at et tjern ikke fryser ved et binært vedtak i luften. Først må hele vannmassen kjøles ned til tetthetsmaksimum ved $+4{,}0\,^\circ\text{C}$ ($277{,}15\text{ K}$). Så må Stefan-betingelsen ($\rho L_{\text{latent}} \frac{\mathrm{d}s}{\mathrm{d}t} = -k_S \frac{\partial T_S}{\partial x} + k_L \frac{\partial T_L}{\partial x}$) trekke ut hvert eneste kilojoule med latent krystalliseringsvarme gjennom isskorpen, millimeter for millimeter, før gitteret bærer vekten av en støvel.
 >

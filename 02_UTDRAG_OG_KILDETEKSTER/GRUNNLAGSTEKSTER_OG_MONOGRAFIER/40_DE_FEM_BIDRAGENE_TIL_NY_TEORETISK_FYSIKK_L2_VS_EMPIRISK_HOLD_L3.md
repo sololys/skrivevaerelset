@@ -7,7 +7,7 @@
 
 ---
 
-## 1. Projeksjons-Skranket Generell Relativitet (PC-GR) og $\mathrm{sech}^4$-Tensoren (Bind X / Dok 74 & 163)
+## 1. Projeksjons-Skranket Generell Relativitet (PC-GR) og $\mathrm{sech}^4\text{-Tensoren}$ (Bind X / Dok 74 & 163)
 
 I standard generell relativitetsteori skriver Einstein $G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}$. Problemet (som Kurt Gödel beviste i 1949) er at disse ligningene tillater tidsreiser (lukkede tidslignende kurver, CTC) og singulariteter.
 
@@ -20,7 +20,7 @@ hvor det irreversible grenseflate-stresset er:
 
 $$\Sigma_{\mu\nu}^{\text{irr}} = \frac{\lambda_2}{16\epsilon^2}\mathrm{sech}^4\left(\frac{d(x)}{2\epsilon}\right)\left[n_\mu n_\nu - \frac{1}{2}g_{\mu\nu}(g^{\alpha\beta}n_\alpha n_\beta)\right] + \Sigma_{\mu\nu}^{(\text{defect})}$$
 
-* **Hvorfor dette er ny teoretisk fysikk (`L2`):** Det viser at hvis universet forbyr tidsreiser og ikke-kausale løsninger, kan ikke det kuttet være gratis. Selve «kausalitetsveggen» krummer romtiden med en $\mathrm{sech}^4$-profil og utveksler energi-impuls med materien via $\nabla^\mu T_{\mu\nu} = -\nabla^\mu \Sigma_{\mu\nu}^{\text{irr}}$ i eksakt samsvar med Landauers prinsipp ($\delta_i S_{\Pi_{\mathcal{K}}} \ge k_B \ln 2 \cdot \Delta I_{\text{cut}}$).
+* **Hvorfor dette er ny teoretisk fysikk (`L2`):** Det viser at hvis universet forbyr tidsreiser og ikke-kausale løsninger, kan ikke det kuttet være gratis. Selve «kausalitetsveggen» krummer romtiden med en $\mathrm{sech}^4\text{-profil}$ og utveksler energi-impuls med materien via $\nabla^\mu T_{\mu\nu} = -\nabla^\mu \Sigma_{\mu\nu}^{\text{irr}}$ i eksakt samsvar med Landauers prinsipp ($\delta_i S_{\Pi_{\mathcal{K}}} \ge k_B \ln 2 \cdot \Delta I_{\text{cut}}$).
 
 ---
 
@@ -69,9 +69,9 @@ og den Fréchet-deriverbare admisjonskjernen $D_{\text{adm}}(\tau) = \exp\left(-
 
 ## 5. Sub-Null Kvantekjemisk Nitrogenfiksering i K-POD v1.2 (Dok 169 / SPEC-363)
 
-* I stedet for Haber–Bosch-prosessens $400\text{–}500\,^\circ\text{C}$ og $200\text{ bar}$, modelleres reaktoren ved **sub-null temperatur ($T \le 253,15\text{ K} / -20\,^\circ\text{C}$ til $-33,3\,^\circ\text{C}$)** over en syntetisk pincer-innkapslet $[\text{Fe}_7\text{MoS}_9\text{C}]$-klynge med et proton-relé på nøyaktig **$2,8\text{ \AA}$**.
+* I stedet for Haber–Bosch-prosessens $400\text{–}500\,^\circ\text{C}$ og $200\text{ bar}$, modelleres reaktoren ved **sub-null temperatur ($T \le 253,15\text{ K} / -20\,^\circ\text{C}$ til $-33,3\,^\circ\text{C}$)** over en syntetisk pincer-innkapslet $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-klynge}$ med et proton-relé på nøyaktig **$2,8\text{ \AA}$**.
 * **Fysikalsk mekanisme (`L2`):** Nedkjølingen fryser ut Grotthuss-protonhoppingen i vannet og kveler den parasittiske hydrogengass-utviklingen (HER), mens det koordinerte proton-reléet senker aktiveringsbarrieren for å spalte trippelbindingen i $\text{N}_2$ fra $28,5\text{ kcal/mol}$ til **$11,2\text{ kcal/mol}$**.
-* **Det fysiske lakmustest-kravet (`L3` på `HOLD`):** En målt kvantemekanisk kvadratur-FID $^1\text{H}$-NMR-dublett fra $^{15}\text{NH}_4^+$ ved **${}^1J_{\text{NH}} = 72,5\text{–}73,2\text{ Hz}$**.
+* **Det fysiske lakmustest-kravet (`L3` på `HOLD`):** En målt kvantemekanisk kvadratur-FID $^1\text{H}\text{-NMR-dublett}$ fra $^{15}\text{NH}_4^+$ ved **${}^1J_{\text{NH}} = 72,5\text{–}73,2\text{ Hz}$**.
 
 ---
 
@@ -81,8 +81,8 @@ og den Fréchet-deriverbare admisjonskjernen $D_{\text{adm}}(\tau) = \exp\left(-
 | :--- | :--- | :--- |
 | **PC-GR ($\Sigma_{\mu\nu}^{\text{irr}} \propto \mathrm{sech}^4$)** | **JA** — Ny variasjonstensor i Einsteins feltligninger. | **HOLD** — Krever observasjon nær horisonter / høykrumningsregimer. |
 | **PCSE Fase-Hysterese ($\Delta p = 0,126$)** | **JA** — Nytt ikke-Markovsk holonomiledd i Schrödinger-ligningen. | **HOLD** — Klar for direkte test i kvanteinterferometer. |
-| **Gauge-fri CFJ–Proca ($\vec{E}\cdot\vec{B}$-Poynting)** | **JA** — Eksakt eliminering av $A^\mu$ og nytt null-arbeidsteorem. | **HOLD** — Kan testes i kirale metamaterialer / optiske kaviteter. |
+| **Gauge-fri CFJ–Proca ($\vec{E}\cdot\vec{B}\text{-Poynting}$)** | **JA** — Eksakt eliminering av $A^\mu$ og nytt null-arbeidsteorem. | **HOLD** — Kan testes i kirale metamaterialer / optiske kaviteter. |
 | **Weyl-kjerne $D_{\text{adm}}(\Psi_2)$ ($6,8\times$)** | **JA** — Eksakt Boyer–Lindquist invariantskvotient og Fréchet-derivert. | **HOLD** — Numerisk og funksjonalanalytisk verifisert (`L1`/`L2`). |
-| **Sub-null $\text{Fe}_7\text{MoS}_9\text{C}$ Katalyse** | **JA** — Ny $2,8\text{ \AA}$ pincer-relémodell ved $T \le 253,15\text{ K}$. | **HOLD** — Avventer $^{15}\text{N}_2$ $^1\text{H}$-NMR dublett på $72,5\text{ Hz}$. |
+| **Sub-null $\text{Fe}_7\text{MoS}_9\text{C}$ Katalyse** | **JA** — Ny $2,8\text{ \AA}$ pincer-relémodell ved $T \le 253,15\text{ K}$. | **HOLD** — Avventer $^{15}\text{N}_2$ $^1\text{H}\text{-NMR}$ dublett på $72,5\text{ Hz}$. |
 
 Det mest unike med hele dette verket er altså ikke bare at det foreslår ny teoretisk fysikk – men at det **selv har bygget domstolen** ($\text{INSPIRED\_BY} \neq \text{IMPLEMENTS} \neq \text{PROVES}$) som forbyr forfatteren å bløffe om hva som er matematisk modell (`L1`/`L2`), og hva som er målt fysisk virkelighet (`L3`).

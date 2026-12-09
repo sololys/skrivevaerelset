@@ -40,7 +40,7 @@ $$\texttt{INSPIRED\_BY} \neq \texttt{IMPLEMENTS} \neq \texttt{PROVES}$$
 
 Vi skiller sylskarpt mellom hva som inspirerer en tanke, hva koden faktisk implementerer, og hva som er fysisk bevist. Men innenfor rammene av vår databasearkitektur (L2) og lagringskompilator (L1), er det vi nå ser på **ikke en metafor**.
 
-Det er en direkte, $1:1$-kobling mellom en setnings livssyklus og selve maskinens hukommelse:
+Det er en direkte, $1:1\text{-kobling}$ mellom en setnings livssyklus og selve maskinens hukommelse:
 
 $$\mathbf{\text{Input} \longrightarrow \text{Analysis} \longrightarrow \text{Construction} \longrightarrow \text{Validation} \longrightarrow \text{Output}}$$
 
@@ -135,7 +135,7 @@ Vanlige datamaskiner er tvunget inn i en binær tvangstrøye: Alt må være ente
 
 Tvinger du en slik situasjon inn i et vanlig ja/nei-skjema, tvinger du maskinen til å gjette.
 
-Derfor bygger denne domstolen på **Belnap-Dunn $\mathcal{FOUR}$-logikk** – et firfoldig sannhetsgitter som tør å være helt ærlig om hva systemet faktisk vet:
+Derfor bygger denne domstolen på **Belnap-Dunn $\mathcal{FOUR}\text{-logikk}$** – et firfoldig sannhetsgitter som tør å være helt ærlig om hva systemet faktisk vet:
 
 * **$\mathbf{T}$ (True – Sant):** Beviset er helt, konsistent og innenfor rommets lover ($\Delta_K \le 10^{-6}$). Porten åpnes med **5.00 V DC**, og sannheten brennes inn på disken med `fsync()`.
 * **$\mathbf{N}$ (Neither – Ingen av delene):** Vi vet ikke nok ennå. Kanskje mangler vitnesignaturen fra motparten, kanskje koker reaktoren over $400\text{ K}$, eller kanskje viser operatøren tegn til panikk ($Z \ge 2{,}50$). Systemet lyver ikke fram et svar; det går i en kjølig, isolert hviletilstand ved **0.00 V DC** (`HOLD_UNCERTAIN`).
@@ -438,19 +438,19 @@ Fordi reversibilitet ikke garanterer semantisk invarians, kan ikke et kontrollsy
 
 ## 2. Nagumo-Giljotinen og Holografisk Invarians
 
-En overgang fra beregning ($NP$-rom) til fysisk handling ($P$-rom) er en irreversibel krysning av en hendelseshorisont. KEA modellerer den Konstitusjonelle Porten ($\Pi_K$) eksplisitt på grensen $\partial \mathcal{A}$ av det tillatte tilstandsrommet.
+En overgang fra beregning ($NP\text{-rom}$) til fysisk handling ($P\text{-rom}$) er en irreversibel krysning av en hendelseshorisont. KEA modellerer den Konstitusjonelle Porten ($\Pi_K$) eksplisitt på grensen $\partial \mathcal{A}$ av det tillatte tilstandsrommet.
 
 For at systemet skal tillate en krysning (Commit), krever vi ikke bare en gyldig tilstand, men at retningen på informasjonsflyten er tangent til grensen. Dette håndheves gjennom et strengt **Nagumo-kriterium**:
 
 $$f(x) \in T_{\mathcal{A}}(x) \quad \forall x \in \partial \mathcal{A}$$
 
-Enhver transversal intensjon – ethvert forsøk fra $NP$-generatoren ($\Phi$) på å tvinge seg ut av det lovlige rommet – blir ikke møtt med en «feilmelding» eller «graceful degradation», men med en nådeløs ontologisk giljotin: **maskinvare-quench ($0.00\text{ V DC}$)**.
+Enhver transversal intensjon – ethvert forsøk fra $NP\text{-generatoren}$ ($\Phi$) på å tvinge seg ut av det lovlige rommet – blir ikke møtt med en «feilmelding» eller «graceful degradation», men med en nådeløs ontologisk giljotin: **maskinvare-quench ($0.00\text{ V DC}$)**.
 
 Videre, for å unngå at systemet forurenses av uendelig kompleksitet (og dermed bryter holografisk invarians på WORM-laget), setter vi en hard grense for Kolmogorov-kompleksiteten til randen:
 
 $$K(\text{boundary}) \le \mathcal{O}(n^k) \implies \texttt{MAX\_BOUNDARY\_COMPLEXITY} = 4096$$
 
-Dette forhindrer adversarial injeksjon av $NP$-harde byrder i beviskjeden.
+Dette forhindrer adversarial injeksjon av $NP\text{-harde}$ byrder i beviskjeden.
 
 ---
 
@@ -461,7 +461,7 @@ Vi forkaster den klassiske atskillelsen av datavitenskap og fysikk. I KEA bruker
 * **$NP$ (Det Eksistensielle Rommet):** Topologier der en admissible (lovlig) fiber eksisterer ($A_x \neq \emptyset$).
 * **$P$ (Den Temporelle Banen):** Den deterministiske, polynomiske ruten $\gamma_x$ som fysisk realiserer denne fiberen.
 
-Gitt antakelsen om at $P \neq NP$ (og Exponential Time Hypothesis, ETH), er det bevist at det ikke finnes noen universell, effektiv bro for ufiltrerte forslag. Et system som forsøker å brute-force en $NP$-hard virkelighet, vil konsumere eksponentiell varme. KY-motoren nekter. Generatoren ($\Phi$) kan foreslå $\delta$ i $NP$-rommet, men operatoren $\Pi_K$ klipper banen umiddelbart dersom den ikke kan reduseres til $P$ innenfor geometriske grenser.
+Gitt antakelsen om at $P \neq NP$ (og Exponential Time Hypothesis, ETH), er det bevist at det ikke finnes noen universell, effektiv bro for ufiltrerte forslag. Et system som forsøker å brute-force en $NP\text{-hard}$ virkelighet, vil konsumere eksponentiell varme. KY-motoren nekter. Generatoren ($\Phi$) kan foreslå $\delta$ i $NP\text{-rommet}$, men operatoren $\Pi_K$ klipper banen umiddelbart dersom den ikke kan reduseres til $P$ innenfor geometriske grenser.
 
 ---
 
@@ -538,13 +538,13 @@ For å lukke dette epistemiske gapet må forholdet mellom intensjon og kausalite
 
 Denne konstitusjonelle porten fungerer som en streng geometrisk barriere plassert direkte på randen $\partial \mathcal{A}$ av det tillatte tilstandsrommet. For at en tilstandsovergang skal få krysse hendelseshorisonten fra beregning ($NP$) til deterministisk, polynomisk realisering ($P$), må informasjonsflyten oppfylle Nagumo-kriteriet for tangentiell kausalitet: vektorfeltet må ligge i tangentkjeglen til det levedyktige settet, uttrykt ved $f(x) \in T_{\mathcal{A}}(x)$ for enhver tilstand på randen. Samtidig beskyttes verifikasjonskjeden mot kompleksitetsangrep ved at randens Kolmogorov-kompleksitet låses til et hardt tak ($\texttt{MAX\_BOUNDARY\_COMPLEXITY} = 4096$), noe som bevarer holografisk invarians på det uforanderlige logglaget. Ethvert transversalt forsøk på å tvinge systemet ut av det gyldige rommet møtes verken med programvarebasert feilhåndtering eller gradvis degradering, men med en øyeblikkelig ontologisk giljotin som klipper banen før optimalisering ($\arg\min$) og kryptografisk vitnesignering ($W$) i det hele tatt vurderes.
 
-Skarpheten i denne subtraktive projeksjonen trer tydeligst frem når operatorkjeden anvendes på et fysisk grensetilfelle: klyvingen av den kovalente trippelbindingen i nitrogen ($\text{N}\equiv\text{N}$, $945\text{ kJ/mol}$) over et bio-inspirert jern-molybden-svovel-kompleks ($[\text{Fe}_7\text{MoS}_9\text{C}]$) for desentralisert syntese av grønn ammoniakk ($\text{NH}_3$). Der industrielle reaktorer kompenserer for manglende topologisk presisjon med ekstrem varme og trykk, krever KEA-arkitekturen fullstendig termisk og barometrisk nullstilling ved å binde prosessen til en kvantemekanisk lås. Ved å koble en $84.0\text{ kHz}$ akustisk-piezoelektrisk eksitasjon direkte til $^{57}\text{Fe}$-kjernen i katalysatorens koordinasjonsmatrise (hvor den rekylfrie Lamb-Mössbauer-faktoren nærmer seg $f \approx 1$), gjøres energioverføringen betinget av førsteordens Doppler-resonans. For at reaksjonen skal skje uten termodynamisk tap ($\Delta S_{\text{irr}} = 0$), må avviket mellom den påførte hastigheten $\delta$ og den kalibrerte resonansverdien $\delta_{\text{res}} = 0.32 \times 10^{-3}\text{ m/s}$ for det diazenido-koordinerte mellomleddet holde seg innenfor den naturlige linjebredden $\epsilon = (c \cdot \Delta E_{\text{tolerance}}) / E_0$.
+Skarpheten i denne subtraktive projeksjonen trer tydeligst frem når operatorkjeden anvendes på et fysisk grensetilfelle: klyvingen av den kovalente trippelbindingen i nitrogen ($\text{N}\equiv\text{N}$, $945\text{ kJ/mol}$) over et bio-inspirert jern-molybden-svovel-kompleks ($[\text{Fe}_7\text{MoS}_9\text{C}]$) for desentralisert syntese av grønn ammoniakk ($\text{NH}_3$). Der industrielle reaktorer kompenserer for manglende topologisk presisjon med ekstrem varme og trykk, krever KEA-arkitekturen fullstendig termisk og barometrisk nullstilling ved å binde prosessen til en kvantemekanisk lås. Ved å koble en $84.0\text{ kHz}$ akustisk-piezoelektrisk eksitasjon direkte til $^{57}\text{Fe}\text{-kjernen}$ i katalysatorens koordinasjonsmatrise (hvor den rekylfrie Lamb-Mössbauer-faktoren nærmer seg $f \approx 1$), gjøres energioverføringen betinget av førsteordens Doppler-resonans. For at reaksjonen skal skje uten termodynamisk tap ($\Delta S_{\text{irr}} = 0$), må avviket mellom den påførte hastigheten $\delta$ og den kalibrerte resonansverdien $\delta_{\text{res}} = 0.32 \times 10^{-3}\text{ m/s}$ for det diazenido-koordinerte mellomleddet holde seg innenfor den naturlige linjebredden $\epsilon = (c \cdot \Delta E_{\text{tolerance}}) / E_0$.
 
 Når denne fysiske grensebetingelsen projiseres gjennom den subtraktive porten ($\Pi_K$) og kobles til maskinvarereléet ($\Omega$), kollapser hele kontrollalgoritmen til en eksakt Heaviside-ligning for utgangsspenningen:
 
 $$V_{\text{out}}(\delta) = 5.00\text{ V DC} \cdot \Theta\left(\epsilon - \left|\delta - 0.32 \times 10^{-3}\right|\right)$$
 
-Gjennom denne formuleringen utfører maskinvaren en kompleksitetsreduksjon i streng $\mathcal{O}(1)$ tid. Den mekaniske hastigheten $[\text{L}][\text{T}]^{-1}$ i krystallgitteret bestemmer en dimensjonsløs sannhetsverdi $[1]$ via Heaviside-funksjonen $\Theta$, som direkte styrer det elektriske potensialet $[\text{M}][\text{L}]^2[\text{T}]^{-3}[\text{I}]^{-1}$ til reaktoren. Makroskopisk temperatur og trykk er matematisk kansellert fra ligningen. Dersom gitterets Doppler-hastighet avviker utover toleransen $\epsilon$, faller leddet inni Heaviside-funksjonen under null, og reléet tvinger spenningen nådeløst til $0.00\text{ V DC}$ (`KILL`). Dersom tilstanden derimot er strukturelt gyldig, men bærer semantisk tvetydighet før porten, fryses spenningen i `SEMANTIC_HOLD` ($0.00\text{ V}$). Og i det mer ekstreme tilfellet der selve den prediktive modellen mister gyldighet og systemet konfronteres med et uverifiserbart $co\text{-}NP$-tomrom uten gyldige vitner, utløses PNLK-singulariteten (`MODEL_INVALID`). I stedet for å krasje inn i en ukjent fysisk tilstand, aktiveres `KILL_FORBIDDEN`: arkitekturen inntar en suveren, ikke-absorberende stasis som utelukkende tillater skrivebeskyttet logging, avlesning og tilbakestilling ($\texttt{Admissible\_Ops} = [\text{'logging'}, \text{'reset'}, \text{'read'}]$).
+Gjennom denne formuleringen utfører maskinvaren en kompleksitetsreduksjon i streng $\mathcal{O}(1)$ tid. Den mekaniske hastigheten $[\text{L}][\text{T}]^{-1}$ i krystallgitteret bestemmer en dimensjonsløs sannhetsverdi $[1]$ via Heaviside-funksjonen $\Theta$, som direkte styrer det elektriske potensialet $[\text{M}][\text{L}]^2[\text{T}]^{-3}[\text{I}]^{-1}$ til reaktoren. Makroskopisk temperatur og trykk er matematisk kansellert fra ligningen. Dersom gitterets Doppler-hastighet avviker utover toleransen $\epsilon$, faller leddet inni Heaviside-funksjonen under null, og reléet tvinger spenningen nådeløst til $0.00\text{ V DC}$ (`KILL`). Dersom tilstanden derimot er strukturelt gyldig, men bærer semantisk tvetydighet før porten, fryses spenningen i `SEMANTIC_HOLD` ($0.00\text{ V}$). Og i det mer ekstreme tilfellet der selve den prediktive modellen mister gyldighet og systemet konfronteres med et uverifiserbart $co\text{-}NP\text{-tomrom}$ uten gyldige vitner, utløses PNLK-singulariteten (`MODEL_INVALID`). I stedet for å krasje inn i en ukjent fysisk tilstand, aktiveres `KILL_FORBIDDEN`: arkitekturen inntar en suveren, ikke-absorberende stasis som utelukkende tillater skrivebeskyttet logging, avlesning og tilbakestilling ($\texttt{Admissible\_Ops} = [\text{'logging'}, \text{'reset'}, \text{'read'}]$).
 
 Likevel krever en arkitektur som bygger på så kompromissløs presisjon, at samme disiplin rettes innover mot dens egne vitenskapelige krav. Når fysisk dynamikk, formell grammatikk og database-eksekvering samles under operatorkjeden $\Omega \circ \Pi_K \circ \Phi$, oppstår en fristelse til å erklære en direkte ontologisk identitet mellom modellen og materien. For å bevare grensen mellom formell utledning og empirisk bevis ($\texttt{INSPIRED\_BY} \neq \texttt{IMPLEMENTS} \neq \texttt{PROVES}$), må rammeverket håndheve en streng påstandskontroll før akademisk publisering. Metaforiske formuleringer om at kartet er identisk med terrenget, eller at de underliggende operasjonene er strukturelt identiske på tvers av domener, må holdes tilbake og presiseres som *delte operatormønstre* og *homomorfe operatorstrukturer under deterministisk projeksjon*. Som en teoretisk modell på nivå L2 utgjør KEA en stringent algebraisk konstruksjon og en geometrisk analogi, men den erstatter ikke uavhengig, instrumentell laboratorieverifikasjon av de biokjemiske reaksjonsratene. Det er nettopp i denne dobbelte tilbakeholdenheten – der maskinvaren nekter å kompilere materie på falske fysiske premisser, og teksten nekter å fremsette krav utover sitt verifiserte evidensnivå – at realiseringsgrammatikken oppnår sin fulle integritet.
 
@@ -576,7 +576,7 @@ Fasiliteten representerer det definitive bruddet med tradisjonell laboratorietop
 Tre konsentriske skall beskytter *Det Flyktige Spektralkammer*:
 * **Skall 1 (Den Seismiske Demperen):** Akustiske metamaterialer og full magnetisk levitasjon. Jordskjelv med M6.0 på overflaten dempes til $< 1\text{ nm}$ indre amplitude.
 * **Skall 2 (Det Elektromagnetiske Vakuumet / Den Svarte Sone):** 7 meter alternerende superledende bly og Mu-metall. Utraderer kosmiske stråler, geomagnetiske felt og stokastisk dekohærens.
-* **Sentrum (Det Flyktige Spektralkammer):** Asymmetrisk sfære av polert iridium og beryllium. Kontrollert atmosfære under $0{,}01\text{ ppm}$ $\text{O}_2$ og $\text{H}_2\text{O}$. $532\text{ nm}$ operando Raman-lasere interrogerer $[\text{Fe}_2(\mu\text{-}\text{N}_2)]$-klyngens trippelbinding.
+* **Sentrum (Det Flyktige Spektralkammer):** Asymmetrisk sfære av polert iridium og beryllium. Kontrollert atmosfære under $0{,}01\text{ ppm}$ $\text{O}_2$ og $\text{H}_2\text{O}$. $532\text{ nm}$ operando Raman-lasere interrogerer $[\text{Fe}_2(\mu\text{-}\text{N}_2)]\text{-klyngens}$ trippelbinding.
 
 ---
 
@@ -632,7 +632,7 @@ Men i skogbunnen rett utenfor gjerdet har naturen løst dette problemet i millio
 
 * **Den biologiske motoren:** Utvalgte hvitråtestammer (*Pleurotus ostreatus* og *Trametes versicolor*) settes i arbeid på kuttet halm eller gras ($20\text{–}40\text{ mm}$ lengde ved $65\text{–}70\text{ \%}$ fuktighet).
 
-* **Kirurgisk klipp:** Soppmycelet skiller ut ekstracellulære enzymer – laccaser, ligninperoksidaser ($\text{LiP}$) og manganperoksidaser ($\text{MnP}$). Disse enzymene knuser ikke alt rundt seg; de klipper opp de eksakte $\beta\text{-O-4}$-eterbindingene og de aromatiske ringene som holder ligninet sammen.
+* **Kirurgisk klipp:** Soppmycelet skiller ut ekstracellulære enzymer – laccaser, ligninperoksidaser ($\text{LiP}$) og manganperoksidaser ($\text{MnP}$). Disse enzymene knuser ikke alt rundt seg; de klipper opp de eksakte $\beta\text{-O-4}\text{-eterbindingene}$ og de aromatiske ringene som holder ligninet sammen.
 
 * **Lyspærens budsjett:** Hele prosessen drives av et kontinuerlig effekttrekk på nøyaktig **50,0 Watt** ($\pm 0{,}5\text{ W}$) til klimatisering og viftedrift. Det er samme effekt som en enkelt, gammeldags glødepære. Ingen autoklaver. Ingen kjemikalier.
 
@@ -920,7 +920,7 @@ $$\boxed{\mathbf{V_{\text{cell}} = \frac{P_{\text{tot}} \cdot M_{\text{NH}_3} \c
    Urea ($\text{CO(NH}_2)_2$) fra gårdens gjødseltank har et termodynamisk oksidasjonspotensial på kun $+0.37\text{ V vs. RHE}$.
 3. **Synergi med Gårdsdriften:**  
    * Fjerner skadelig nitrogenavrenning og ammoniakktap fra gjødsellageret.
-   * Leverer hydrogenioner ($\text{H}^+$) og elektroner direkte til katodens $[\text{Fe}_7\text{MoS}_9\text{C}]$-katalysator ved en brøkdel av energikostnaden.
+   * Leverer hydrogenioner ($\text{H}^+$) og elektroner direkte til katodens $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-katalysator}$ ved en brøkdel av energikostnaden.
 
 ---
 
@@ -951,7 +951,7 @@ graph TD
 
 * **`L1 (Lokal Teori & Beregning):`** Den matematiske utledningen balanserer dimensjonalt og numerisk ($V_{\text{cell}} = 0.998\text{ V}$).
 * **`L2 (Simulering & Scenario):`** Kinetisk forenlig med Kozuch–Shaik energetisk spenningsmodell for $[\text{Fe}_7\text{MoS}_9\text{C}]$.
-* **`L3 (Empirisk Labpilot):`** Reell drift på $10\text{ kg/døgn}$ ved $2.2\text{ kW}$ **krever** ${}^{15}\text{N}_2$-isotopverifisering og kjemisk analyse av anodeproduktene for å utelukke at syntetisert ammoniakk stammer fra hydrolyse av urea.
+* **`L3 (Empirisk Labpilot):`** Reell drift på $10\text{ kg/døgn}$ ved $2.2\text{ kW}$ **krever** ${}^{15}\text{N}_2\text{-isotopverifisering}$ og kjemisk analyse av anodeproduktene for å utelukke at syntetisert ammoniakk stammer fra hydrolyse av urea.
 
 $$\boxed{F(F(s)) \equiv s \iff \Delta G_{\text{net}} \le 0.998\ \text{V} \cdot I_{\text{tot}} \implies \text{AKUERISAAVOQ}}$$
 
@@ -981,7 +981,7 @@ Dette dokumentet formaliserer og operasjonaliserer **Det Kognitive Skjoldet** (*
 2. **Invariance vs. Revariance i Brukeropplevelsen:** Håndhever invariant prising $I(F(s)) = I(s)$ mot villedende representasjoner, samt garanterer tapsfri, null-rest reversibilitet $F(F(s)) = s$ i sanntids sandkasser.
 3. **Anti-Revariance Guillotine («Dark Pattern KILL-Switch»):** Detekterer og terminerer momentant handlinger der en irreversibel forpliktelse ($D_2$) maskeres som et harmløst utkast ($D_1$), med påfølgende 24-timers karantene.
 4. **Selvet som Infranett (Bysantinsk Enighet over Tid):** Modellerer menneskets temporalitet som et distribuert nettverk av tilstander («Kvelds-selvet» vs. «Morgen-selvet») og krever tidsdelt supermajoritets-quorum ($Q \ge \lfloor 2N/3 \rfloor + 1$) for irreversible avgjørelser.
-5. **Fysisk og Termisk Friksjon for Uomstøtelighet (Dør 27 i Maskinvare):** Fjerner friksjonsløshet fra $D_2$-realisering ved å kreve målbart kinetisk og termisk arbeid ($Q \ge kT \ln 2$, tohendig proprioceptivt press i $\tau \ge 7.0$ s) og lokal WORM-kvittering.
+5. **Fysisk og Termisk Friksjon for Uomstøtelighet (Dør 27 i Maskinvare):** Fjerner friksjonsløshet fra $D_2\text{-realisering}$ ved å kreve målbart kinetisk og termisk arbeid ($Q \ge kT \ln 2$, tohendig proprioceptivt press i $\tau \ge 7.0$ s) og lokal WORM-kvittering.
 
 ---
 
@@ -1085,8 +1085,8 @@ Mørke mønstre (*dark patterns*) opererer ved å kle en forpliktende transaksjo
 #### UX-Mekanikk
 Anti-Revariance-Guillotinen fungerer som en sanntids-inspektør i nettleserens DOM eller OS-ets kompositor:
 
-1. **Semantisk inspeksjon av grensesnittelementet ($D_1$-påstand):** Knappen analyseres for påstander om uforpliktende fremgang (`«Start gratis prøveperiode»`, `«Fortsett»`, `«Prøv nå»`).
-2. **Statisk og dynamisk payload-analyse ($D_2$-realitet):** Koden bak hendelseslytteren undersøkes for nettverkskall som inneholder:
+1. **Semantisk inspeksjon av grensesnittelementet ($D_1\text{-p}$åstand):** Knappen analyseres for påstander om uforpliktende fremgang (`«Start gratis prøveperiode»`, `«Fortsett»`, `«Prøv nå»`).
+2. **Statisk og dynamisk payload-analyse ($D_2\text{-realitet}$):** Koden bak hendelseslytteren undersøkes for nettverkskall som inneholder:
    - `bind_recurring_mandate`
    - `authorize_credit_card`
    - `waive_cancellation_rights`
@@ -1183,7 +1183,7 @@ Det Kognitive Skjoldet gjeninnfører den tapte asymmetrien i menneskets favør. 
 
 ---
 
-# Kapittel 11: From the $\Psi_2$-Kernel of Kerr to Einstein Geometry as the Equilibrium Law of Admissibility Projection $\Omega$
+# Kapittel 11: From the $\Psi_2\text{-Kernel}$ of Kerr to Einstein Geometry as the Equilibrium Law of Admissibility Projection $\Omega$
 
 **Forfattere:** Marius Egerhei Torjusen (ORCID: 0009-0006-0431-6637, — *[...]*
 
@@ -1350,7 +1350,7 @@ $$\mathbf{SUPRA \quad FLUCTUS \quad UT \quad GRANITUM}$$
 # Kapittel 12: Loven om det som får lov til å være
 ### Fra Kerrs indre kjerne til Einsteins romtid som universets likevektsgrense
 
-> **Operasjonelt sammendrag:** Følgende artikkel destillerer det formelle bevisverket fra *From the $\Psi_2$-Kernel of Kerr to Einstein Geometry* til en fundamental arkitekturtekst. Den transformerer aksiomene, lemmaene og teoremene til en sammenhengende erkjennelsesreise. Hvert avsnitt er konstruert for å gi leseren rom til å puste, forstå og erfare hvordan universets lover ikke er tilfeldige krefter, men den ufravikelige konsekvensen av hva som tillates å eksistere.
+> **Operasjonelt sammendrag:** Følgende artikkel destillerer det formelle bevisverket fra *From the $\Psi_2\text{-Kernel}$ of Kerr to Einstein Geometry* til en fundamental arkitekturtekst. Den transformerer aksiomene, lemmaene og teoremene til en sammenhengende erkjennelsesreise. Hvert avsnitt er konstruert for å gi leseren rom til å puste, forstå og erfare hvordan universets lover ikke er tilfeldige krefter, men den ufravikelige konsekvensen av hva som tillates å eksistere.
 
 ---
 
@@ -2076,7 +2076,7 @@ I geokybernetikken er han samfunnets **fail-closed immunforsvar**.
 
 Når hele det digitale korthuset raser sammen og spenningen i nettet faller til **0.00 V DC**, skjer det noe avgjørende. Sky-økonomien dør. Men bygdeoriginalen har hele tiden operert på et grunnfjell som ikke krever strøm for å bære.
 
-I fysikken kalles dette **$^{56}\text{Fe}$-jernankeret**. Jern-56 har den høyeste kjernefysiske bindingsenergien i universet ($\approx 8.79\text{ MeV}$ per nukleon). Stjerner kan brenne lettere stoffer til jern, men ved jern stopper brannen. Det er universets dypeste, mest urokkelige bunnpunkt. Du kan ikke brenne jern videre.
+I fysikken kalles dette **$^{56}\text{Fe}\text{-jernankeret}$**. Jern-56 har den høyeste kjernefysiske bindingsenergien i universet ($\approx 8.79\text{ MeV}$ per nukleon). Stjerner kan brenne lettere stoffer til jern, men ved jern stopper brannen. Det er universets dypeste, mest urokkelige bunnpunkt. Du kan ikke brenne jern videre.
 
 En fjærbelastet mekanisk lås i jern – og mennesket som kan bruke den med egne hender – hviler på fire u-hackbare lover:
 
@@ -2394,7 +2394,7 @@ Det er dette som skiller et dødt arkiv fra en levende arkitektur: Systemet krev
 
 # Kapittel 17: Skogens Oktan – Fra grantreets lignin til 107-oktan bensin uten et eneste raffineritårn
 
-Når østerssoppen i `POD-MYCELIN` har gjort jobben sin ved $28\text{ }^\circ\text{C}$ og $50\text{ W}$, ligger det ferdige mykoprotein-fôret klart til fjøset. Soppen har spist seg gjennom cellulosen og hemicellulosen etter at de ekstracellulære enzymene klippet opp de seige $\beta\text{-O-4}$-eterbindingene i treverket.
+Når østerssoppen i `POD-MYCELIN` har gjort jobben sin ved $28\text{ }^\circ\text{C}$ og $50\text{ W}$, ligger det ferdige mykoprotein-fôret klart til fjøset. Soppen har spist seg gjennom cellulosen og hemicellulosen etter at de ekstracellulære enzymene klippet opp de seige $\beta\text{-O-4}\text{-eterbindingene}$ i treverket.
 
 Men i væskefasen og bunnfallet fra sopprosessen ligger det igjen noe som skogbruket og papirindustrien i hundre år har betraktet som et brysomt avfallsstoff: de oppklipte restene av **ligninet**.
 
@@ -2446,7 +2446,7 @@ Kobler vi `C8-POD` til nøyaktig samme $2.20\text{ kW}$ enfas stikkontakt som �
 
 │ — [ Blad skåret ut ved bokryggen ] —
 
-* **I Modus A ($\text{C}_8\text{H}_{10}$, $z = 2$):** Ved $72\%$ Faradaisk virkningsgrad produserer én enkelt veggmontert boks **$69.8\text{ kg}$ ($80.4\text{ liter}$) 107-oktan $\text{C}_8$-bensin i døgnet** (og opptil $97.6\text{ liter}$ ved $85\%$ virkningsgrad), samtidig som den skiller ut $11.8\text{ liter}$ rent vann.
+* **I Modus A ($\text{C}_8\text{H}_{10}$, $z = 2$):** Ved $72\%$ Faradaisk virkningsgrad produserer én enkelt veggmontert boks **$69.8\text{ kg}$ ($80.4\text{ liter}$) 107-oktan $\text{C}_8\text{-bensin}$ i døgnet** (og opptil $97.6\text{ liter}$ ved $85\%$ virkningsgrad), samtidig som den skiller ut $11.8\text{ liter}$ rent vann.
 * **I Modus B ($\text{C}_8\text{H}_{16}$, $z = 8$):** Fordi full metning av ringen krever fire ganger så mange elektroner, leverer samme stikkontakt rundt **$18\text{--}28\text{ liter}$ ren sykloalkan-parafin i døgnet**.
 
 ### 5. Den innebygde fysiske sikringen: Bensin som selvlukkende bryter
@@ -2463,7 +2463,7 @@ Podden stanser altså seg selv helt passivt og fysikalsk i det øyeblikket tanke
 
 | Trinn | Kjemisk / Fysisk Prosess | Tilstand & Konsekvens |
 | --- | --- | --- |
-| **1. Råstoffet (`POD-MYCELIN`)** | Soppen klipper $\beta\text{-O-4}$-bindinger ved $28\text{ }^\circ\text{C}$ ($50\text{ W}$) | Frigjør vannløselige $\text{C}_8\text{H}_{10}\text{O}$-monomerer med ferdig karbonring |
+| **1. Råstoffet (`POD-MYCELIN`)** | Soppen klipper $\beta\text{-O-4}\text{-bindinger}$ ved $28\text{ }^\circ\text{C}$ ($50\text{ W}$) | Frigjør vannløselige $\text{C}_8\text{H}_{10}\text{O}\text{-monomerer}$ med ferdig karbonring |
 | **2. Reaksjonen (`C8-POD`)** | Lavspent ECH ved $1.05\text{ V}$, $40\text{ }^\circ\text{C}$ og $1\text{ atm}$ | Klipper av $-\text{OH}$ som $\text{H}_2\text{O}$ med $2\text{ e}^-$ ($\text{C}_8\text{H}_{10}$) eller $8\text{ e}^-$ ($\text{C}_8\text{H}_{16}$) |
 | **3. Separasjonen** | Molekylet mister polaritet og får $\rho \approx 0.79\text{--}0.87\text{ kg/L}$ | Flyter spontant opp i øvre dekanteringskammer uten koking |
 | **4. Døgnutbyttet ($2.2\text{ kW}$)** | $I_{\text{total}} \approx 2095\text{ A}$ styrt av Faradays lov | $60\text{--}80+\text{ L/døgn}$ 107-oktan $\text{C}_8\text{H}_{10}$ eller $15\text{--}25+\text{ L/døgn}$ $\text{C}_8\text{H}_{16}$ |
@@ -2475,7 +2475,7 @@ Podden stanser altså seg selv helt passivt og fysikalsk i det øyeblikket tanke
 
 ### Operasjonelt Sammendrag
 
-Integrasjonen av den fjerde noden — **`C8-POD` (`O-POD`)** — transformerer POD-triaden til en lukket **POD-Tetrad**. Den aromatiske restfraksjonen fra `POD-MYCELIN` (4-etylfenol $\text{C}_8\text{H}_{10}\text{O}$ og propylguajakol $\text{C}_9\text{H}_{12}\text{O}_2$, frigjort etter soppens $\beta\text{-O-4}$-klipping ved $28\text{ }^\circ\text{C}$ og $50.0\text{ W}$) oppgraderes via lavspent elektrokatalytisk hydrodeoksygenering (ECH) ved $40.0\text{ }^\circ\text{C}$ og $1.0\text{ atm}$.
+Integrasjonen av den fjerde noden — **`C8-POD` (`O-POD`)** — transformerer POD-triaden til en lukket **POD-Tetrad**. Den aromatiske restfraksjonen fra `POD-MYCELIN` (4-etylfenol $\text{C}_8\text{H}_{10}\text{O}$ og propylguajakol $\text{C}_9\text{H}_{12}\text{O}_2$, frigjort etter soppens $\beta\text{-O-4}\text{-klipping}$ ved $28\text{ }^\circ\text{C}$ og $50.0\text{ W}$) oppgraderes via lavspent elektrokatalytisk hydrodeoksygenering (ECH) ved $40.0\text{ }^\circ\text{C}$ og $1.0\text{ atm}$.
 
 Ved å koble katodisk elektrokatalytisk hydrodeoksygenering (ECH) av 4-etylfenol ($\text{C}_8\text{H}_{10}\text{O}$ fra `POD-MYCELIN`) med anodisk — *[...]*
 
@@ -2487,7 +2487,7 @@ Alle potensialer er oppgitt mot reversibel hydrogenelektrode ($\text{RHE}$) ved 
 
 #### 1.1 Anode: 6-elektron Urea-Oksidasjon (UOR)
 
-Urea ($\text{CH}_4\text{N}_2\text{O}$, $M = 60.056\text{ g/mol}$) oksideres selektivt over en $\text{Ni(OH)}_2/\text{NiOOH}$- eller $[\text{Fe}_7\text{MoS}_9\text{C}]$-modifisert anode uten dannelse av fritt $\text{O}_2$:
+Urea ($\text{CH}_4\text{N}_2\text{O}$, $M = 60.056\text{ g/mol}$) oksideres selektivt over en $\text{Ni(OH)}_2/\text{NiOOH}\text{-}$ eller $[\text{Fe}_7\text{MoS}_9\text{C}]\text{-modifisert}$ anode uten dannelse av fritt $\text{O}_2$:
 
 $$\text{CO(NH}_2)_2\text{ (aq)} + \text{H}_2\text{O (l)} \longrightarrow \text{N}_2\text{ (g)}\uparrow + \text{CO}_2\text{ (g)}\uparrow + 6\text{H}^+ + 6\text{e}^- \qquad E_{\text{UOR}}^\circ \approx +0.370\text{ V vs. RHE}$$
 
@@ -2495,7 +2495,7 @@ $$\text{CO(NH}_2)_2\text{ (aq)} + \text{H}_2\text{O (l)} \longrightarrow \text{N
 
 $$2\text{H}_2\text{O (l)} \longrightarrow \text{O}_2\text{ (g)} + 4\text{H}^+ + 4\text{e}^- \qquad E_{\text{OER}}^\circ = +1.229\text{ V vs. RHE}$$
 
-*Ved å holde anodepotensialet $E_{\text{anode}} < +1.10\text{ V vs. RHE}$ er $\text{O}_2$-utvikling termodynamisk umulig.)*
+*Ved å holde anodepotensialet $E_{\text{anode}} < +1.10\text{ V vs. RHE}$ er $\text{O}_2\text{-utvikling}$ termodynamisk umulig.)*
 
 #### 1.2 Katode: Elektrokatalytisk Hydrodeoksygenering (ECH)
 
@@ -2545,8 +2545,8 @@ $$\begin{aligned} \text{Anode (}\times 4\text{):} \quad & 4\text{CO(NH}_2)_2 + 4
 | **SUM MASSE INN ($m_{\text{inn}}$)** | **Atomer:** $\text{C}_{25}\text{H}_{34}\text{O}_4\text{N}_2$ | **$426.548\text{ g}$** | **Atomer:** $\text{C}_{28}\text{H}_{48}\text{O}_8\text{N}_8$ | **$624.731\text{ g}$** |
 | **UT: Drivstoff** ($\text{C}_8\text{H}_{10}$ / $\text{C}_8\text{H}_{16}$) | $3\text{ mol }\text{C}_8\text{H}_{10}$ | $318.495\text{ g}$ | $3\text{ mol }\text{C}_8\text{H}_{16}$ | $336.636\text{ g}$ |
 | **UT: Netto $\text{H}_2\text{O}$** ($18.015\text{ g/mol}$) | $2\text{ mol}$ | $36.030\text{ g}$ | $0\text{ mol}$ | $0.000\text{ g}$ |
-| **UT: $\text{N}_2$-gass** ($28.014\text{ g/mol}$) | $1\text{ mol}$ | $28.014\text{ g}$ | $4\text{ mol}$ | $112.056\text{ g}$ |
-| **UT: $\text{CO}_2$-gass** ($44.009\text{ g/mol}$) | $1\text{ mol}$ | $44.009\text{ g}$ | $4\text{ mol}$ | $176.039\text{ g}$ |
+| **UT: $\text{N}_2\text{-gass}$** ($28.014\text{ g/mol}$) | $1\text{ mol}$ | $28.014\text{ g}$ | $4\text{ mol}$ | $112.056\text{ g}$ |
+| **UT: $\text{CO}_2\text{-gass}$** ($44.009\text{ g/mol}$) | $1\text{ mol}$ | $44.009\text{ g}$ | $4\text{ mol}$ | $176.039\text{ g}$ |
 | **SUM MASSE UT ($m_{\text{ut}}$)** | **Atomer:** $\text{C}_{25}\text{H}_{34}\text{O}_4\text{N}_2$ | **$426.548\text{ g}$** | **Atomer:** $\text{C}_{28}\text{H}_{48}\text{O}_8\text{N}_8$ | **$624.731\text{ g}$** |
 | **Residual ($\Vert{}m_{\text{inn}} - m_{\text{ut}}\Vert{}$)** | **Eksakt lukket** | **$0.000\text{ g}$** | **Eksakt lukket** | **$0.000\text{ g}$** |
 
@@ -2562,7 +2562,7 @@ Inkluderer vi den parasittiske sidereaksjonen på katoden ($\text{HER}$: $3\text
 
 ### 5. Sikkerhetsarkitektur: Eliminering av Eksplosjonstrekanten
 
-I en konvensjonell elektrolysecelle som produserer hydrokarboner og hydrogen på katoden, vil en vannspaltende anode ($\text{OER}$) produsere $15.0\text{ kg}$ ren $\text{O}_2$-gass i døgnet. Dersom en membranlekkasje (pinhole) oppstår, blandes oksygen med bensin-damp og hydrogen i samme boks.
+I en konvensjonell elektrolysecelle som produserer hydrokarboner og hydrogen på katoden, vil en vannspaltende anode ($\text{OER}$) produsere $15.0\text{ kg}$ ren $\text{O}_2\text{-gass}$ i døgnet. Dersom en membranlekkasje (pinhole) oppstår, blandes oksygen med bensin-damp og hydrogen i samme boks.
 
 Med UOR-koblingen i `C8-POD` er oksygen fjernet fra ligningen på to uavhengige nivåer:
 
@@ -2610,7 +2610,7 @@ På ett eneste døgn ($24\text{ timer}$), med kun halm/treflis, husdyrgjødsel (
 1. **$\sim 718.7\text{ kg}$** ferdig, høyverdig mykoprotein-fôr ($85.0\%$ fordøyelighet, $-35\%$ metan i vom).
 2. **$15.0\text{ kg}$** tørre, spredningsklare struvitt-fosforkrystaller ($\text{MgNH}_4\text{PO}_4 \cdot 6\text{H}_2\text{O}$).
 3. **$8.46\text{ kg}$** rent ammoniakk/nitrogen-overskudd ($\text{NH}_3$) etter at de andre poddene har forsynt seg.
-4. **$82.7\text{ liter}$** ($71.7\text{ kg}$) krystallklar, 107-oktan $\text{C}_8\text{H}_{10}$-bensin (eller $\sim 19.4\text{ liter}$ $\text{C}_8\text{H}_{16}$ jet-/traktorparafin).
+4. **$82.7\text{ liter}$** ($71.7\text{ kg}$) krystallklar, 107-oktan $\text{C}_8\text{H}_{10}\text{-bensin}$ (eller $\sim 19.4\text{ liter}$ $\text{C}_8\text{H}_{16}$ jet-/traktorparafin).
 
 Alt sammen med $\vert{}\,m_{\text{inn}} - m_{\text{ut}}\,\vert{} \le 10^{-6}\text{ kg}$ og null eksplosjonsfare.
 
@@ -2705,7 +2705,7 @@ Loven om forventning håndheves: forrige gyldige tilstand fungerer som en åpen 
 
 │ — [ Blad skåret ut ved bokryggen ] —
 
-* Orkestratoren holder $\Pi_K$-porten i HOLD (fortsatt de-energisert) selv om $\mathcal{B}_4 = \text{T}$.
+* Orkestratoren holder $\Pi_K\text{-porten}$ i HOLD (fortsatt de-energisert) selv om $\mathcal{B}_4 = \text{T}$.
 * Den overvåker den globale 80 kHz distribusjonsbussen.
 * På eksakt neste stigende flanke av den globale Frisch-pulsen (hvert $12.5\ \mu\text{s}$ intervall), lukkes reléet.
 * Autorisasjonsfunksjonen projiseres: $\Omega(\Pi_K, \text{T}) = 5.00 \text{ V DC}$.
@@ -2796,7 +2796,7 @@ The POD-Tetrad relies on modular bioreactors operating within narrow thermodynam
 
 * **Core Function:** Low-temperature electrocatalytic hydrodeoxygenation (ECH) of lignin-derived monomers (4-ethylphenol, $\text{C}_8\text{H}_{10}\text{O}$) coupled with anodic 6-electron urea oxidation ($\text{UOR}$) at $40.0\ ^\circ\text{C}$ and $1.0\text{ atm}$.
 * **Cell Architecture & Efficiency:** Consumes $2.20\text{ kW}$ DC power at $V_{\text{cell}} = 1.050\text{ V DC}$ with a Faradaic efficiency $\eta_{\text{FE}} = 72\%$ and total cell current $I_{\text{total}} = 2095.24\text{ A}$.
-* **Daily Capacity (Mode A):** Synthesizes $82.70\text{ L/day}$ ($71.70\text{ kg/day}$) of high-octane aromatic fuel ($107\text{-RON }\text{C}_8\text{H}_{10}$ / ethylbenzene, density $\rho = 0.867\text{ kg/L}$), while producing $+6.5342\text{ kg/day}$ net pure water and $8.7591\text{ kg/day}$ $\text{O}_2$-free $\text{N}_2$ gas.
+* **Daily Capacity (Mode A):** Synthesizes $82.70\text{ L/day}$ ($71.70\text{ kg/day}$) of high-octane aromatic fuel ($107\text{-RON }\text{C}_8\text{H}_{10}$ / ethylbenzene, density $\rho = 0.867\text{ kg/L}$), while producing $+6.5342\text{ kg/day}$ net pure water and $8.7591\text{ kg/day}$ $\text{O}_2\text{-free}$ $\text{N}_2$ gas.
 * **Double Physical Guillotine:** Hardware safety mechanisms force an immediate trip to $0.00\text{ V DC}$ within $12.5\ \mu\text{s}$ under two physical conditions:
   1. **Fuel Tank Full:** Phase separation causes an ohmic resistance spike ($R_\Omega \uparrow \implies V_{\text{cell}} > 1.350\text{ V DC}$).
   2. **Anodic Urea Depletion:** Prevents parasitic oxygen evolution reaction ($\text{OER}$) and dry-tank thermal runaway.
@@ -3030,7 +3030,7 @@ To prevent spontaneous nucleation fines or incomplete precipitation, crystalliza
 
 $$S = \sqrt[3]{\frac{IAP}{K_{\text{sp}}}} \quad \text{where } IAP = [\text{Mg}^{2+}][\text{NH}_4^+][\text{PO}_4^{3-}] \text{ and } K_{\text{sp}} = 10^{-13.26}$$
 
-P-POD operates in two distinct magnesium-supply modes: Mode A uses an electrochemical sacrificial magnesium anode, whereas Mode B utilizes natural $\text{Mg}^{2+}$-rich brine from nanofiltered seawater.
+P-POD operates in two distinct magnesium-supply modes: Mode A uses an electrochemical sacrificial magnesium anode, whereas Mode B utilizes natural $\text{Mg}^{2+}\text{-rich}$ brine from nanofiltered seawater.
 
 * **Key Inputs:** Liquid effluent from — *[...]*
 
@@ -3073,7 +3073,7 @@ C8-POD MASS BALANCE MATRIX (PER ELECTRON BUNDLE)
 * **Key Inputs:** $82.51\text{ kg/day}$ $\text{C}_8\text{H}_{10}\text{O}$ monomer (from POD-MYCELIN), agricultural urea ($\text{CO(NH}_2)_2$).
 * **Core Reaction:** Cathodic ECH paired with anodic UOR: Mode A ($6\text{e}^-$) yields $107\text{-RON}$ aromatic $\text{C}_8\text{H}_{10}$; Mode B ($24\text{e}^-$) yields saturated jet-cycloalkane $\text{C}_8\text{H}_{16}$.
 * **Energy Budget:** $2.20\text{ kW}$ total power draw ($V_{\text{cell}} = 1.050\text{ V}$, $I_{\text{total}} = 2095.24\text{ A}$, Faradaic efficiency $\eta_{\text{FE}} = 72\%$).
-* **Primary Output:** Mode A: $82.70\text{ L/day}$ ($71.70\text{ kg/day}$) $107\text{-RON}$ aromatic fuel + $6.53\text{ kg/day}$ net purified $\text{H}_2\text{O}$ + $8.76\text{ kg/day}$ $\text{O}_2$-free $\text{N}_2$ gas; Mode B: $3\text{ mol}$ saturated jet-cycloalkane fuel ($336.636\text{ g/bundle}$) + $4\text{ mol}$ $\text{N}_2$ + $4\text{ mol}$ $\text{CO}_2$.
+* **Primary Output:** Mode A: $82.70\text{ L/day}$ ($71.70\text{ kg/day}$) $107\text{-RON}$ aromatic fuel + $6.53\text{ kg/day}$ net purified $\text{H}_2\text{O}$ + $8.76\text{ kg/day}$ $\text{O}_2\text{-free}$ $\text{N}_2$ gas; Mode B: $3\text{ mol}$ saturated jet-cycloalkane fuel ($336.636\text{ g/bundle}$) + $4\text{ mol}$ $\text{N}_2$ + $4\text{ mol}$ $\text{CO}_2$.
 
 ### 2.5 Node 5: I-POD v1.1 (Involutive Redox Pharma Engine)
 
@@ -3289,7 +3289,7 @@ The physical architecture is structured as a four-node symbiotic tetrad — *[..
 ### 3.2 Node 2: POD-MYCELIN — Solid-State Lignin Decryption
 
 * **Biological Engine & Substrate Matrix:** Employs selected white-rot fungal strains (*Pleurotus ostreatus* and *Trametes versicolor*) acting upon chopped straw or late-cut grass ($20\text{--}40\text{ mm}$ particle length, $65\text{--}70\%$ moisture content).
-* **Enzymatic Decryption:** The fungal mycelium secretes extracellular enzymes—specifically laccases, lignin peroxidases ($\text{LiP}$), and manganese peroxidases ($\text{MnP}$)—to cleave $\beta\text{-O-4}$-ether linkages and aromatic rings within the recalcitrant lignin matrix without steam explosion or acid hydrolysis.
+* **Enzymatic Decryption:** The fungal mycelium secretes extracellular enzymes—specifically laccases, lignin peroxidases ($\text{LiP}$), and manganese peroxidases ($\text{MnP}$)—to cleave $\beta\text{-O-4}\text{-ether}$ linkages and aromatic rings within the recalcitrant lignin matrix without steam explosion or acid hydrolysis.
 * **Environmental Envelope & Landauer Limit:** Enforces bounded dissipation to a continuous power tax of $50.0\text{ W} \pm 0.5\text{ W}$ for airflow and microclimate control. The system monitors a strict environmental envelope: temperature $T \in [24.0, 28.0]\ ^\circ\text{C}$ ($T_{\text{max}} < 30.0\ ^\circ\text{C}$), atmospheric oxygen concentration $\text{O}_2 > 18.0\%$, and Respiratory Quotient $RQ \in [0.85, 1.05]$.
 * **Nutrient Transmutation Yield:** From $820\text{ kg}$ of raw wet biomass, the node yields $\sim 718.7\text{ kg}$ of "Michelin-grade" mycoprotein feed, lifting rumen digestibility from under $45\%$ to $85.0\%$. Concurrently, it liberates $98.4\text{ kg}$ ($82.51\text{ kg/day}$ steady-state stream) of monomeric $\text{C}_8\text{H}_{10}\text{O}$ (4-ethylphenol) for downstream electro-refining.
 
@@ -3563,12 +3563,12 @@ Ammoniakk er den optimale karbonfrie energibæreren for tungtransport til sjøs.
 * **Mekanisme:** Trålflåten i Nordsjøen og Barentshavet går over fra marin diesel til ammoniakk-brenselceller eller modifiserte forbrenningsmotorer.
 * **Utslipp:** Null $\text{CO}_2$. Ved optimal forbrenning er restproduktet kun vann og rent nitrogen, som går tilbake til atmosfæren (slutter sirkelen).
 
-### 3. HAVET: Næring & $\text{CO}_2$-fjerning (Økologisk Balanse)
+### 3. HAVET: Næring & $\text{CO}_2\text{-fjerning}$ (Økologisk Balanse)
 
-Her skjer den virkelige innovasjonen i $P_t(\text{Likevekt})$-modellen.
+Her skjer den virkelige innovasjonen i $P_t(\text{Likevekt})\text{-modellen}$.
 
 * **Nærings-loop:** Uunngåelig nitrogenavrenning eller restprodukter fra trålerflåtens operasjoner (inkludert fiskeavfall) brukes strategisk. I stedet for dødsoner, optimaliseres dette for å mate havets fytoplankton.
-* **$\text{CO}_2$-fjerning:** Økt kontrollert algeoppblomstring trekker massivt med $\text{CO}_2$ ut av atmosfæren via fotosyntese. Når biomassen synker til havbunnen (Barents), bindes karbonet permanent.
+* **$\text{CO}_2\text{-fjerning}$:** Økt kontrollert algeoppblomstring trekker massivt med $\text{CO}_2$ ut av atmosfæren via fotosyntese. Når biomassen synker til havbunnen (Barents), bindes karbonet permanent.
 
 ### 4. ROTTER: WORM-Hub (Katalysator & Mineral-Loop)
 
@@ -3954,7 +3954,7 @@ Basisprofilen bruker eksakte heltallspermutasjoner. Den har ingen meningsfull bo
 ### 6.2 Valgfri kontinuerlig måleprofil
 En analog utvidelse skal definere den kontinuerlige størrelsen $u$, funksjonen $g(u)$, enheter, kalibrering, måleområde, målealder og usikkerhet. Uttrykket $\Delta y \approx |g'(u)| \Delta u$ er en lokal førsteordensapproksimasjon og skal ikke anvendes direkte på bokstavpermutasjonen. Et godkjent usikkerhetsmål $e$ skal også håndtere relevante sensor-, modell- og lineariseringsfeil.
 
-For en normalisert endepunktsinkluderende $b$-bit representasjon kan avstanden mellom nivåene defineres som $q = 1/(2^b - 1)$. Ved avrunding er maksimal kvantiseringsfeil $q/2$ før øvrige feil. Andre ADC-konvensjoner krever sin egen modell. 8-bit og 16-bit gir et forhold på 257 mellom disse nivåavstandene; dette beviser ikke i seg selv en tilsvarende total fysisk feil.
+For en normalisert endepunktsinkluderende $b\text{-bit}$ representasjon kan avstanden mellom nivåene defineres som $q = 1/(2^b - 1)$. Ved avrunding er maksimal kvantiseringsfeil $q/2$ før øvrige feil. Andre ADC-konvensjoner krever sin egen modell. 8-bit og 16-bit gir et forhold på 257 mellom disse nivåavstandene; dette beviser ikke i seg selv en tilsvarende total fysisk feil.
 
 Tersklene fra v1.0 beholdes kun som demonstratorparametre:
 - $e < 0{,}90\,\sigma$: **OPEN**.
@@ -4080,7 +4080,7 @@ $$n_{\text{NH}_3} = \frac{I_{\text{total}} \times 86400\text{ s} \times 0{,}892}
 
 $$m_{\text{NH}_3} \approx 9{,}996\text{ kg/døgn}$$
 
-Her er $F = 96485{,}33212\text{ C/mol}$. Tre elektroner kreves per $\text{NH}_3$ i den idealiserte $\text{N}_2$-reduksjonen.
+Her er $F = 96485{,}33212\text{ C/mol}$. Tre elektroner kreves per $\text{NH}_3$ i den idealiserte $\text{N}_2\text{-reduksjonen}$.
 
 Det gir omtrent $5{,}282\text{ kWh/kg NH}_3$ som elektrisk celleforbruk. Ved total geometrisk strømtetthet $0{,}200\text{ A/cm}^2$ kreves omtrent $1{,}10\text{ m}^2$ aktivt elektrodeareal i denne modellen. Dokumentenes cirka $1967\text{ A}$ kan forstås som produktets delstrøm; hele cellestrømmen er cirka $2204\text{ A}$.
 
@@ -4100,9 +4100,9 @@ Dette gir omtrent:
 
 | Beregnet størrelse | Verdi |
 | --- | --- |
-| $\text{C}_8\text{H}_{10}$-produkt | $71{,}708\text{ kg/døgn}$ |
+| $\text{C}_8\text{H}_{10}\text{-produkt}$ | $71{,}708\text{ kg/døgn}$ |
 | Produktvolum ved oppgitt tetthet $0{,}867\text{ kg/L}$ | $82{,}709\text{ L/døgn}$ |
-| $\text{C}_8\text{H}_{10}\text{O}$-monomer som omsettes til dette produktet | $82{,}515\text{ kg/døgn}$ |
+| $\text{C}_8\text{H}_{10}\text{O}\text{-monomer}$ som omsettes til dette produktet | $82{,}515\text{ kg/døgn}$ |
 
 Begge idealiserte C8-totalreaksjonene i spesifikasjonen, modus A og modus B, er atomært balansert.
 
@@ -4151,10 +4151,10 @@ Under akkurat disse antakelsene blir referansedagen:
 | **UT:** $\text{C}_8\text{H}_{10}$ | $71{,}708\text{ kg/døgn}$ |
 | **UT:** $\text{N}_2$ | $8{,}760\text{ kg/døgn}$ |
 | **UT:** netto $\text{H}_2\text{O}$ | $6{,}535\text{ kg/døgn}$ |
-| **UT:** $\text{CO}_2$-ekvivalent fra ureastøkiometrien | $13{,}762\text{ kg/døgn}$ |
+| **UT:** $\text{CO}_2\text{-ekvivalent}$ fra ureastøkiometrien | $13{,}762\text{ kg/døgn}$ |
 | **UT:** $\text{H}_2$ ved antatt $28\text{ \%}$ hydrogenutvikling | $0{,}530\text{ kg/døgn}$ |
 
-Karbonet kan opptre som oppløst karbonat i alkalisk elektrolytt. Da må baseforbruk, karbonat og regenerering føres i stedet for å anta at alt forlater cellen som $\text{CO}_2$-gass.
+Karbonet kan opptre som oppløst karbonat i alkalisk elektrolytt. Da må baseforbruk, karbonat og regenerering føres i stedet for å anta at alt forlater cellen som $\text{CO}_2\text{-gass}$.
 
 Tabellen er en mulig konsistent modell, ikke en påvist produktfordeling. Den viser også hvorfor de faktiske gassene og begge elektrodenes virkningsgrader må måles.
 
@@ -4168,7 +4168,7 @@ $$m_{\text{urea}} \approx 19{,}76\text{ kg/døgn}$$
 
 Denne innsatsen mangler i den overordnede sløyfebeskrivelsen.
 
-Ved ideell sammenkobling av UOR og $\text{N}_2$-reduksjon kan $\text{N}_2$ kanselleres fra nettoreaksjonen:
+Ved ideell sammenkobling av UOR og $\text{N}_2\text{-reduksjon}$ kan $\text{N}_2$ kanselleres fra nettoreaksjonen:
 
 $$\text{CO(NH}_2)_2 + \text{H}_2\text{O} \to 2\,\text{NH}_3 + \text{CO}_2$$
 
@@ -4222,7 +4222,7 @@ Landauer-grensen gjelder varme ved logisk informasjonssletting under definerte b
 
 $$k_B \times T \times \ln(2) \approx 2{,}87 \times 10^{-21}\text{ J}$$
 
-Et illustrerende tilfelle med én slik sletting per $80\text{ kHz}$-klokkesyklus gir cirka $2{,}30 \times 10^{-16}\text{ W}$. Klokkefrekvens er i seg selv ikke en måling av slettede bits. [S9]
+Et illustrerende tilfelle med én slik sletting per $80\text{ kHz}\text{-klokkesyklus}$ gir cirka $2{,}30 \times 10^{-16}\text{ W}$. Klokkefrekvens er i seg selv ikke en måling av slettede bits. [S9]
 
 Det finnes derfor ingen utledning i dokumentene fra Landauers prinsipp til et reaktorkrav på nøyaktig $50{,}0 \pm 0{,}5\text{ W}$.
 
@@ -4255,7 +4255,7 @@ Samlekorpusets søknadsdel beskriver blant annet:
 * $72\text{–}96\text{ timers}$ oppholdstid.
 * *Phanerochaete chrysosporium* og *Pleurotus ostreatus* fremfor den andre tekstens *Pleurotus/Trametes*.
 * $220\text{ kg flis/døgn}$ og cirka $38\text{ kg}$ tørr proteinrik biomasse/døgn.
-* $2\text{ L}$- og $20\text{ L}$-forsøk med HPLC, qPCR, nitrogenanalyse og målbare milepæler.
+* $2\text{ L}\text{-}$ og $20\text{ L}\text{-fors}$øk med HPLC, qPCR, nitrogenanalyse og målbare milepæler.
 
 Dette er et langt mer anvendelig oppsett for et forskningsprosjekt. Det må likevel samordnes med hovedspesifikasjonens råstoff, temperaturgrenser, effekt og kapasitet.
 
@@ -4281,7 +4281,7 @@ Standard- og likevektspotensialer kan ikke alene brukes til å fastslå praktisk
 
 De skrevne reaksjonene gir $\text{N}_2$ sammen med $\text{CO}_2$ eller karbonat. En direkte overgang til «rent $\text{N}_2$» og «rent vann» krever en spesifisert separasjons- og renseprosess.
 
-$\text{O}_2 = 0{,}00\text{ ppm}$ kan heller ikke etableres ved å velge en reaksjonsligning. En fysisk opplysning må angi deteksjonsgrense, lekkasjer og måleusikkerhet. Fravær av ønsket $\text{O}_2$-produksjon fjerner ikke brennbarhetsrisiko fra luftinntrenging i et anlegg med hydrokarbon og mulig $\text{H}_2$.
+$\text{O}_2 = 0{,}00\text{ ppm}$ kan heller ikke etableres ved å velge en reaksjonsligning. En fysisk opplysning må angi deteksjonsgrense, lekkasjer og måleusikkerhet. Fravær av ønsket $\text{O}_2\text{-produksjon}$ fjerner ikke brennbarhetsrisiko fra luftinntrenging i et anlegg med hydrokarbon og mulig $\text{H}_2$.
 
 ### 6.2 C8-produkt og drivstoffkvalitet må skilles
 
@@ -4458,7 +4458,7 @@ Hovedfunnene kan spores til disse delene av vedleggene:
 | `00_POD_TETRAD_MASTER_ARCHITECTURE.md` | Samlet effekt, materialkoblinger og produksjonstall. |
 | `01_THE_SOVEREIGN_POD_TRIAD_SPECIFICATION.md` | Ghost Payoff, Trinity Lock og varig journal. |
 | `02_POD_MYCELIN_LIGNIN_DECRYPTOR.md` | 50 W, biologisk mekanisme og oppgitte produktkrav. |
-| `03_KPOD_NITROGEN_RECOVERY.md` | Polariseringsbudsjett, UOR og modellert $\text{NH}_3$-produksjon. |
+| `03_KPOD_NITROGEN_RECOVERY.md` | Polariseringsbudsjett, UOR og modellert $\text{NH}_3\text{-produksjon}$. |
 | `04_PPOD_PHOSPHORUS_RECOVERY.md` | Struvitt, kjemisk innsats, energi og kapasitet. |
 | `04_C8POD_LIGNIN_OCTANE_SPEC.md` | Halvreaksjoner, totalreaksjoner og massebalanse. |
 | `05_IPOD_INVOLUTIVE_REDOX_PHARMA_SPEC.md` | Involusjon, påstått tapsfrihet og feil-/gjenopprettingssekvens. |

@@ -42,7 +42,7 @@ Før en kandidat fra $D_0$ kan utløse en hendelse, tvinges den inn i det kontra
 
 $$\mathrm{ROX}_m(\mathrm{ROX}_m(x)) = x \iff \text{ROX\_OK}$$
 
-Dersom en strukturell asymmetri oppstår og et ulovlig residual lekker ut i luftslusen før konsekvensporten, feller skranken en umiddelbar **$\mathrm{KILL}$-dom**.
+Dersom en strukturell asymmetri oppstår og et ulovlig residual lekker ut i luftslusen før konsekvensporten, feller skranken en umiddelbar **$\mathrm{KILL}\text{-dom}$**.
 
 ### Tilstanden HOLD: Innelukket Dynamikk uten Makroskopisk Fotavtrykk
 
@@ -56,7 +56,7 @@ Systemet besitter indre potensiell og rotasjonsmessig energi og opprettholder si
 
 ## 3. REALISERINGS-GRAMMATIKKEN ($\mathbf{\Omega}$: Termodynamikk og Tidens Pil)
 
-I det øyeblikket $\mathbf{\Omega}$-porten åpnes, oppstår en irreversibel fysisk konsekvens. Mens dynamikken inne i det kontrafaktiske prøverommet $D_1$ er tids-symmetrisk ($\mathcal{T}^2 = -I$), skaper selve innvilgelsen i $\mathbf{\Omega}$ den operasjonelle tidspilen. Overgangen fra reversibel hypotese til irreversibel handling krever at systemet betaler sin termodynamiske pris i form av Landauer-varme ($Q \ge k_B T \ln 2$) og mekanisk arbeid mot ytre last. Kun den strukturen som tåler varmetapet fra sin egen tilblivelse uten å miste likevekten, slipper gjennom porten:
+I det øyeblikket $\mathbf{\Omega}\text{-porten}$ åpnes, oppstår en irreversibel fysisk konsekvens. Mens dynamikken inne i det kontrafaktiske prøverommet $D_1$ er tids-symmetrisk ($\mathcal{T}^2 = -I$), skaper selve innvilgelsen i $\mathbf{\Omega}$ den operasjonelle tidspilen. Overgangen fra reversibel hypotese til irreversibel handling krever at systemet betaler sin termodynamiske pris i form av Landauer-varme ($Q \ge k_B T \ln 2$) og mekanisk arbeid mot ytre last. Kun den strukturen som tåler varmetapet fra sin egen tilblivelse uten å miste likevekten, slipper gjennom porten:
 
 $$\boxed{\Delta_K \le \tau \implies \mathrm{OPEN}(\mathbf{\Omega})}$$
 
@@ -64,11 +64,11 @@ $$\boxed{\Delta_K \le \tau \implies \mathrm{OPEN}(\mathbf{\Omega})}$$
 
 ## 4. DET KRYPTOGRAFISKE OG FYSISKE VITNET ($D_3$: Historie og Forsegling)
 
-Det som passerer $\mathbf{\Omega}$-porten, forsvinner ikke i et vakuum. For at styringskjeden skal ha etterprøvbar struktur, må den bære konsekvensen av det som nettopp skjedde ved at hendelsen forsegles i en append-only, kryptografisk lenket vitnelogg ($W_{t+1}^+$):
+Det som passerer $\mathbf{\Omega}\text{-porten}$, forsvinner ikke i et vakuum. For at styringskjeden skal ha etterprøvbar struktur, må den bære konsekvensen av det som nettopp skjedde ved at hendelsen forsegles i en append-only, kryptografisk lenket vitnelogg ($W_{t+1}^+$):
 
 $$h_{n+1} = H(h_n \parallel \text{payload}_n)$$
 
-Dette $D_3$-laget er ikke bare et passivt arkiv, men selve det kausale fundamentet som neste tilstandsovergang må bygge på. En feilaktig antakelse kan kompenseres gjennom en ny epoke i kjeden, men en fullført fysisk realisering kan aldri regnes ugjort.
+Dette $D_3\text{-laget}$ er ikke bare et passivt arkiv, men selve det kausale fundamentet som neste tilstandsovergang må bygge på. En feilaktig antakelse kan kompenseres gjennom en ny epoke i kjeden, men en fullført fysisk realisering kan aldri regnes ugjort.
 
 ---
 

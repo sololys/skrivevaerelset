@@ -33,7 +33,7 @@ Når nedkjølingstiden utløper i `B_hold` (Dør 26 Rekalibrering), skjer det **
 
 ### Aksiom III (Arkitektonisk): *Fail-Closed Dominans, Involusjon & Vitnehygiene*
 $$\boxed{\mathrm{KILL} > \mathrm{HOLD} > \mathrm{OPEN}, \qquad F(F(s)) = s, \qquad S_{\text{tot}} = Y \ltimes H \implies \frac{\partial y_{t+1}}{\partial W_t} = 0}$$
-Enhver logisk selvmotsigelse bryter involusjonsloven $F(F(s)) = s$ (Dør 14) og utløser et deterministisk $O(1)$-avbrudd til $\bot$ ($0.00\,\text{V}$ DC). Alle utfall forsegles i en append-only SHA-256 vitnekjede (Dør 20 Golden Record) med null tilbakevirkning.
+Enhver logisk selvmotsigelse bryter involusjonsloven $F(F(s)) = s$ (Dør 14) og utløser et deterministisk $O(1)\text{-avbrudd}$ til $\bot$ ($0.00\,\text{V}$ DC). Alle utfall forsegles i en append-only SHA-256 vitnekjede (Dør 20 Golden Record) med null tilbakevirkning.
 
 ---
 

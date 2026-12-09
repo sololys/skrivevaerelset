@@ -112,7 +112,7 @@ The structural geometry of the projection operator $\Pi_K$ is formally realized 
 
 $$-dx_t \in N_{\mathcal{A}}(x_t) + \nabla H_{\text{int}}(x_t)dt$$
 
-sweeps the state trajectory along the boundary, where $N_{\mathcal{A}}(x_t)$ denotes the normal cone to $\mathcal{A}$ at $x_t$. Deterministic stability along this boundary requires that the internal energy landscape $H_{\text{int}}(x)$ exhibits $\mu$-strict convexity:
+sweeps the state trajectory along the boundary, where $N_{\mathcal{A}}(x_t)$ denotes the normal cone to $\mathcal{A}$ at $x_t$. Deterministic stability along this boundary requires that the internal energy landscape $H_{\text{int}}(x)$ exhibits $\mu\text{-strict}$ convexity:
 
 $$\nabla^2 H_{\text{int}}(x) \succeq \mu I, \quad \mu = \min(k_q, k_p, 2k_\lambda) > 0$$
 

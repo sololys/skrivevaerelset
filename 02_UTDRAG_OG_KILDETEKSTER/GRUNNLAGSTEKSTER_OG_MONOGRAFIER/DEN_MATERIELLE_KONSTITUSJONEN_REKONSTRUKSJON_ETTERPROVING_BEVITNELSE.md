@@ -32,6 +32,6 @@ Gjennom denne erkjennelsen strammes arkitekturen til en urokkelig, tredelt kausa
 
 1. **Kandidaten kan rekonstrueres:** Den matematiske reversibiliteten sikrer at ingen informasjon feies under teppet; hele den opprinnelige inngangstilstanden bevares intakt i det splittede rommet, eksakt og uavkortet ($x = Px \oplus (I-P)x$).
 2. **Dommen kan etterprøves:** Den epistemiske etterretteligheten garanterer at selve beslutningsgrunnlaget – de hardkodede reglene og tersklene integrert i $\Pi_K$ – forblir transparent og åpent for full revisjon. Restriksjonen utøves med en presisjon som tillater granskning av nøyaktig hvorfor, og på hvilket grunnlag, grensen ble trukket.
-3. **Konsekvensen må bevitnes:** Først når et uavhengig måleapparat har registrert systemets faktiske tilstand og skrevet den inn i den fysiske verdens logg som en uforfalskbar $W$-verdi, har en reell konsekvens funnet sted.
+3. **Konsekvensen må bevitnes:** Først når et uavhengig måleapparat har registrert systemets faktiske tilstand og skrevet den inn i den fysiske verdens logg som en uforfalskbar $W\text{-verdi}$, har en reell konsekvens funnet sted.
 
 Arkitekturen krever at enhver handling underkaster seg dette uavviselige beviskravet, der det å generere en tilstand skilles absolutt fra det å realisere den. Slik overskrider modellen grensene for tradisjonell kybernetikk og informatikk. Den etablerer i stedet en streng materiell konstitusjon for ethvert system som utøver makt, en struktur der usynlig beregning erstattes av absolutt, termodynamisk ansvarlighet.

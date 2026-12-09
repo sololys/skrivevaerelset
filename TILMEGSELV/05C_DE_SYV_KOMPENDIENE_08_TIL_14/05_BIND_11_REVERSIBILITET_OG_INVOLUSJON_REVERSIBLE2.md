@@ -60,7 +60,7 @@ $$\bigl\|s - R(s)\bigr\|_M = \bigl\|s - (2P(s) - s)\bigr\|_M = 2\bigl\|s - P(s)\
    Von Neumann-entropien $S(\rho) = -\mathrm{Tr}(\rho\ln\rho)$ er eksakt invariant ($\Delta S = 0$).
 2. **Dual-rail paritetsinvolusjon over $\mathbb{Z}_2^{1000}$ og den kritiske linjen $\mathrm{Re}(s) = 1/2$:** I maskinvare som skal være immun mot både sidekanalsanalyse (DPA — *Differential Power Analysis*) og asymmetrisk bit-drift, kodes hvert logisk bit som et komplementært par $(b, \bar{b}) \in \{(0,1), (1,0)\}$ over en blokk på $N = 1\,000$ bit. Under bit-komplement-involusjonen $\mathcal{J}(s) = \mathbf{1} - s$ ligger alle gyldige kodeord eksakt på det affine midtplanet (den diskrete «kritiske linjen»):
    $$w_H(s) = \sum_{i=1}^{1000} s_i = 500 \iff \bar{s} = \frac{1}{N}\sum_{i=1}^N s_i = \frac{1}{2}$$
-   Fordi antall $0\to 1$-overganger alltid er eksakt lik antall $1\to 0$-overganger ved hvert eneste klokkeslag, er strømtrekket konstant og uavhengig av dataverdien, mens enhver ensidig feil ($\bar{s} \neq 1/2$) umiddelbart bryter involusjonsbalansen og utløser `HOLD`.
+   Fordi antall $0\to 1\text{-overganger}$ alltid er eksakt lik antall $1\to 0\text{-overganger}$ ved hvert eneste klokkeslag, er strømtrekket konstant og uavhengig av dataverdien, mens enhver ensidig feil ($\bar{s} \neq 1/2$) umiddelbart bryter involusjonsbalansen og utløser `HOLD`.
 3. **ROSETTA² bi-Lipschitz-kondisjonering og CPCA-B barrierehorisont:** Når tilstanden transporteres mellom to representasjoner via en koordinattransformasjon $\Psi$, krever ROSETTA² at $\Psi$ er bi-Lipschitz med stramt kondisjonstall $\kappa(\Psi) = L_+ / L_- \ge 1$:
    $$L_-\|x - y\| \le \bigl\|\Psi(x) - \Psi(y)\bigr\| \le L_+\|x - y\|$$
    Samtidig overvåker **CPCA-B** (*Causal Phase-Coherent Admissibility Barrier*) eksponentiell feilvekst $D(t) = D_0 \mathrm{e}^{\lambda t}$ ($\lambda > 0$) og beregner den eksakte gjenværende tidshorisonten før sikkerhetsgrensen $D_{\text{crit}}$ nås:
@@ -78,7 +78,7 @@ For å utrydde denne angrepsvektoren permanent innfører Bind XI **Tre-Lås-Sepa
 
 $$\texttt{EXEMPT} \iff \underbrace{\bigl(s \in D_0 \cup D_1\bigr)}_{\text{Lås 1: Domenelås}} \;\land\; \underbrace{\bigl(\|F(F(s)) - s\| \le \epsilon_{\text{inv}}\bigr)}_{\text{Lås 2: Involusjonslås}} \;\land\; \underbrace{\bigl(P_{D_2}(s) \equiv 0\bigr)}_{\text{Lås 3: Null fysisk kobling}}$$
 
-Dersom aktuatorkoblingen er ulik null ($P_{D_2}(s) \neq 0$), er prosessen per definisjon i $D_2$. Da ignoreres ethvert påberopt $F(F(s)) = s$-bevis, og forsøket på å omgå vitnekravet felles umiddelbart med `KILL_INVOLUTION_DOMAIN_COLLISION`.
+Dersom aktuatorkoblingen er ulik null ($P_{D_2}(s) \neq 0$), er prosessen per definisjon i $D_2$. Da ignoreres ethvert påberopt $F(F(s)) = s\text{-bevis}$, og forsøket på å omgå vitnekravet felles umiddelbart med `KILL_INVOLUTION_DOMAIN_COLLISION`.
 
 ### 4.2 Epoke-separert gjenåpning ($\mathcal{R}_{\text{AUTH}}$)
 Når et anlegg har falt til `HOLD` eller `KILL` ($\mathcal{S}_{\text{stasis}}^{(k)}$ i epoke $k$), hvordan kan driften noen gang gjenopptas uten å bryte $\text{Rev}^2$ (forbudet mot å viske ut fortiden)?
@@ -122,7 +122,7 @@ Dersom speilet forsøker å sluke kilden i en falsk sammensmelting ($\|\mathbf{v
 | **1. Lov om Skew-Produktet** | $\frac{\partial\dot{x}_{\text{phys}}}{\partial h_{\text{hist}}} \equiv 0$ | Vitnet er historiefiber, aldri fysisk kraft- eller feltkilde (`zero_backreaction_verified == True`) |
 | **2. Lov om Returgapet** | $\delta_{\text{gap}} = \|x_{\text{cand}} - x_{\text{proj}}\| \notin T_{\mu\nu}$ | Friksjon bokføres i $C_K$; `HOLD` ved $\delta_{\text{gap}} > 10^{-3}$, `KILL` ved $\delta_{\text{gap}} > \tau_{\text{budget}}$ |
 | **3. Lov om Noether-Balansen** | $\Delta Q_{\text{phys}} + \Phi_{\text{b}} + S_{\text{Landauer}} + \Delta E_{\text{res}} = 0$ | Enhver udeklarert symmetrilekkasje ($\mathcal{A}_{\text{Noether}} > 10^{-6}$) utløser `KILL` ($0{,}00\text{ V DC}$) |
-| **4. Lov om RFM-Involusjon** | $\|T_{\text{RFM}}^2 - I\|_F \le 10^{-12} \land T(p_-(T(x_0+p_+))) = x_0$ | Dobbelpuls-test i $D_0 \cup D_1$ avslører skjult dissipasjon før $D_2$-krysning |
+| **4. Lov om RFM-Involusjon** | $\|T_{\text{RFM}}^2 - I\|_F \le 10^{-12} \land T(p_-(T(x_0+p_+))) = x_0$ | Dobbelpuls-test i $D_0 \cup D_1$ avslører skjult dissipasjon før $D_2\text{-krysning}$ |
 | **5. Lov om SUSY2 ($\Pi_{\text{Care}}$)** | $\|\mathbf{v}_{\text{kilde}} - \mathbf{v}_{\text{speil}}\|_2 \ge d_{\min} = 0{,}05$ | Forhindrer *Narcissus-fellen* (falsk sammensmelting mellom opphav og maskinell refleksjon) |
 
 ---
@@ -130,7 +130,7 @@ Dersom speilet forsøker å sluke kilden i en falsk sammensmelting ($\|\mathbf{v
 ## 6. Red Book CIRC ($\mathrm{GF}(2^8)$, `0x11D`) $\leftrightarrow$ 208B Rosetta D3, Sentralspinn Sommerfugl-Ekko (`SPEC-397`) og OT-GKSL Sertifisert Utlesningsvindu (`SPEC-395`)
 
 ### 6.1 Red Book CIRC ($\mathrm{GF}(2^8)$, `0x11D`) $\leftrightarrow$ 208B Rosetta D3-Forseglingen (`INTERPOLATION != PROOF`)
-I `rosetta_circ_gf256.py` og SystemVerilog-modulen `rosetta_d3_circ_gate.sv` (`25/25 PASS` inkludert `iverilog -g2012` co-simulering) forsegles den 205-byte store maskinvarekapselen ($119\text{ B } W_{\text{pre}} + 86\text{ B } W_{\text{post}}$) med 3 byte systematisk Reed–Solomon-paritet $[p_2, p_1, p_0]$ til en **eksakt 208-byte $\mathrm{RS}(208, 205)$-ramme** over Galois-kroppen $\mathrm{GF}(2^8)$ definert ved Red Book CD-DA primitivt polynom:
+I `rosetta_circ_gf256.py` og SystemVerilog-modulen `rosetta_d3_circ_gate.sv` (`25/25 PASS` inkludert `iverilog -g2012` co-simulering) forsegles den 205-byte store maskinvarekapselen ($119\text{ B } W_{\text{pre}} + 86\text{ B } W_{\text{post}}$) med 3 byte systematisk Reed–Solomon-paritet $[p_2, p_1, p_0]$ til en **eksakt 208-byte $\mathrm{RS}(208, 205)\text{-ramme}$** over Galois-kroppen $\mathrm{GF}(2^8)$ definert ved Red Book CD-DA primitivt polynom:
 
 $$p(x) = x^8 + x^4 + x^3 + x^2 + 1 \quad (\mathtt{0x11D}, \quad \alpha = \mathtt{0x02})$$
 
@@ -138,7 +138,7 @@ Med generatorpolynom av grad 3 ($d_{\min} = n - k + 1 = 4$):
 
 $$g(x) = (x - \alpha^0)(x - \alpha^1)(x - \alpha^2) = (x \oplus 1)(x \oplus 2)(x \oplus 4) = x^3 \oplus \mathtt{0x07}\,x^2 \oplus \mathtt{0x0E}\,x \oplus \mathtt{0x08}$$
 
-evaluerer Horner-LFSR-kjernen i `rosetta_d3_circ_gate.sv` syndromvektoren $\mathbf{S} = (S_0, S_1, S_2)$ ved $S_j = R(\alpha^j) = \sum_{i=0}^{207} r_i\,(\alpha^j)^{207-i}$ på én klokkesyklus ved siste byte (`byte_cnt_o == 8'd207`). Mens en vanlig CD-spiller skjuler urettbare lesefeil ($C_2$-feil) ved å *interpolere* mellom nabosamples, håndhever konsekvensporten $\Omega$ loven **`INTERPOLATION != PROOF`**:
+evaluerer Horner-LFSR-kjernen i `rosetta_d3_circ_gate.sv` syndromvektoren $\mathbf{S} = (S_0, S_1, S_2)$ ved $S_j = R(\alpha^j) = \sum_{i=0}^{207} r_i\,(\alpha^j)^{207-i}$ på én klokkesyklus ved siste byte (`byte_cnt_o == 8'd207`). Mens en vanlig CD-spiller skjuler urettbare lesefeil ($C_2\text{-feil}$) ved å *interpolere* mellom nabosamples, håndhever konsekvensporten $\Omega$ loven **`INTERPOLATION != PROOF`**:
 
 | Tilstand i `rosetta_d3_circ_gate.sv` | Algebraisk Syndrombetingelse i $\mathrm{GF}(2^8)$ (`0x11D`) | Portdom & Elektrisk Konsekvens |
 | --- | --- | --- |
@@ -154,7 +154,7 @@ I `csm_satin_butterfly_echo_gate_engine.py` (`SPEC-397`, inspirert av Kumar & Ch
 $$\mathcal{F}_{\text{HL}} = N^2 \;>\; \mathcal{F}_{\text{OAT}} = \frac{N^2}{2} \;>\; \mathcal{F}_{\text{SATIN}} = \frac{N^2}{\mathrm{e}} \;>\; \mathcal{F}_{\text{Butterfly}} = \frac{N^2}{4} \;>\; \mathcal{F}_{\text{SQL}} = N$$
 
   * **SATIN (*Signal Amplification through Time Reversal*):** Krever forhåndskjent rotasjonsakse $\hat{n}$ og optimal vridningstid $t_{\text{opt}} = \frac{1}{\chi_{\text{eff}}\sqrt{N}}$, og gir en asymptotisk metrologisk gevinst på $G_{\text{SATIN}} = 10\log_{10}(N/\mathrm{e})\text{ dB}$ ($-4{,}34\text{ dB}$ under Heisenberg-grensen).
-  * **Sommerfugl-ekko (*Butterfly Echo* via kaotisk Haar-scrambling):** Når perturbasjonsaksen $\hat{n}$ er **ukjent**, flettes $K$ tilfeldige $\mathrm{SU}(2)$-rotasjoner $\{\vec{\alpha}_k\}_{k=1}^K$ inn i fremover-banen og reverseres i eksakt omvendt rekkefølge i retur-banen. Dette gjør følsomheten isotrop over hele Bloch-sfæren med $\mathcal{F}_{\text{Butterfly}} = N^2/4$ ($-6{,}02\text{ dB}$ under Heisenberg-grensen), forutsatt at både den kumulative Schrieffer–Wolff-feilen $K\cdot\varepsilon_{\text{SW}} = K\bigl(\frac{2\tilde{g}\sqrt{N}}{\Omega}\bigr)^2$ er begrenset og akse-loggen (`axes_ledger_hash`) er intakt ved tilbakevendingen.
+  * **Sommerfugl-ekko (*Butterfly Echo* via kaotisk Haar-scrambling):** Når perturbasjonsaksen $\hat{n}$ er **ukjent**, flettes $K$ tilfeldige $\mathrm{SU}(2)\text{-rotasjoner}$ $\{\vec{\alpha}_k\}_{k=1}^K$ inn i fremover-banen og reverseres i eksakt omvendt rekkefølge i retur-banen. Dette gjør følsomheten isotrop over hele Bloch-sfæren med $\mathcal{F}_{\text{Butterfly}} = N^2/4$ ($-6{,}02\text{ dB}$ under Heisenberg-grensen), forutsatt at både den kumulative Schrieffer–Wolff-feilen $K\cdot\varepsilon_{\text{SW}} = K\bigl(\frac{2\tilde{g}\sqrt{N}}{\Omega}\bigr)^2$ er begrenset og akse-loggen (`axes_ledger_hash`) er intakt ved tilbakevendingen.
 
 ### 6.3 OT-GKSL Sertifisert Utlesningsvindu og Euler–Poincaré Torsjon (`SPEC-395`)
 I `ot_gksl_certified_readout_gate_engine.py` (`SPEC-395`, inspirert av Bocquet 2026 og Colombo 2025/2026) lukkes kvantemålingskjeden på $\mathcal{S} = \mathcal{X}_{\text{phys}} \ltimes \mathcal{H}_{\text{hist}}$ uten å anta et ytre, klassisk mirakel-apparat:

@@ -32,4 +32,4 @@ Universet er ikke en generator som produserer virkelighet over en lav sko; det e
 
 $$\boxed{\textbf{Reality is not generated. Reality is admitted.}}$$
 
-Enhver modell, enhver simulator og enhver kognitiv arkitektur må innordne seg dette prinsippet. Muligheten er alltid billig, fordi $\mathcal{NP}$-rommet kan generere uendelige konfigurasjoner uten masse, men admisjonen koster: overgangen til den fysiske verden krever Landauer-varme ($Q \ge k_B T \ln 2$), mekanisk arbeid og et uavhengig vitne. Inntil dette vitnet foreligger med ubrutt kausal forfedrekjede, er standardtilstanden `HOLD` ved $0{,}00\text{ V DC}$.
+Enhver modell, enhver simulator og enhver kognitiv arkitektur må innordne seg dette prinsippet. Muligheten er alltid billig, fordi $\mathcal{NP}\text{-rommet}$ kan generere uendelige konfigurasjoner uten masse, men admisjonen koster: overgangen til den fysiske verden krever Landauer-varme ($Q \ge k_B T \ln 2$), mekanisk arbeid og et uavhengig vitne. Inntil dette vitnet foreligger med ubrutt kausal forfedrekjede, er standardtilstanden `HOLD` ved $0{,}00\text{ V DC}$.

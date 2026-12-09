@@ -48,7 +48,7 @@ gir en **$6,8\times$ forsterkning** i deteksjonssensitivitet for begynnende geod
 
 ---
 
-## Kapittel 3: Krumningens Metriske Pris: Eikonal-Invarians og $\mathrm{sech}^4$-Tensoren
+## Kapittel 3: Krumningens Metriske Pris: Eikonal-Invarians og $\mathrm{sech}^4\text{-Tensoren}$
 
 ### 3.1 Planck-skranken og eikonal-feltet
 En skarp grenseflate $\epsilon = 0$ gir en singulær Heaviside-fordeling som divergerer kvadratisk i virkningsintegralet og bryter Planck-skranken $\epsilon \ge \Delta x_{\min} = 2\ell_P$. Med det kovariante eikonal-feltet $g^{\mu\nu}\nabla_\mu d \nabla_\nu d = \sigma \in \{+1, -1\}$ og den glatte porten $P_{\mathcal{K}}^{(\epsilon)}(x) = \frac{1}{2}[1 + \tanh(d(x)/2\epsilon)]$ blir gradienten:

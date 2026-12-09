@@ -99,7 +99,7 @@ When the geocybernetic intervention is complete, when the theoretical steering b
    The admissible domain $\mathcal{A}_{\text{geo}} \subset \mathbb{R}^n$ represents the viability kernel of the terrain (geomechanical stability, watershed preservation, thermal equilibrium). The system evolution satisfies:
    $$-\dot{x}(t) \in N_{\mathcal{A}_{\text{geo}}}(x(t))$$
    Trajectories that attempt to violate the normal cone are instantly swept back or shut down fail-closed.
-3. **The Irreversibility Boundary ($R$-Limit):**  
+3. **The Irreversibility Boundary ($R\text{-Limit}$):**  
    Let $g(x)$ define the material yield function of the geological layer:
    - $g(x) < 0$: Reversible domain ($D_0/D_1$). Simulations, sensor buffers, reversible phase memory ($F(F(s)) \equiv s$).
    - $g(x) = 0$: The lithic boundary. The point of no return.

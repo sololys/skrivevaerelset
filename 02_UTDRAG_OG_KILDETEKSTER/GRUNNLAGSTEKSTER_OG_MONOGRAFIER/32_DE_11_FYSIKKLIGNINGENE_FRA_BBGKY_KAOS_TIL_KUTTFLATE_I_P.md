@@ -10,7 +10,7 @@
 
 Listen din på 11 ligninger ser ved første øyekast ut som et alfabetisk utsnitt fra ulike grener av fysikken (elektromagnetisme, hydromekanikk, statistisk mekanikk og relativistisk kvanteteori).
 
-Men når vi legger dem på arbeidsbenken under **$\Phi \to \Pi_K \to \Omega$ ($\mathcal{NP} \to \mathcal{P}$)**, faller de på plass i **fire eksakte funksjonsgrupper** som beskriver hele veien fra uendelig $N$-partikkel-kaos til en ren, målbar strøm i et fysisk rør:
+Men når vi legger dem på arbeidsbenken under **$\Phi \to \Pi_K \to \Omega$ ($\mathcal{NP} \to \mathcal{P}$)**, faller de på plass i **fire eksakte funksjonsgrupper** som beskriver hele veien fra uendelig $N\text{-partikkel-kaos}$ til en ren, målbar strøm i et fysisk rør:
 
 ---
 
@@ -20,12 +20,12 @@ Men når vi legger dem på arbeidsbenken under **$\Phi \to \Pi_K \to \Omega$ ($\
 ### 1. BBGKY-hierarkiet (Bogoliubov–Born–Green–Kirkwood–Yvon)
 $$\frac{\partial f_s}{\partial t} + \mathcal{L}_s f_s = \frac{N - s}{V} \int \Theta_{s, s+1}\, f_{s+1}\,\mathrm{d}\mathbf{x}_{s+1}\,\mathrm{d}\mathbf{p}_{s+1}$$
 * **Hva den er:** Den eksakte, reversible tidsutviklingen for $s$ partikler utledet fra Liouvilles teorem.
-* **Hvorfor den er selve $\mathcal{NP}$-marerittet i fysikken:** For å regne ut 1-partikkelfordelingen $f_1$ må du kjenne 2-partikkelkorrelasjonen $f_2$. For å finne $f_2$ må du kjenne $f_3$ – og slik fortsetter kjeden helt opp til $f_N$ ($N \approx 10^{23}$ molekyler). Ligningskjeden lukker seg aldri av seg selv!
+* **Hvorfor den er selve $\mathcal{NP}\text{-marerittet}$ i fysikken:** For å regne ut 1-partikkelfordelingen $f_1$ må du kjenne 2-partikkelkorrelasjonen $f_2$. For å finne $f_2$ må du kjenne $f_3$ – og slik fortsetter kjeden helt opp til $f_N$ ($N \approx 10^{23}$ molekyler). Ligningskjeden lukker seg aldri av seg selv!
 
 ### 2. Boltzmann-ligningen (Kuttet som skaper tidens pil)
 $$\frac{\partial f}{\partial t} + \mathbf{v}\cdot\nabla_{\mathbf{x}} f + \frac{\mathbf{F}}{m}\cdot\nabla_{\mathbf{v}} f = \left(\frac{\partial f}{\partial t}\right)_{\text{coll}}$$
 * **Hvordan den kutter BBGKY ned til $\mathcal{P}$:** Ludwig Boltzmann innførte en hard projeksjonsoperator ($\Pi_{\text{chaos}}$, *Stosszahlansatz*): før hver kollisjon skjæres de uendelige forhistorie-korrelasjonene bort ved å sette $f_2(\mathbf{p}_1, \mathbf{p}_2) \approx f_1(\mathbf{p}_1)f_1(\mathbf{p}_2)$.
-* **Prisen ved porten:** I det øyeblikket du kutter den uendelige BBGKY-kjeden ned til én løsbar ligning i $\mathcal{P}$, oppstår **Boltzmanns $H$-teorem** ($\mathrm{d}S/\mathrm{d}t \ge 0$). Irreversibilitet og entropiøkning er den direkte Landauer-prisen for å kaste fin-korrelasjonene mellom partiklene!
+* **Prisen ved porten:** I det øyeblikket du kutter den uendelige BBGKY-kjeden ned til én løsbar ligning i $\mathcal{P}$, oppstår **Boltzmanns $H\text{-teorem}$** ($\mathrm{d}S/\mathrm{d}t \ge 0$). Irreversibilitet og entropiøkning er den direkte Landauer-prisen for å kaste fin-korrelasjonene mellom partiklene!
 
 ---
 

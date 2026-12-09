@@ -50,7 +50,7 @@ Her er ingen klassisk «tiltrekningskraft» mellom platene. **Kraften oppstår u
 Når en elektromagnetisk bølge møter en fysisk grenseflate (et dielektrisk snitt eller en bølgeleder med bredde $a$), opererer Maxwell-feltet som en eksakt tri-state-port (`OPEN`, `HOLD`, `KILL`):
 
 * **`OPEN` (Brewster-vinkelen $\theta_B = \arctan(n_2/n_1)$):**  
-  Når en $p$-polarisert bølge treffer kuttflaten i eksakt riktig innfallsvinkel ($\theta = \theta_B$), er refleksjonen null ($R_p = 0$). Hele energien (den reelle Poynting-vektoren $\mathbf{S} = \frac{1}{\mu_0}\mathbf{E} \times \mathbf{B}$) innrømmes gjennom porten uten tap.
+  Når en $p\text{-polarisert}$ bølge treffer kuttflaten i eksakt riktig innfallsvinkel ($\theta = \theta_B$), er refleksjonen null ($R_p = 0$). Hele energien (den reelle Poynting-vektoren $\mathbf{S} = \frac{1}{\mu_0}\mathbf{E} \times \mathbf{B}$) innrømmes gjennom porten uten tap.
 * **`HOLD` (Totalrefleksjon og evanescent modus, $\omega < \omega_{\text{cutoff}}$):**  
   Dersom bølgen har for lav frekvens for å få plass i bølgelederen ($\omega < \pi c / a$), eller treffer over kritisk vinkel, stanser den reelle energitransporten ($\mathrm{Re}\langle \mathbf{S}\rangle \cdot \hat{\mathbf{n}} = 0$). Men feltet dør ikke i et hardt hopp: det danner en **evanescent hale** ($\mathbf{E}(z) \propto e^{-\kappa z}$) som står som en stasjonær, reaktiv skygge rett bak dørbladet. Den utfører intet irreversibelt arbeid før en ny grense (et prisme/vitne) bringes nær nok til å koble den inn.
 * **`KILL` (Lenz' lov og metallisk skjerming):**  

@@ -331,7 +331,7 @@ Før en kandidat kan bli en hendelse, tvinges den inn i det kontrafaktiske prøv
   Universet spør: *«Hvis denne hendelsen skjer, kan systemet fortsatt vende tilbake til nullpunktet uten rest?»*
 * **Den Involutive Dommen:** Dette testes via speil-operatoren ($\mathrm{ROX}$). Systemet utsetter kandidaten for fremtidsbanen ($F_+$) og den motgående banen ($F_-$):
   $$\mathrm{ROX}_m(\mathrm{ROX}_m(x)) = x \iff \text{ROX\_OK}$$
-  Hvis en asymmetri oppstår, hvis noe residual lekker ut av luftslusen før konsekvensporten, feller universet en umiddelbar **$\mathrm{KILL}$-dom**.
+  Hvis en asymmetri oppstår, hvis noe residual lekker ut av luftslusen før konsekvensporten, feller universet en umiddelbar **$\mathrm{KILL}\text{-dom}$**.
 
 ### Mysteriet HOLD: Innelukket Dynamikk og Mørk Materie
 Ikke alt som feiler involusjonen dør. Hvis epistemisk støy ($\pi_t$) er under systemets absolutte grense, men ikke klar for overgang, settes tilstanden i **$\mathrm{HOLD}$**.
@@ -341,17 +341,17 @@ $$P_{\mathrm{tot}} = 0, \quad \mathbf{\Omega} = \text{NO\_EFFECT}$$
 men den interne bevegelsen er maksimal. 
 
 > **Kosmologisk erkjennelse:**  
-> Mørk materie i KY-kosmologien er massiv, innelukket $\mathrm{HOLD}$-dynamikk som avventer re-admisjon i virkelighetens hovedvev. Den besitter treghet og krummer rommet, men forblir usynlig fordi den aldri har krysset realiseringsporten til åpen stråling.
+> Mørk materie i KY-kosmologien er massiv, innelukket $\mathrm{HOLD}\text{-dynamikk}$ som avventer re-admisjon i virkelighetens hovedvev. Den besitter treghet og krummer rommet, men forblir usynlig fordi den aldri har krysset realiseringsporten til åpen stråling.
 
 ---
 
 ### 3. REALISERINGS-GRAMMATIKKEN
 ### ($\mathbf{\Omega}$: Termodynamikk og Tidens Pil)
 
-Dette er øyeblikket konsekvens oppstår. $\mathbf{\Omega}$-porten markerer grensen mellom det som kunne ha skjedd, og det som ugjenkallelig skjer.
+Dette er øyeblikket konsekvens oppstår. $\mathbf{\Omega}\text{-porten}$ markerer grensen mellom det som kunne ha skjedd, og det som ugjenkallelig skjer.
 
 * **Kosmologisk analogi:** Bølgekollaps (*decoherence*), termodynamikkens 2. lov, utløsningen av fysisk kraft (D-Latch går $\mathrm{HIGH}$).
-* **Skapelsen av Tiden:** Inne i $D_1$ er tid symmetrisk ($\mathcal{T}^2 = -I$). Men idet $\mathbf{\Omega}$-porten feller dommen $\mathrm{OPEN}$, skapes tidsaksen. 
+* **Skapelsen av Tiden:** Inne i $D_1$ er tid symmetrisk ($\mathcal{T}^2 = -I$). Men idet $\mathbf{\Omega}\text{-porten}$ feller dommen $\mathrm{OPEN}$, skapes tidsaksen. 
   $$\mathbf{\Omega} \text{ skaper pilen.}$$
 * **Varmens Pris (Bøff vs. Bløff):** Overgangen fra reversibel til irreversibel tilstand koster energi. Det termodynamiske restproduktet – Landauer-varme:
   $$Q \ge k_B T \ln 2$$
@@ -364,13 +364,13 @@ $$\boxed{\Delta_K \le \tau \implies \mathrm{OPEN}(\mathbf{\Omega})}$$
 ### 4. DET HOLOGRAFISKE VITNET
 ### ($D_3$: Historie og WORM-logg)
 
-Det som passerer $\mathbf{\Omega}$-porten forsvinner ikke i et vakuum. For at virkeligheten skal ha struktur, må den bære konsekvensen av det som nettopp skjedde.
+Det som passerer $\mathbf{\Omega}\text{-porten}$ forsvinner ikke i et vakuum. For at virkeligheten skal ha struktur, må den bære konsekvensen av det som nettopp skjedde.
 
 * **Kosmologisk analogi:** Årsakssammenheng, kosmisk mikrobølge-bakgrunnsstråling (CMB), bevaring av informasjon på hendelseshorisonten.
 * **Det Semantiske Forseglet:** Konsekvens blir historie ved at det skrives til en append-only, kryptografisk forseglet logg ($\text{Witness}, W_{t+1}^+$):
   $$h_{n+1} = H(h_n \parallel \text{payload}_n)$$
 
-Dette $D_3$-laget er ikke bare et passivt minne; det er forutsetningen for at neste overgang har en plattform. Historien kan kompenseres for, men en *Commit* kan aldri gjøres ugjort.
+Dette $D_3\text{-laget}$ er ikke bare et passivt minne; det er forutsetningen for at neste overgang har en plattform. Historien kan kompenseres for, men en *Commit* kan aldri gjøres ugjort.
 
 ---
 
@@ -3801,7 +3801,7 @@ Før du kan tre inn i kontrollområdet, må du gjennom tre drakoniske sluser:
 ### Kontrollrommet
 Når den siste døren glir opp, møtes du av noe som minner mer om et katedral-alter enn et laboratorium. Det er ingen høye lyder, ingen vifter, bare den svake, rytmiske pulseringen fra kryo-pumpene. Skjermene gløder svakt med data fra Mössbauer-skiftene og KIE-utregningene.
 
-I midten av rommet, bak tretti centimeter med blyglass, ser du *Det Flyktige Spektralkammer*. Når laserne pulserer for å lese av $\mathrm{N \equiv N}$-strekkfrekvensen, bades rommet et brøkdel av et sekund i et kaldt, grønt lys.
+I midten av rommet, bak tretti centimeter med blyglass, ser du *Det Flyktige Spektralkammer*. Når laserne pulserer for å lese av $\mathrm{N \equiv N}\text{-strekkfrekvensen}$, bades rommet et brøkdel av et sekund i et kaldt, grønt lys.
 
 Du kjenner vekten av fjellet over deg, og vissheten om at du står i sentrum av universets mest krevende flaskehals. Her finnes ingen kompromisser. Her finnes kun Sektor 1 til 4. Vi har lukket ute hele verden, kun for å lytte til splittelsen av én enkelt trippelbinding.
 
@@ -5458,7 +5458,7 @@ Bidraget er ikke ny GR, men et realisation layer: *solvability $\neq$ physical p
 * **Realiserbarhet er forward invariance, ikke bare løsning:** En geodesikk kan være lokalt skrivbar, men fysisk persistent bare hvis den forblir i $A_{\mathrm{Kerr}}$ for alle relevante affine parametere. Dette er den samme PCD-loven: fysisk realitet = viability kernel av projection-constrained dynamics.
 * **Kerr-paperet har riktig claim-boundary:** Det sier eksplisitt at Einstein-feltligningene ikke modifiseres, Kerr-metrikken ikke endres, og geodesikkligningene ikke erstattes. Det som tilføyes er en grammatikk for å skille formal solution space fra physically persistent sectors.
 * **Relasjonell observabel er mulig, men bør holdes som diagnostic extension:** Noen filer introduserer twist/principal null congruence og $\rho_{\mathrm{NP}}=-1/(r-ia \cos\theta)$ som representasjon av Kerrs relasjonelle struktur. Dette kan bli en observabel for transient deformation, men bør presenteres som diagnostikk, ikke som ny grunnlov.
-* **$\Psi_2$-only-sporet er elegant, men må avgrenses:** Kerr er Petrov type D, og i en Kinnersley-tetrade er $\Psi_2=-M/(r-ia \cos\theta)^3$ den komprimerte frie Weyl-kjernen. Trygg formulering: $\Psi_2$ kan representere den geometriske kjernen, mens $\{E,L_z,Q,\mu^2\}$ er dynamiske invariants på denne geometrien. Ikke si at alt Kerr reduseres fysisk til én invariant.
+* **$\Psi_2\text{-only-sporet}$ er elegant, men må avgrenses:** Kerr er Petrov type D, og i en Kinnersley-tetrade er $\Psi_2=-M/(r-ia \cos\theta)^3$ den komprimerte frie Weyl-kjernen. Trygg formulering: $\Psi_2$ kan representere den geometriske kjernen, mens $\{E,L_z,Q,\mu^2\}$ er dynamiske invariants på denne geometrien. Ikke si at alt Kerr reduseres fysisk til én invariant.
 * **Schwarzschild/Kerr-bevislinjen bør brukes som theorem-support, ikke hype:** Satsen “ingen falske attractors under eksplisitt admissibility” viser at ikke-terminal attractors må ligge i admissible set, mens inadmissible initialdata ender i $\bot$. Dette støtter PCD/KY generelt, men er ikke spesifikt et nytt Kerr-fysikkbevis.
 * **Supersymmetrisk Hamiltonian/Kerr-interface er spekulativ systemarkitektur:** Tensorproduktet $\mathcal H_{\mathrm{phys}}\otimes\mathcal H_{\mathrm{logic}}\otimes\mathcal H_{\mathrm{epistemic}}\otimes\mathcal H_{\mathrm{commit}}$ er en interessant operatoralgebraisk modell for kontinuerlig dynamikk + bistabil logikk + epistemikk + commit, men bør ligge i speculative/interface, ikke i GR-paperets formal core.
 * **Phi-/gyldent snitt-Kerr-dokumentene er ikke klare for formal core:** Påstanden om en $\phi^3\approx4.236$ dempingsfaktor som “beviser” fundamental dynamisk stabilitet er langt svakere begrunnet enn viability/Kerr-geodesikksporet. Den bør merkes mythic/speculative eller fjernes fra paper-sporet inntil den er derivert og testet.
@@ -5475,7 +5475,7 @@ Bidraget er ikke ny GR, men et realisation layer: *solvability $\neq$ physical p
   | PCD theorem | No false attractors, fail-closed terminal $\bot$ | Matematisk støtte |
   | Engine/game | Reality Forge, KY Engine | Separat applikasjon |
   | SUSY/Kerr interface | Hilbert sectors, commit Hamiltonian | Spekulativt grensesnitt |
-  | Phi/Kerr/golden ratio | $\phi$-damped curvature | Hold/speculative |
+  | Phi/Kerr/golden ratio | $\phi\text{-damped}$ curvature | Hold/speculative |
 * **Den viktigste grensedisiplinen:** $A_{\mathrm{Kerr}}$ er ikke en ny kraft. Det er en eksplisitt navngivning av betingelsene for at geodesisk kandidatdynamikk kan fortsette som fysisk relevant bane.
 * **Kerr gir KY en naturlig “proof of placement”:** KY trenger ikke late som det oppdager Kerr-strukturene; det viser hvordan eksisterende Kerr-strukturer kan ordnes i realiseringsgrammatikken:
   $$\text{generator} \rightarrow \text{admissible set} \rightarrow \text{viability kernel} \rightarrow \text{physical sector}$$

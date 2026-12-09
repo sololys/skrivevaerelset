@@ -6,7 +6,7 @@
 $$\text{INSPIRED\_BY} \neq \text{IMPLEMENTS} \neq \text{PROVES}$$
 * **Nivå `L1` (Programvare & Deterministiske Motorer):** Lokalt demonstrert, reproduserbar programvare i Python, C++ og Godot 4.3 (`48/48` + `6/6` = **`54/54` beståtte headless-tester** i `RealityForge_Godot`). Etablerer **ikke** alene fysiske, juridiske eller eksterne laboratoriekrav.
 * **Nivå `L2` (Formell Teoretisk Utledning):** Eksakte variasjonsprinsipper, funksjonalanalytiske teoremer og falsifiserbare analytiske prediksjoner.
-* **Nivå `L3` (Empirisk Laboratorieverifikasjon):** Holdes strengt på **`HOLD`** inntil uavhengig fysisk måling (interferometri, våtkjemisk ${}^{15}\text{NH}_4^+$ $^1\text{H}$-NMR ved ${}^1J_{\text{NH}} \in [72,5,\;73,2]\text{ Hz}$, kiral hulroms-kalorimetri) foreligger.
+* **Nivå `L3` (Empirisk Laboratorieverifikasjon):** Holdes strengt på **`HOLD`** inntil uavhengig fysisk måling (interferometri, våtkjemisk ${}^{15}\text{NH}_4^+$ $^1\text{H}\text{-NMR}$ ved ${}^1J_{\text{NH}} \in [72,5,\;73,2]\text{ Hz}$, kiral hulroms-kalorimetri) foreligger.
 
 ---
 
@@ -44,7 +44,7 @@ Historien $\mathcal{H}$ bevitner nåtiden $\mathcal{Y}$, men utøver **null dyna
 
 ---
 
-## DEL II: DE 12 KLASSISKE FYSIKK- OG DIFFERENSIALLIGNINGENE (FRA $NP$-FORSLAG TIL $P$-SLUSE)
+## DEL II: DE 12 KLASSISKE FYSIKK- OG DIFFERENSIALLIGNINGENE (FRA $NP\text{-FORSLAG}$ TIL $P\text{-SLUSE}$)
 
 | # | Klassisk Ligning | Kanonisk Matematisk Form | Rolle i Reality Forge (`L1`) & Korpuset |
 | :--- | :--- | :--- | :--- |
@@ -53,8 +53,8 @@ Historien $\mathcal{H}$ bevitner nåtiden $\mathcal{Y}$, men utøver **null dyna
 | **3** | **Gauss' lov (Euklidsk & Krum Romtid)** | $$\Phi_E = \oiint_S \mathbf{E}\cdot d\mathbf{A} = \frac{Q}{\varepsilon_0}, \qquad \Phi_E = c\oiint_S F^{\kappa 0}\sqrt{-g}\,dS_\kappa$$ | Rand-vitnet (Stokes/Gauss): du trenger ikke inspisere det indre volumet $V$ hvis du måler fluksen gjennom randflaten $S = \partial V$. |
 | **4** | **Ampère–Maxwells sirkulasjonslov** | $$\nabla \times \mathbf{B} = \mu_0\left(\mathbf{J} + \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t}\right)$$ | Grunnlaget for utvidelsen med det kirale rotasjonsleddet $\vec{J}_{\text{chiral}} = \frac{1}{\hbar}(\vec{m}\times\vec{E})$ i Bind XIV. |
 | **5** | **Bernoullis ligning** | $$\frac{v^2}{2} + gz + \frac{p}{\rho} = \text{konstant}$$ | Konservativ energibalanse langs en strømlinje før Borda–Carnot-sjokket eller Moreau-klippingen slår inn. |
-| **6** | **BBGKY-hierarkiet** | $$\left(\frac{\partial}{\partial t} + \mathcal{L}_s\right)f_s = \sum_{i=1}^s \int d\mathbf{x}_{s+1}\,\Theta_{i,s+1}\,f_{s+1}$$ | Lukkingsparadokset: $s$-partikkelfordelingen $f_s$ avhenger alltid av $f_{s+1}$. Uten et kutt ved $s=k$ eksploderer beregningen i $NP$. |
-| **7** | **Boltzmanns transportligning & $H$-teoremet** | $$\frac{\partial f}{\partial t} + \mathbf{v}\cdot\nabla_{\mathbf{x}}f + \frac{\mathbf{F}}{m}\cdot\nabla_{\mathbf{v}}f = \left(\frac{\partial f}{\partial t}\right)_{\text{coll}}, \quad \frac{dS}{dt} \ge 0$$ | Stoßzahlansatz bryter tidsreversibilitet statistisk; Poincaré–Moreau-slusen bryter den deterministisk ved klippflaten $\partial\mathcal{A}$. |
+| **6** | **BBGKY-hierarkiet** | $$\left(\frac{\partial}{\partial t} + \mathcal{L}_s\right)f_s = \sum_{i=1}^s \int d\mathbf{x}_{s+1}\,\Theta_{i,s+1}\,f_{s+1}$$ | Lukkingsparadokset: $s\text{-partikkelfordelingen}$ $f_s$ avhenger alltid av $f_{s+1}$. Uten et kutt ved $s=k$ eksploderer beregningen i $NP$. |
+| **7** | **Boltzmanns transportligning & $H\text{-teoremet}$** | $$\frac{\partial f}{\partial t} + \mathbf{v}\cdot\nabla_{\mathbf{x}}f + \frac{\mathbf{F}}{m}\cdot\nabla_{\mathbf{v}}f = \left(\frac{\partial f}{\partial t}\right)_{\text{coll}}, \quad \frac{dS}{dt} \ge 0$$ | Stoßzahlansatz bryter tidsreversibilitet statistisk; Poincaré–Moreau-slusen bryter den deterministisk ved klippflaten $\partial\mathcal{A}$. |
 | **8** | **Bessels differensialligning** | $$x^2 \frac{d^2 y}{dx^2} + x\frac{dy}{dx} + (x^2 - \nu^2)y = 0$$ | Egenmodene $J_\nu(k_{nm}r)$ i sylindriske bølgeledere og hulrom; definerer nullpunktene der radiell lekkasje slukkes eksakt. |
 | **9** | **Burgers' ligning (Sjokkdannelse)** | $$\frac{\partial u}{\partial t} + u\frac{\partial u}{\partial x} = \nu\frac{\partial^2 u}{\partial x^2}$$ | Ikke-lineær adveksjon $u\partial_x u$ bygger opp uendelige gradienter ($\|\nabla u\| \to \infty$) i endelig tid hvis viskositeten $\nu \to 0$. |
 | **10** | **Borda–Carnot-tapsligningen** | $$\Delta E_{\text{loss}} = \frac{1}{2}\rho (v_1 - v_2)^2$$ | Eksakt irreversibelt energitap ved plutselig tverrsnittsutvidelse — den hydrodynamiske tvillingen til proksimal Moreau-dissipasjon. |
@@ -112,11 +112,11 @@ Historien $\mathcal{H}$ bevitner nåtiden $\mathcal{Y}$, men utøver **null dyna
 
 | Pilar | Teoretisk Likning (`L2` — Utledet i Korpuset) | Eksperimentell Signatur & `L3`-Status |
 | :--- | :--- | :--- |
-| **1. PC-GR & $\mathrm{sech}^4$-Tensoren** | $$\Sigma_{\mu\nu}^{\text{irr}} = \frac{\lambda_{\text{adm}}}{16\pi\epsilon}\mathrm{sech}^4\!\left(\frac{d(x)}{2\epsilon}\right)\nabla_\mu d\,\nabla_\nu d$$ | Frastøtende metrisk bremsepute på kausalitetsranden $d(x)=0$ ($\epsilon \ge 2l_P$). Status: **`L3_EMPIRICAL_HOLD`**. |
+| **1. PC-GR & $\mathrm{sech}^4\text{-Tensoren}$** | $$\Sigma_{\mu\nu}^{\text{irr}} = \frac{\lambda_{\text{adm}}}{16\pi\epsilon}\mathrm{sech}^4\!\left(\frac{d(x)}{2\epsilon}\right)\nabla_\mu d\,\nabla_\nu d$$ | Frastøtende metrisk bremsepute på kausalitetsranden $d(x)=0$ ($\epsilon \ge 2l_P$). Status: **`L3_EMPIRICAL_HOLD`**. |
 | **2. PCSE Kvantefase-Hysterese** | $$p_{\text{PCSE}}(\Phi_{\text{AB}}) = \frac{1}{2}\left[1 + e^{-\Gamma_{\text{adm}}(\Phi_{\text{AB}})}\cos\big(\Phi_{\text{AB}} - \delta_{\text{geo}}(\Phi_{\text{AB}})\big)\right]$$ | Asymmetrisk fasesplittelse **$\Delta p = |p_\uparrow(\pi/2) - p_\downarrow(\pi/2)| = 0,126$** ($12,6\,\%$) mot $\Delta p_{\text{std}} = 0$. Status: **`L3_EMPIRICAL_HOLD`**. |
-| **3. Taktikerens Teorem & $\vec{E}\cdot\vec{B}$-Arbeid** | $$\vec{E}\cdot\left(\frac{1}{\hbar}\vec{m}\times\vec{E}\right) \equiv 0, \qquad \nabla\cdot\vec{S} + \partial_t u_{\text{em}} = \frac{m_0 c}{\mu_0\hbar}(\vec{E}\cdot\vec{B})$$ | Tverrgående strøm uten $I^2 R$-oppvarming + effektutveksling proporsjonal med $\vec{E}\cdot\vec{B}$. Status: **`L3_EMPIRICAL_HOLD`**. |
+| **3. Taktikerens Teorem & $\vec{E}\cdot\vec{B}\text{-Arbeid}$** | $$\vec{E}\cdot\left(\frac{1}{\hbar}\vec{m}\times\vec{E}\right) \equiv 0, \qquad \nabla\cdot\vec{S} + \partial_t u_{\text{em}} = \frac{m_0 c}{\mu_0\hbar}(\vec{E}\cdot\vec{B})$$ | Tverrgående strøm uten $I^2 R\text{-oppvarming}$ + effektutveksling proporsjonal med $\vec{E}\cdot\vec{B}$. Status: **`L3_EMPIRICAL_HOLD`**. |
 | **4. Fasederivert Weyl-Kjerne** | $$D_{\text{adm}}(\Psi_2) = |\nabla_\mu \arg(\Psi_2)|^2 + \kappa_{\text{shear}}|\sigma_{\text{NP}}|^2$$ | Gir **$6,8\times$ tidligere varsling** av horisont-ustabilitet enn Kretschmann-skalaren $K = R_{\alpha\beta\gamma\delta}R^{\alpha\beta\gamma\delta}$. Status: **`L2` / `L1`**. |
-| **5. Sub-Null $[\text{Fe}_7\text{MoS}_9\text{C}]$ $\text{N}_2$-Fiksering** | $$2,8\text{ \AA}\text{ protonstafett ved } T \le 253,15\text{ K}: \quad \Delta G^\ddagger: 28,5 \to 11,2\text{ kcal/mol}$$ | Krever våtkjemisk $^{15}\text{NH}_4^+$ $^1\text{H}$-NMR-dublett ved **${}^1J_{\text{NH}} \in [72,5,\;73,2]\text{ Hz}$**. Status: **`L3_EMPIRICAL_HOLD`**. |
+| **5. Sub-Null $[\text{Fe}_7\text{MoS}_9\text{C}]$ $\text{N}_2\text{-Fiksering}$** | $$2,8\text{ \AA}\text{ protonstafett ved } T \le 253,15\text{ K}: \quad \Delta G^\ddagger: 28,5 \to 11,2\text{ kcal/mol}$$ | Krever våtkjemisk $^{15}\text{NH}_4^+$ $^1\text{H}\text{-NMR-dublett}$ ved **${}^1J_{\text{NH}} \in [72,5,\;73,2]\text{ Hz}$**. Status: **`L3_EMPIRICAL_HOLD`**. |
 
 ---
 

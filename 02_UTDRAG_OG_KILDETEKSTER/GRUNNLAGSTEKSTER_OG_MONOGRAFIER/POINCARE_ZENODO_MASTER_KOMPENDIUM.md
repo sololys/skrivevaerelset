@@ -90,7 +90,7 @@ Her er:
 ### 2.2 Input-to-State Energi-Ulikhet under Ytre Pådrag $G(x,t)$
 I et isolert system uten ytre drivkraft ($G \equiv 0$) synker den totale Lyapunov-energien $E(t) = \frac{1}{2}\lVert x(t) \rVert_H^2 + \frac{1}{2\epsilon}\text{dist}_H^2(x(t), \mathcal{A})$ monotont ($dE/dt \le 0$). Men for et reelt, åpent system utsatt for ytre pådrag $G(x,t) \neq 0$, gjelder den mer generelle **Input-to-State barriere-ulikheten**:
 
-**Teorem 2.1 (Dissipativ Skranke under Ytre Drivkraft).** *Anta at $A$ er $\alpha_0$-koersiv på $V$, minnekjernen $K(t)$ er positivt definitt, og $G(\cdot, t)$ oppfyller vekstskranken $\lVert G(x,t) \rVert_{V'} \le C_G(t)$. Da tilfredsstiller energifunksjonalen:*
+**Teorem 2.1 (Dissipativ Skranke under Ytre Drivkraft).** *Anta at $A$ er $\alpha_0\text{-koersiv}$ på $V$, minnekjernen $K(t)$ er positivt definitt, og $G(\cdot, t)$ oppfyller vekstskranken $\lVert G(x,t) \rVert_{V'} \le C_G(t)$. Da tilfredsstiller energifunksjonalen:*
 
 $$\frac{dE}{dt} + \alpha_0 \lVert x(t) \rVert_V^2 + \frac{1}{\epsilon}\big\lVert x(t) - \Pi_{\mathcal{A}}(x(t)) \big\rVert_H^2 \le \frac{1}{2\alpha_0}\big\lVert G(x(t), t) \big\rVert_{V'}^2$$
 

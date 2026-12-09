@@ -1,11 +1,11 @@
 # 🏛️ BIND X: ALBERT EINSTEIN & FELTLIGNINGENE — *NON GENERATUR, SED ADMITTITUR*
-### *Om Gödels roterende støvunivers ($r\_{\text{CTC}}$), Petrov Type D Weyl-kjernen ($6{,}8\times$), $\mathrm{sech}^4$-projeksjonsstresset, Nash–Moser-iterasjon, $\text{ER}=\text{EPR}$ og Page-kurvens unitaritet*
+### *Om Gödels roterende støvunivers ($r\_{\text{CTC}}$), Petrov Type D Weyl-kjernen ($6{,}8\times$), $\mathrm{sech}^4\text{-projeksjonsstresset}$, Nash–Moser-iterasjon, $\text{ER}=\text{EPR}$ og Page-kurvens unitaritet*
 
-> **Epistemisk demarkasjon (`INSPIRED_BY != IMPLEMENTS != PROVES`):** Einsteins feltligninger (1915), Gödels metriske løsning (1949), Newman–Penrose Weyl-skalarer, Kerr-geometrien (1963), Nash–Moser implisitt funksjonsteorem (1956/1966), Bekenstein–Hawking-entropi, Maldacena–Susskind $\text{ER}=\text{EPR}$-formodningen (2013), Don Pages enhetskurve (1993) og Schurs produktteorem tilhører $\text{L0}$. De numeriske admisjonsfiltrene ($D_{\text{adm}}$, Moreau-resolventen $\Pi_{\mathcal{A}}$, `einstein_ky_engine.py` Fase 1–4 og PCSE-simuleringen) er deterministiske programvaremodeller på nivå $\text{L1}$. De utgjør ingen modifikasjon av astrofysisk generell relativitetsteori i naturen.
+> **Epistemisk demarkasjon (`INSPIRED_BY != IMPLEMENTS != PROVES`):** Einsteins feltligninger (1915), Gödels metriske løsning (1949), Newman–Penrose Weyl-skalarer, Kerr-geometrien (1963), Nash–Moser implisitt funksjonsteorem (1956/1966), Bekenstein–Hawking-entropi, Maldacena–Susskind $\text{ER}=\text{EPR}\text{-formodningen}$ (2013), Don Pages enhetskurve (1993) og Schurs produktteorem tilhører $\text{L0}$. De numeriske admisjonsfiltrene ($D_{\text{adm}}$, Moreau-resolventen $\Pi_{\mathcal{A}}$, `einstein_ky_engine.py` Fase 1–4 og PCSE-simuleringen) er deterministiske programvaremodeller på nivå $\text{L1}$. De utgjør ingen modifikasjon av astrofysisk generell relativitetsteori i naturen.
 
 ---
 
-## 1. Hvorfor Einsteins Feltligninger Alene er en Underbestemt $\mathcal{NP}$-Kandidatgenerator
+## 1. Hvorfor Einsteins Feltligninger Alene er en Underbestemt $\mathcal{NP}\text{-Kandidatgenerator}$
 
 Einsteins klassiske feltligninger fra november 1915 knytter romtidens krumning til energi-impulstensoren $T_{\mu\nu}$:
 
@@ -75,7 +75,7 @@ $$D D_{\text{adm}}[g]\cdot h = -\alpha\,D_{\text{adm}}(g)\left[\frac{2\mathrm{Re
 
 ---
 
-## 4. Planck-Skranken ($\epsilon \ge 2l_P$), Eikonal-Virkningen og $\mathrm{sech}^4$-Projeksjonsstresset ($\Sigma_{\mu\nu}^{\text{irr}}$)
+## 4. Planck-Skranken ($\epsilon \ge 2l_P$), Eikonal-Virkningen og $\mathrm{sech}^4\text{-Projeksjonsstresset}$ ($\Sigma_{\mu\nu}^{\text{irr}}$)
 
 En skarp matematisk Heaviside-vegg $\Theta(d)$ ved randen $\partial\mathcal{A}$ krever uendelig romlig oppløsning ($\epsilon \to 0$) og gir en singulær Dirac-delta-gradient $\nabla_\mu\Theta(d) = \delta(d)\,n_\mu$, som divergerer kvadratisk i virkningsintegralet. I fysisk kvantegravitasjon utelukker imidlertid kombinasjonen av Heisenbergs uskarphetsrelasjon ($\Delta p \ge \hbar / (2\Delta x)$) og kravet om at måleenergien ikke kollapser innenfor sin egen Schwarzschild-horisont ($r_S = 2GE/c^4 \ge l_P^2/\Delta x$) enhver lokalisering skarpere enn den doble Planck-lengden:
 
@@ -93,7 +93,7 @@ Ved å variere $S_{\text{tot}}$ med hensyn på den inverse metrikken ($\delta S_
 
 $$G_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4}\Bigl(T_{\mu\nu} + \Sigma_{\mu\nu}^{\text{irr}}\Bigr)$$
 
-der det **irreversible grense-projeksjonsstresset** $\Sigma_{\mu\nu}^{\text{irr}} = -\frac{2}{\sqrt{-g}}\frac{\delta S_{\text{adm}}}{\delta g^{\mu\nu}}$ har den eksakte $\mathrm{sech}^4$-profilen:
+der det **irreversible grense-projeksjonsstresset** $\Sigma_{\mu\nu}^{\text{irr}} = -\frac{2}{\sqrt{-g}}\frac{\delta S_{\text{adm}}}{\delta g^{\mu\nu}}$ har den eksakte $\mathrm{sech}^4\text{-profilen}$:
 
 $$\Sigma_{\mu\nu}^{\text{irr}} = \underbrace{\frac{\lambda_2}{16\epsilon^2}\mathrm{sech}^4\!\left(\frac{d(x)}{2\epsilon}\right)\left[n_\mu n_\nu - \frac{1}{2}g_{\mu\nu}\bigl(g^{\alpha\beta}n_\alpha n_\beta\bigr)\right]}_{\Sigma_{\mu\nu}^{(\text{grad})} \text{ (eksakt } \mathrm{sech}^4\text{-profil)}} - \underbrace{g_{\mu\nu}\,V_\epsilon\bigl(P_K^{(\epsilon)}\bigr)}_{\Sigma_{\mu\nu}^{(\text{pot})}} + \underbrace{\eta(x)\left[n_\mu n_\nu - \frac{1}{2}g_{\mu\nu}\bigl(g^{\alpha\beta}n_\alpha n_\beta\bigr)\right]}_{\Sigma_{\mu\nu}^{(\text{eik})} \text{ (eikonal defekt / normalspenning)}}$$
 
@@ -133,7 +133,7 @@ Bind X fullfører den klassiske og semiklassiske feltarkitekturen med fire skarp
 | **3. Indre Cauchy-horisont ($r_-$)** | $r_- = M - \sqrt{M^2 - a^2}$ | $\Delta(r_-) = 0$; masse-inflasjon og uendelig blåforskyvningsinstabilitet knuser global hyperbolisitet og determinisme ($\mathcal{H}^-$) | `KILL` (`CAUCHY_HORIZON_BREACH`): Øyeblikkelig maskinvarekutt (`KILL_0V`) før sammenbrudd av Cauchy-utviklingen |
 
 4. **CPTP Hamming-dekoherens via Schurs produktteorem (Teorem 10.3) og PCSE fase-hysterese ($\Delta p \approx 0{,}126$, $27{,}2\sigma$):**
-   * **Schurs produktteorem:** Når en kvantetilstand $\rho$ med indeks-kodeord i Hamming-rommet $\{0, 1\}^n$ utsettes for dekoherenskanalen $\mathcal{E}_\gamma(\rho)_{ij} = \mathrm{e}^{-\gamma\,d_H(i, j)}\rho_{ij}$ ($\gamma > 0$), er matrisen $C_{ij} = \mathrm{e}^{-\gamma\,d_H(i,j)} = \bigotimes_{m=1}^n \begin{pmatrix} 1 & \mathrm{e}^{-\gamma} \\ \mathrm{e}^{-\gamma} & 1 \end{pmatrix}$ et $n$-fold Kronecker-produkt av strengt positivt definite $2\times 2$-matriser (egenverdier $1 \pm \mathrm{e}^{-\gamma} > 0$). Etter **Schurs produktteorem** er Hadamard-produktet $\mathcal{E}_\gamma(\rho) = C \circ \rho$ en garantert fullstendig positiv og sporbevarende (**CPTP**) kvantekanal som eksponentielt slukker ikke-diagonale superposisjoner med stor Hamming-avstand.
+   * **Schurs produktteorem:** Når en kvantetilstand $\rho$ med indeks-kodeord i Hamming-rommet $\{0, 1\}^n$ utsettes for dekoherenskanalen $\mathcal{E}_\gamma(\rho)_{ij} = \mathrm{e}^{-\gamma\,d_H(i, j)}\rho_{ij}$ ($\gamma > 0$), er matrisen $C_{ij} = \mathrm{e}^{-\gamma\,d_H(i,j)} = \bigotimes_{m=1}^n \begin{pmatrix} 1 & \mathrm{e}^{-\gamma} \\ \mathrm{e}^{-\gamma} & 1 \end{pmatrix}$ et $n\text{-fold}$ Kronecker-produkt av strengt positivt definite $2\times 2\text{-matriser}$ (egenverdier $1 \pm \mathrm{e}^{-\gamma} > 0$). Etter **Schurs produktteorem** er Hadamard-produktet $\mathcal{E}_\gamma(\rho) = C \circ \rho$ en garantert fullstendig positiv og sporbevarende (**CPTP**) kvantekanal som eksponentielt slukker ikke-diagonale superposisjoner med stor Hamming-avstand.
    * **Projeksjons-Skranked Schrödinger-Dynamikk (PCSE) og Bell–KY Fase-Hysterese ($\Delta p \approx 0{,}126$):** I `unified_admissibility_pcse_gravity_engine.py` (`SPEC-212`) utvikler tilstandsvektoren $|\psi(t)\rangle$ seg under den ikke-hermitiske seleksjonslikningen
      $$\mathrm{i}\hbar\frac{\partial|\psi\rangle}{\partial t} = H_0|\psi\rangle - \mathrm{i}\hbar\lambda\bigl(I - \Pi_K\bigr)|\psi\rangle, \qquad \mathcal{O}_K(\psi) = \bigl(I - \Pi_K\bigr)|\psi\rangle$$
      Langs en verdenslinje $\gamma: [t_0, t_f] \to \mathcal{H}$ akkumulerer et tilstandsensemble den relasjonelle belastningsmetrikken $D_K(\gamma) = \int_{t_0}^{t_f}\bigl(\alpha\|\ddot{\psi}(t)\|^2 + \beta\dot{Q}_{\text{erase}}(t)\bigr)\mathrm{d}t$, som definerer horisontkjernen $K_\gamma = \exp\bigl(-\lambda D_K(\gamma)\bigr) \in (0, 1]$.
@@ -152,7 +152,7 @@ Bind X fullfører den klassiske og semiklassiske feltarkitekturen med fire skarp
 I `einstein_ky_engine_phase4.py` (verifisert med `30/30 PASS` i `test_einstein_ky_engine.py` og `test_einstein_ky_engine_phase4.py`) løftes Kerr-skranken fra klassisk og semiklassisk relativitet inn i holografisk kvanteinformasjon gjennom to koblede motorer:
 
 ### 6.1 $\text{ER}=\text{EPR}$ og Morris–Thorne Ormehullsmetrikken (`EinsteinRosenWormholeFelt`)
-Maldacena og Susskinds $\text{ER}=\text{EPR}$-prinsipp postulerer at enhver maksimal kvantesammenfiltring (et Einstein–Podolsky–Rosen-klokke-par $|\Phi^+\rangle_{AB} = \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle)$) er dual til en ikke-traverserbar Einstein–Rosen-bro ($\text{ER}$) i romtidens topologi.
+Maldacena og Susskinds $\text{ER}=\text{EPR}\text{-prinsipp}$ postulerer at enhver maksimal kvantesammenfiltring (et Einstein–Podolsky–Rosen-klokke-par $|\Phi^+\rangle_{AB} = \frac{1}{\sqrt{2}}(|00\rangle + |11\rangle)$) er dual til en ikke-traverserbar Einstein–Rosen-bro ($\text{ER}$) i romtidens topologi.
 
 I `EinsteinRosenWormholeFelt` modelleres broen ved Morris–Thorne-linjeelementet i egentlig radielt koordinat $l \in (-\infty, +\infty)$:
 
@@ -181,7 +181,7 @@ I `HolographicHawkingEngine` løses dette gjennom **horisont-forsegling (`EVENT_
    $$S_{\text{rad}}(n) = \min\Bigl(n\ln 2,\; S_{\text{BH}}\bigl(M(n)\bigr)\Bigr)$$
 3. **Vendingen ved Page-punktet og ren slutt-tilstand ($\mathrm{Tr}(\rho^2) = 1$):**
    * **Før Page-tiden ($n\ln 2 < S_{\text{BH}}(n)$):** $S_{\text{rad}}(n)$ vokser lineært med $n\ln 2$ fordi hver nye utsendte kvant bringer ny sammenfiltring med horisonten.
-   * **Etter Page-tiden ($n\ln 2 \ge S_{\text{BH}}(n)$):** Horisonten er mettet; nye utsendte Hawking-kvanter er via $\text{ER}=\text{EPR}$-broene sammenfiltret med den *tidligere utsendte* strålingen og renser derfor strålingstilstanden. $S_{\text{rad}}(n)$ bøyer nedover langs den krympende horisontkurven $S_{\text{BH}}(M(n))$.
+   * **Etter Page-tiden ($n\ln 2 \ge S_{\text{BH}}(n)$):** Horisonten er mettet; nye utsendte Hawking-kvanter er via $\text{ER}=\text{EPR}\text{-broene}$ sammenfiltret med den *tidligere utsendte* strålingen og renser derfor strålingstilstanden. $S_{\text{rad}}(n)$ bøyer nedover langs den krympende horisontkurven $S_{\text{BH}}(M(n))$.
    * **Full fordampning ($M \to 0$):** Når den siste masseresten fordamper, går $S_{\text{BH}}(0) \to 0 \implies S_{\text{rad}}(\text{slutt}) = 0$. Hele det historiske vitneregnskapet er bevart i den utsendte strålingen med eksakt kvantemekanisk renhet:
      $$\lim_{M \to 0} S_{\text{rad}} = 0 \quad \Longleftrightarrow \quad \mathrm{Tr}\bigl(\rho_{\text{rad}}^2\bigr) = 1{,}0, \qquad \mathtt{unitarity\_preserved = True}$$
 

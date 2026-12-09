@@ -50,7 +50,7 @@ Når det skalerte leddet $T_{i,j}(a) := a^2 \vert{}u_j^T E u_i\vert{}^2 / (\Lamb
 
 $$T_{i,j}(a) = \mathbf{1}_{j \equiv i \pmod 2} \frac{4 (a A_i^2)(a A_j^2) \sin^2\theta_i \sin^2\theta_j (5 - 4\cos\theta_i)(5 - 4\cos\theta_j)}{9 (\cos\theta_i - \cos\theta_j)^2}$$
 
-Mot den øvre spektralranden $\theta_j \to \pi$ dør telleren ut via $\sin^2\theta_j \to 0$, mens nevneren $(\cos\theta_i - \cos\theta_j)$ holdes strengt adskilt fra null (nærmer seg $1 + \cos\theta_i \approx 2$). Over hele spekteret $3 \le j \le a$ tvinger halvvinkelreduksjonen og Jordans ulikhet på $\cos\theta_i - \cos\theta_j = 2\sin\left(\frac{\theta_j - \theta_i}{2}\right)\sin\left(\frac{\theta_j + \theta_i}{2}\right)$ frem en uniform, $a$-uavhengig majorant:
+Mot den øvre spektralranden $\theta_j \to \pi$ dør telleren ut via $\sin^2\theta_j \to 0$, mens nevneren $(\cos\theta_i - \cos\theta_j)$ holdes strengt adskilt fra null (nærmer seg $1 + \cos\theta_i \approx 2$). Over hele spekteret $3 \le j \le a$ tvinger halvvinkelreduksjonen og Jordans ulikhet på $\cos\theta_i - \cos\theta_j = 2\sin\left(\frac{\theta_j - \theta_i}{2}\right)\sin\left(\frac{\theta_j + \theta_i}{2}\right)$ frem en uniform, $a\text{-uavhengig}$ majorant:
 
 $$0 \le T_{i,j}(a) \le M_{i,j} := \mathbf{1}_{j \equiv i \pmod 2} \frac{32 i^2 j^2}{(j^2 - i^2)^2} \quad \forall a \ge 8, \; \forall j \in \{3, \dots, a\}$$
 
@@ -126,7 +126,7 @@ When forming the scaled summand $T_{i,j}(a) := a^2 \vert{}u_j^T E u_i\vert{}^2 /
 
 $$T_{i,j}(a) = \mathbf{1}_{j \equiv i \pmod 2} \frac{4 (a A_i^2)(a A_j^2) \sin^2\theta_i \sin^2\theta_j (5 - 4\cos\theta_i)(5 - 4\cos\theta_j)}{9 (\cos\theta_i - \cos\theta_j)^2}$$
 
-Near the upper spectral edge $\theta_j \to \pi$, the numerator vanishes via $\sin^2\theta_j \to 0$ while the denominator $(\cos\theta_i - \cos\theta_j)$ remains bounded away from zero (approaching $1 + \cos\theta_i \approx 2$). Across the entire spectrum $3 \le j \le a$, half-angle reduction and Jordan’s inequality applied to $\cos\theta_i - \cos\theta_j = 2\sin\left(\frac{\theta_j - \theta_i}{2}\right)\sin\left(\frac{\theta_j + \theta_i}{2}\right)$ establish a uniform, $a$-independent summable majorant:
+Near the upper spectral edge $\theta_j \to \pi$, the numerator vanishes via $\sin^2\theta_j \to 0$ while the denominator $(\cos\theta_i - \cos\theta_j)$ remains bounded away from zero (approaching $1 + \cos\theta_i \approx 2$). Across the entire spectrum $3 \le j \le a$, half-angle reduction and Jordan’s inequality applied to $\cos\theta_i - \cos\theta_j = 2\sin\left(\frac{\theta_j - \theta_i}{2}\right)\sin\left(\frac{\theta_j + \theta_i}{2}\right)$ establish a uniform, $a\text{-independent}$ summable majorant:
 
 $$0 \le T_{i,j}(a) \le M_{i,j} := \mathbf{1}_{j \equiv i \pmod 2} \frac{32 i^2 j^2}{(j^2 - i^2)^2} \quad \forall a \ge 8, \; \forall j \in \{3, \dots, a\}$$
 
@@ -189,9 +189,9 @@ Du kan flytte en milliard symboler gjennom en fiberkabel på et øyeblikk, men d
 
 I skuret ved Skagerrak tvinges denne erkjennelsen ned i jern og svovel:
 
-* **Kjemisk Tukt (K-POD v1.2):** Nitrogenet brytes ikke ved $400\,^\circ\text{C}$ og to hundre bars rå makt som i gammel storindustri. Det lokkes over terskelen ved romtemperatur gjennom $\text{[Fe}_7\text{MoS}_9\text{C]}$-klyngen, paret med urea-oksidasjon ($\text{UOR} < 0.998\text{ V}$) og akustisk kavitasjon ved $84\text{ kHz}$.
+* **Kjemisk Tukt (K-POD v1.2):** Nitrogenet brytes ikke ved $400\,^\circ\text{C}$ og to hundre bars rå makt som i gammel storindustri. Det lokkes over terskelen ved romtemperatur gjennom $\text{[Fe}_7\text{MoS}_9\text{C]}\text{-klyngen}$, paret med urea-oksidasjon ($\text{UOR} < 0.998\text{ V}$) og akustisk kavitasjon ved $84\text{ kHz}$.
 * **Romtidens Gjerde (Infranett v0.5):** Ingen sky får røre ventilen. En kommando som har reist lenger enn tjue meter, eller brukt mer enn $133.42\text{ ns}$ gjennom eter og kobber, tilhører ikke dette rommet og klampes til jord. Når loggen skal ut i verden, bæres den for hånd etter `POSIX fsync`.
-* **Bevisets Ydmykhet (Portvaktens Dom):** Selv når regnskapet i Finansdepartementets egen kalkyle (DFØ $4\,\%$ kalkulasjonsrente) viser en nåverdi på $+9{,}335\text{ mrd. NOK}$ og tilbakebetaling på $21\text{ måneder}$, nekter systemet å erklære seier på forskudd. Programvaren står i $\text{L1 SOFTWARE OPEN}$, men reaktoren og handelen holdes nådeløst i $\text{FYSISK HOLD}$ og $\text{KOMMERSIELT HOLD}$ inntil isotopbeviset fra $^{15}\text{N}_2$ viser den eksakte $^1\text{H-NMR}$-dubletten med koblingskonstant $J = 72.5\text{ Hz}$.
+* **Bevisets Ydmykhet (Portvaktens Dom):** Selv når regnskapet i Finansdepartementets egen kalkyle (DFØ $4\,\%$ kalkulasjonsrente) viser en nåverdi på $+9{,}335\text{ mrd. NOK}$ og tilbakebetaling på $21\text{ måneder}$, nekter systemet å erklære seier på forskudd. Programvaren står i $\text{L1 SOFTWARE OPEN}$, men reaktoren og handelen holdes nådeløst i $\text{FYSISK HOLD}$ og $\text{KOMMERSIELT HOLD}$ inntil isotopbeviset fra $^{15}\text{N}_2$ viser den eksakte $^1\text{H-NMR}\text{-dubletten}$ med koblingskonstant $J = 72.5\text{ Hz}$.
 
 Før den dubletten står i spekteret, er alt bare et forslag. Og et forslag åpner ingen port.
 

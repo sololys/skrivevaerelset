@@ -16,7 +16,7 @@
 
 Et modent fysisk og kybernetisk system kjennetegnes ikke bare ved at det kan reversere en intern transformasjon i sitt eget tenkerom. Det kjennetegnes ved at det med absolutt presisjon vet *hvor* reversibiliteten gjelder, og *hvor* den ikke lenger har rett til å tale. Når en klassisk beregningsmodell eller en naiv kontrollsløyfe behandler en utført fysisk handling som om den kunne trekkes tilbake ved et enkelt fortegnsskifte ($\Delta u = -u$), begår den den fundamentale kategorifeilen vi kaller **anti-reversibilitet**: den forveksler en *ny, fremadrettet kompensasjonshandling i tid* med en *tilbaketrekning av fortiden*.
 
-For å utrydde denne illusjonen deler $\text{Reversible}^2$-arkitekturen tilstandsrommet i fire strengt adskilte ontologiske domener:
+For å utrydde denne illusjonen deler $\text{Reversible}^2\text{-arkitekturen}$ tilstandsrommet i fire strengt adskilte ontologiske domener:
 1. **$D_0$ (Kandidat- og Faseminne):** Det indre refleksjonsrommet der tilstandsvektoren $s_{\text{rev}} = (x, \theta, K, \sigma, m)$ utforskes under luftslusebetingelsen $\Delta s_{\text{irr}} \equiv 0 \wedge \Omega = \text{NO\_EFFECT}$.
 2. **$D_1$ (Pre-Commit Verifikasjonsrom):** Porten der involusjonsisometri, barriereinvarians og tidshorisont prøves før noen ytre effekt frigjøres.
 3. **$D_2$ (Irreversibel Materiell Konsekvens):** Det fysiske domenet etter *Point-of-No-Return* (termodynamisk entropiproduksjon $\Delta S_{\text{irr}} > 0$, mekanisk arbeid, kjemisk omsetning).
@@ -68,7 +68,7 @@ $$\text{Rev}^2: \quad \text{Dom}(F) \cap D_2 = \emptyset$$
 Den første loven ($\text{Rev}^1$) påbyr at all utforskning i pre-commit-rommet skal være involutorisk og tapsfri: enhver virtuell prøvebevegelse må bære sin egen eksakte retur i seg selv, uten ekstern korreksjon. Den andre loven ($\text{Rev}^2$) setter en ugjennomtrengelig mur mellom faseminnet og den materielle verden: så snart en tilstand krysser terskelen inn i $D_2$, opphører $F$ å eksistere som gyldig operator.
 
 ### 1.2 Den Forbudte Setningen og Anti-Reversibilitetens Anatomi
-I $\text{Reversible}^2$-grammatikken eksisterer det én setning som aldri kan uttales uten å utløse øyeblikkelig terminering:
+I $\text{Reversible}^2\text{-grammatikken}$ eksisterer det én setning som aldri kan uttales uten å utløse øyeblikkelig terminering:
 
 > *«En fullbyrdet commit i $D_2$ kan reverseres.»*
 
@@ -107,7 +107,7 @@ La $\mathcal{H}$ være et utstyrt indreproduktrom med positiv definitt metrikk $
 
 $$R = 2P - I, \qquad P^2 = P$$
 
-*Dessuten er $R$ en $M$-ortogonal isometri ($\langle Ru, Rv \rangle_M = \langle u, v \rangle_M$ for alle $u,v \in \mathcal{H}$) hvis og bare hvis projeksjonen $P$ er selvadjungert under metrikken $M$ ($M P = P^\top M$).*
+*Dessuten er $R$ en $M\text{-ortogonal}$ isometri ($\langle Ru, Rv \rangle_M = \langle u, v \rangle_M$ for alle $u,v \in \mathcal{H}$) hvis og bare hvis projeksjonen $P$ er selvadjungert under metrikken $M$ ($M P = P^\top M$).*
 
 *Bevis.* At $P^2 = \frac{1}{4}(I + 2R + R^2) = \frac{1}{2}(I + R) = P$ følger direkte av $R^2 = I$. Videre gir $R^\top M R = M$ ved innsetting av $R = 2P - I$:
 
@@ -226,12 +226,12 @@ Under aksiomet $\text{INSPIRED\_BY} \neq \text{IMPLEMENTS} \neq \text{PROVES}$ s
 
 | Parameter / Mekanisme | Matematisk Ideal i Hovedverk ($\mathcal{Y}$) | Teknisk Spesifikasjon i Vedlegg ($\mathcal{H}$) |
 | :--- | :--- | :--- |
-| **Digital $\text{Rev}^1$-terskel ($D_0/D_1$)** | Eksakt involusjon $F(F(s)) - s = 0$ | IEEE-754 64-bits flyttallsterskel $\epsilon_{\text{num}} = 10^{-12}$ |
+| **Digital $\text{Rev}^1\text{-terskel}$ ($D_0/D_1$)** | Eksakt involusjon $F(F(s)) - s = 0$ | IEEE-754 64-bits flyttallsterskel $\epsilon_{\text{num}} = 10^{-12}$ |
 | **Analog sensorterskel ($D_2$)** | Kontinuerlig levedyktighet $g(x) \le 0$ | Johnson–Nyquist / ADC-skalert terskel $\epsilon_{\text{phys}} \ge 6\sigma_{\text{ADC}}$ |
 | **Operativ spenningssluse** | Admissibel åpning $\Omega = \text{OPEN}$ | $5{,}00\text{ V DC}$ aktiv logikk / $24{,}0\text{ V DC}$ aktuatorrail |
 | **Feillukket stasis (`KILL`)** | Absorberende nulltilstand $x_{\text{stasis}}$ | $0{,}00\text{ V DC}$ galvanisk *Crowbar*-kutt ($< 0{,}4\text{ ns}$ portforsinkelse) |
-| **Asymmetrisk $\mathcal{R}_{\text{AUTH}}$-mandat** | Ekstern epokeoperator $k \to k+1$ | Ed25519-signatur verifisert mot `PK_ROOT` i ROM + 64-bits monoton epoketeller + fysisk `0x55` reset-strobe |
-| **Elektrokjemisk domene-isomorfi** | Ikke-lineær dissipativ barriere i $D_2$ | Butler–Volmer overpotensial $\eta > \eta_{\text{crit}}$ som ikke-involutiv $\text{Rev}^2$-grense |
+| **Asymmetrisk $\mathcal{R}_{\text{AUTH}}\text{-mandat}$** | Ekstern epokeoperator $k \to k+1$ | Ed25519-signatur verifisert mot `PK_ROOT` i ROM + 64-bits monoton epoketeller + fysisk `0x55` reset-strobe |
+| **Elektrokjemisk domene-isomorfi** | Ikke-lineær dissipativ barriere i $D_2$ | Butler–Volmer overpotensial $\eta > \eta_{\text{crit}}$ som ikke-involutiv $\text{Rev}^2\text{-grense}$ |
 
 ### H.2 Konstitusjonell Try-Catch-Protokoll for Kompilering av Bind XI
 

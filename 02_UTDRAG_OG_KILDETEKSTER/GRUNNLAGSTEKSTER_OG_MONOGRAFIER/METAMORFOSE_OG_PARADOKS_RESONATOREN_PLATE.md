@@ -41,7 +41,7 @@ $$\Downarrow \quad \text{MIP}\uparrow \quad (\text{Isometrisk motstand aktiveres
 ```
 
 * **Tilstand:** $\Box$ `[STRUCT]` $\longrightarrow$ $\oslash$ `[VIABILITY]`
-* **Telemetri:** $\mathbb{R}^3$-invarianssjekken griper tak i objektet. Projeksjonen $\Pi_K$ klipper bort overflødig støy, bløff og retorisk luft.
+* **Telemetri:** $\mathbb{R}^3\text{-invarianssjekken}$ griper tak i objektet. Projeksjonen $\Pi_K$ klipper bort overflødig støy, bløff og retorisk luft.
 * **Logg:** Oversettelsen fryser identiteten på tvers av lagene. Rommet mellom nodene opphøyes til den tredje part. Kartet blir et ansvarskart.
 
 $$\Downarrow \quad \text{BIT-STATUS} \longrightarrow 1111 \quad (\text{Kausalt fastpunkt})$$

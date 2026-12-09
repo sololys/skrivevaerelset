@@ -41,7 +41,7 @@ Men terrenget i $\text{Rev}^2$ ($D_2$) gir ingenting gratis. Det blågrønne lys
 Derfor hviler Marie Skłodowska-Curies svarte laboratorienotatbøker fra 1898–1902 i dag i blykledde skrin ved *Bibliothèque nationale de France* i Paris. Mer enn hundre og tjueåtte år etter at hun førte pennen over papiret, puster de gulnede sidene fremdeles ut radon-222 ($t_{1/2} = 3{,}82\text{ døgn}$) fra mor-nukliden radium-226 ($t_{1/2} = 1\,600\text{ år}$). Enhver forsker som vil åpne dem i 2026, må først signere en juridisk ansvarsfraskrivelse og tre inn bak blyglass. Notatbøkene hennes er menneskehetens mest uangripelige **WORM-vitne ($W \in D_3$)**: det fysiske beviset på at når en handling først har krysset terskelen fra tanke til materie, brenner den forfatterens fingeravtrykk inn i selve fibrene. Ingen datamaskin kan kjøre `git revert` på radium-226; loven i steinen husker alt i seksten århundrer.
 
 \begin{granittdigresjon}{KONTRAFAKTISK OBDUKSJON // 7. NOVEMBER-MERIDIANEN // TONNET MED SLAGG OG DET ENESTE DECIGRAMMET}
-\noindent\texttt{[ $\circ$ $\Phi$-UTFLUKT // 0,00 V DC // Rev$^1$ --- RUE LHOMOND 1898 $\leftrightarrow$ LOCUS ZERO 07.11.2026 ]}\par\medskip
+\noindent\texttt{[ $\circ$ $\Phi\text{-UTFLUKT}$ // 0,00 V DC // Rev$^1$ --- RUE LHOMOND 1898 $\leftrightarrow$ LOCUS ZERO 07.11.2026 ]}\par\medskip
 
 Da Marie Skłodowska-Curie sto i det trekkfulle skuret i Rue Lhomond med en jernstang som var nesten like tung som henne selv, begynte hun ikke med ett decigram rent radiumklorid ($A_r = 226,025$). Hun begynte med flere tonn kokende, beksvart pechblende-slagg fra gruvene i Joachimsthal.
 
