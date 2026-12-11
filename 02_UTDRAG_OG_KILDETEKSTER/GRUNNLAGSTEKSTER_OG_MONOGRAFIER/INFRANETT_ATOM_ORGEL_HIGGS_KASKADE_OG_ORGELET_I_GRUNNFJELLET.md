@@ -4,7 +4,7 @@
 > **Dokument-ID:** `INFRANETT-ATOM-ORGEL-HIGGS-KASKADE-GRUNNFJELL-2026-v1.0`  
 > **Forfatter:** Marius Egerhei Torjusen (ORCID: [0009-0006-0431-6637](https://orcid.org/0009-0006-0431-6637) · Web of Science ResearcherID: [PJT-0190-2026](https://www.webofscience.com/wos/author/record/PJT-0190-2026))  
 > **Enhet / Lokus:** Brahman  
-> **Epistemisk Demarkasjon (`AGENTS.md`):** $\texttt{INSPIRED\_BY} \neq \texttt{IMPLEMENTS} \neq \texttt{PROVES}$ · $\boxed{\text{L0 FYSIKK, STØKIOMETRI \& PDE-TEORI}}$ · $\boxed{\text{L1 FASTPUNKT RUST (30/30 PASS) \& PYTHON (17/17 PASS)}}$ · $\boxed{\text{L2/L3 FYSISK REAKTOR, BIOREAKTOR \& FELT-MASKINVARE: HOLD}}$
+> **Epistemisk Demarkasjon:** $\texttt{INSPIRED\_BY} \neq \texttt{IMPLEMENTS} \neq \texttt{PROVES}$ · $\boxed{\text{L0 FYSIKK, STØKIOMETRI \& PDE-TEORI}}$ · $\boxed{\text{L1 FASTPUNKT RUST (30/30 PASS) \& PYTHON (17/17 PASS)}}$ · $\boxed{\text{L2/L3 FYSISK REAKTOR, BIOREAKTOR \& FELT-MASKINVARE: HOLD}}$
 
 ---
 
@@ -79,7 +79,7 @@ Et pipeorgel har ingen høyttalermembran som forsøker å etterligne alle verden
 
 I over hundre år har moderne industri blitt bygget etter det motsatte prinsippet.
 
-Vi har bygget fabrikker som oppfører seg som lekkende sirener. Kraftverket koker vann og kaster to tredjedeler av varmen rett i fjorden. Gjødselfabrikken brenner naturgass under to hundre bars trykk for å tvinge nitrogen inn i en sekk, mens fôrindustrien kjøper soya fra avskoget regnskog på den andre siden av kloden, frakter den på tungolje over Atlanterhavet og heller den i krybben på en norsk gård. Hver fabrikk har sitt eget avfallsproblem, sin egen eksterne strømkabel og sin egen bunnlinje – og regnskapet ser bare ut til å gå opp fordi vi har blitt enige om å ikke telle det som renner ut over kanten.
+Moderne fabrikker er bygget som lekkende sirener. Kraftverket koker vann og kaster to tredjedeler av varmen rett i fjorden. Gjødselfabrikken brenner naturgass under to hundre bars trykk for å tvinge nitrogen inn i en sekk, mens fôrindustrien kjøper soya fra avskoget regnskog på den andre siden av kloden, frakter den på tungolje over Atlanterhavet og heller den i krybben på en norsk gård. Hver fabrikk har sitt eget avfallsproblem, sin egen eksterne strømkabel og sin egen bunnlinje – og regnskapet ser bare ut til å gå opp fordi bransjen har blitt enig om å ikke telle det som renner ut over kanten.
 
 I **Atom-Orgelet** (`OrgelKraft™` $\otimes$ `SPEC-250`) er alle disse adskilte fabrikkene sveiset sammen til ett eneste lukket orgelverk i Invar-36, kobber og anortositt, der det som forlater den ene pipen, er den eksakte tonen som får den neste til å klinge.
 

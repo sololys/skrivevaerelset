@@ -28,7 +28,7 @@ Dersom en aktør presenterer et romlignende intervall ($ds^2 > 0 \iff \Delta t_{
 
 $$\Phi \xrightarrow{\Pi_K(\Delta S_{\text{univ}} \ge 0 \land ds^2 \le 0)} \Omega\text{ (5.00 V)} \xrightarrow{W_{\text{WAL}}} \text{AKUERISAAVOQ}$$
 
-> **Epistemisk merknad (`AGENTS.md`):** Landauers grense ($E_L = k_B T \ln 2$), hydrodynamisk dragarbeid og relativistisk lyskjeglegeometri er eksakt fysikk (`L0`). Fastpunkt-regnskapsmotoren `evaluate_thermodynamic_nash` i Rust (`u128`/`i128`) og Python er deterministisk verifisert programvare (`L1`). Fysiske kalorimetriske og elektriske effektmålinger på integrert maskinvare (ARM Cortex-M33 / RISC-V + FRAM/MRAM + NO-MOSFET) tilhører `L2`/`L3` under eksplisitt `HOLD`.
+> **Epistemisk merknad:** Landauers grense ($E_L = k_B T \ln 2$), hydrodynamisk dragarbeid og relativistisk lyskjeglegeometri er eksakt fysikk (`L0`). Fastpunkt-regnskapsmotoren `evaluate_thermodynamic_nash` i Rust (`u128`/`i128`) og Python er deterministisk verifisert programvare (`L1`). Fysiske kalorimetriske og elektriske effektmålinger på integrert maskinvare (ARM Cortex-M33 / RISC-V + FRAM/MRAM + NO-MOSFET) tilhører `L2`/`L3` under eksplisitt `HOLD`.
 
 ---
 
@@ -124,7 +124,7 @@ På en deterministisk mikroprosessor i Faraday-buret (f.eks. ARM Cortex-M33 / RI
 
 ### 3. Eksakt Termodynamisk Nash-Matrise i Joule
 
-Ved å sette en konservativ informasjonsnytteverdi for en gyldig tilstandssynkronisering til en ekvivalent elektrisk reservasjonsverdi $U_{\text{sync}} = +2500{,}0\text{ J}$ (verdien av en verifisert logistikk-/forsvarsordre i lokal mikrogrid-autarki), får vi det eksakte energiregnskapet for de fire strategikombinasjonene i **SPEC-250**:
+Ved å sette en konservativ informasjonsnytteverdi for en gyldig tilstandssynkronisering til en ekvivalent elektrisk reservasjonsverdi $U_{\text{sync}} = +2500{,}0\text{ J}$ (verdien av en verifisert logistikk-/forsvarsordre i lokal mikrogrid-autarki), står det eksakte energiregnskapet klart for de fire strategikombinasjonene i **SPEC-250**:
 
 | Strategi-profil $(s_A, s_B)$ | Kurer / Angriper A sitt Energiutlegg ($W_A$) | Kainode B sitt Energiutlegg ($W_B$) | Netto Payoff $U_A(s_A, s_B)$ (Joule) | Netto Payoff $U_B(s_A, s_B)$ (Joule) | Port-Status ($\Omega_{\text{SPEC-250}}$) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -159,11 +159,11 @@ Vintrene i Potidaia, nord i Egeerhavet, var beryktet for en kulde som fikk selv 
 
 Ifølge Alkibiades’ beretning i Platons *Symposium* ble filosofen stående på nøyaktig samme flekk fra daggry til solen sto i senit. Da kvelden kom, bar noen joniske soldater ut sovemattene sine for å holde vakt over ham gjennom natten; de ville se om han faktisk kom til å bli stående til neste morgen. Det gjorde han. Først da solen rant over leiren på ny, bøyde han hodet i en kort hilsen til lyset og gikk videre.
 
-I over to tusen år har vi lest denne episoden som en sjarmerende anekdote om filosofisk distraksjon. Men ser man på den gjennom linsen til moderne kybernetikk, fremstår Sokrates i Potidaia som noe langt mer radikalt: Han er sivilisasjonens første dokumenterte høyimpedans-lås.
+I over to tusen år har ettertiden lest denne episoden som en sjarmerende anekdote om filosofisk distraksjon. Men ser man på den gjennom linsen til moderne kybernetikk, fremstår Sokrates i Potidaia som noe langt mer radikalt: Han er sivilisasjonens første dokumenterte høyimpedans-lås.
 
 Sokrates’ berømte *daimonion* – den indre stemmen han beskrev under rettssaken i Athen – ga ham aldri ordre om å handle. Den sa aldri *gå dit* eller *gjør dette*. Den fungerte utelukkende som en *forrigling*. Hver gang en slutning manglet strukturell bæreevne, eller en retorisk snarvei truet med å kortslutte forholdet mellom premiss og handling, slo stemmen inn som et galvanisk brudd. Den tvang ham inn i en tilstand av null volt, en avventende taushet der ingen ytre konsekvens fikk slippe gjennom før tanken hadde tålt sin egen tur-retur-prøve.
 
-Vi lever i en tid som har avskaffet Potidaia. Vår digitale sivilisasjon lider av det vi med klinisk presisjon kan kalle *prematur binær kollaps*. En statistisk sannsynlighet, et støyende sensorsignal eller et byråkratisk vedtak mates inn i den ene enden av en algoritme og spyes i neste mikrosekund ut som en ugjenkallelig fysisk handling – et aktivert relé, en flyttet formue, en låst dør. Vi har slettet rommet mellom $0$ og $1$. Vi oppfører oss som om overgangen mellom det som *kan tenkes* og det som *skjer i materien* er gratis.
+Samtiden har avskaffet Potidaia. Den digitale sivilisasjonen lider av det man med klinisk presisjon kan kalle *prematur binær kollaps*. En statistisk sannsynlighet, et støyende sensorsignal eller et byråkratisk vedtak mates inn i den ene enden av en algoritme og spyes i neste mikrosekund ut som en ugjenkallelig fysisk handling – et aktivert relé, en flyttet formue, en låst dør. Rommet mellom $0$ og $1$ er slettet, som om overgangen mellom det som *kan tenkes* og det som *skjer i materien* var gratis.
 
 Ved Locus Zero i Risør, i spennet mellom hvitmalt trehusbebyggelse og gammel skagerrakgranitt, er det nettopp dette tapte mellomrommet som nå støpes i kode og silisium. Prosjektet bærer arbeidstitler som høres ut som et topphøytidelig møte mellom sovjetisk matematikk og nordisk kraftverksindustri – `KY v1.0`, `Fase-speil`, `Infranett v0.5` – men kjernen hviler på én eneste, nådeløs setning, formulert som **Article 1**:
 
@@ -211,7 +211,7 @@ Det er vanskelig å finne en mer presis matematisk formulering av **Article 1**.
 
 Men slektskapet med Oleinik stanser ikke ved sjokkbølger. Tre år senere, i 1960, løste hun det klassiske **Stefan-problemet** – gåten om hvordan flytende vann fryser til fast is over en bevegelig fasegrense $\Sigma(t)$. Oleinik viste at overgangen fra væske til krystall kun lar seg beskrive globalt dersom man legger inn et diskret sprang i entalpifunksjonen $H(u)$, nøyaktig lik smeltevarmen $L_{\text{latent}} > 0$. Ingenting i mulighetenes flytende fase ($\mathcal{NP}$) kan fryse til et fast, ugjenkallelig faktum ($\mathcal{P}$) uten å betale denne latente varmekostnaden ved grensen. I `KY v1.0` heter denne smeltevarmen **Audit-loven**: Enhver irreversibel pil (`⟿`) eller forpliktet node (`◉`) krever at det betales i fysisk Landauer-dissipasjon ($Q \ge k_B T \ln 2$) og synkron diskforsegling (`# !`).
 
-Og i 1966, i sitt arbeid med degenererte elliptisk-parabolske ligninger (Oleinik–Fichera-teorien), ga hun oss selve topologien for konsekvensporten. På en rand $\Sigma_0$ der den normale diffusjonen dør ut ($a^{ij}\nu_i\nu_j = 0$), avgjøres hele systemets skjebne av fortegnet til én enkelt størrelse – Fichera–Oleinik-driften $b_\Sigma(x) = (b^i - \partial_j a^{ij})\nu_i$:
+Og i 1966, i sitt arbeid med degenererte elliptisk-parabolske ligninger (Oleinik–Fichera-teorien), ga hun hele topologien for konsekvensporten. På en rand $\Sigma_0$ der den normale diffusjonen dør ut ($a^{ij}\nu_i\nu_j = 0$), avgjøres hele systemets skjebne av fortegnet til én enkelt størrelse – Fichera–Oleinik-driften $b_\Sigma(x) = (b^i - \partial_j a^{ij})\nu_i$:
 
 * Når $b_\Sigma > 0$, strømmer informasjonen lovlig over randen: **`▶ OPEN`** ($5{,}00\text{ V DC}$).
 * Når $b_\Sigma = 0$, løper banen tangentielt med grensen uten fluks; å tvinge på en ytre verdi vil sprenge ligningen, så systemet må hvile i karakteristisk stasis: **`⏸ HOLD`** ($0{,}00\text{ V DC}$ Høy-Z).
@@ -223,7 +223,7 @@ Flankert av **Wilhelm Magnus’** ikke-kommutative kommutatorrekker fra 1954 –
 
 ### III. Katten i boksen og løgneren i kulden
 
-La oss åpne den mest berømte boksen i det tjuende århundrets fysikk, men denne gangen fra innsiden.
+La lokket gå opp på den mest berømte boksen i det tjuende århundrets fysikk, denne gangen sett fra innsiden.
 
 I standardfortellingen om Schrödingers katt står fysikerne på utsiden av stålkammeret og diskuterer hvorvidt dyret befinner seg i en epistemisk superposisjon $\vert\psi\rangle = \alpha\vert\text{levende}\rangle + \beta\vert\text{død}\rangle$ frem til lokket løftes. Men spør man katten ($C_{\text{cat}}$), er ikke problemet kvantemekanisk måleteori. Problemet er elendig ingeniørkunst.
 
@@ -294,7 +294,7 @@ I arkitekturens fysiske ankerfeste (**BAR $\rightleftarrows$ NLK** og **K-POD v1
 
 Det er her Marius Egerhei Torjusens arbeider løfter seg fra ren systemteori til en stille, men skarp sivilisasjonskritikk – oppgjøret med det han kaller *Skrivebordsøkonomien*.
 
-Gjennom et halvt århundre har vi bygget et samfunn som foretrekker å oppholde seg permanent i $\mathcal{NP}$: i mulighetsrommet av konsulentrapportene, komiteene, skjemaene og de vektløse finansielle derivatene. Det er en økonomi der et vedtak regnes som utført i det øyeblikket det er formulert i et dokument, og hvor systemene er konstruert for å feile åpent – når virkeligheten på bakken svikter, produserer kontorbyggene bare et nytt notat.
+Gjennom et halvt århundre er det bygget et samfunn som foretrekker å oppholde seg permanent i $\mathcal{NP}$: i mulighetsrommet av konsulentrapportene, komiteene, skjemaene og de vektløse finansielle derivatene. Det er en økonomi der et vedtak regnes som utført i det øyeblikket det er formulert i et dokument, og hvor systemene er konstruert for å feile åpent – når virkeligheten på bakken svikter, produserer kontorbyggene bare et nytt notat.
 
 Men termodynamikken lar seg ikke administrere bort. Når et desentralisert nettverk av $10\,000$ K-POD-reaktorer rulles ut for å gi gårdsbruk egen gjødsel- og energisuverenitet, er byråkratitilveksten satt til en matematisk konstant: $\Delta \text{FTE}_{\text{bureaucracy}} \equiv 0$. Av de rundt $200$ årsverkene som kreves for å holde hele infrastrukturen i drift, ligger over $65\text{ prosent}$ helt ytterst i distriktene. Det er arbeidet med å trekke til en flens med riktig moment, skifte en membran før hysterese-integralet $\mathcal{R}_{\text{ec}} = \oint I\,dV$ bikker over terskelen, og verifisere at $0{,}00\text{ V DC}$ faktisk betyr null volt på klemmen.
 
@@ -312,7 +312,7 @@ Det er granitt. Det er autorisert virkelighet.
 
 Våren 1961 satt fysikeren Rolf Landauer på IBMs forskningslaboratorium i Yorktown Heights, en times kjøring nord for Manhattan, og grublet over et spørsmål som de fleste av kollegene hans betraktet som en teknisk bagatell: Hvor mye varme *må* en datamaskin egentlig avgi for å glemme noe?
 
-På den tiden var datamaskiner store som kjøkkeninnredninger og hete som bakerovner, så spørsmålet virket rent akademisk. Men Landauer, som hadde flyktet fra Stuttgart som guttunge i 1938 og bar med seg en dyp, europeisk skepsis til ting som fremsto som gratis, ga seg ikke. I en artikkel på knappe ti sider i *IBM Journal of Research and Development* beviste han at informasjon ikke er en immateriell ånd som svever over maskinene våre. Hver gang et logisk system foretar et irreversibelt valg – hver gang to mulige fortider slås sammen til én bestemt nåtid, eller en bit slettes for å gi plass til et vitne – krever termodynamikkens andre hovedsetning en ufravikelig skatt betalt til omgivelsene:
+På den tiden var datamaskiner store som kjøkkeninnredninger og hete som bakerovner, så spørsmålet virket rent akademisk. Men Landauer, som hadde flyktet fra Stuttgart som guttunge i 1938 og bar med seg en dyp, europeisk skepsis til ting som fremsto som gratis, ga seg ikke. I en artikkel på knappe ti sider i *IBM Journal of Research and Development* beviste han at informasjon ikke er en immateriell ånd som svever over maskinene på benken. Hver gang et logisk system foretar et irreversibelt valg – hver gang to mulige fortider slås sammen til én bestemt nåtid, eller en bit slettes for å gi plass til et vitne – krever termodynamikkens andre hovedsetning en ufravikelig skatt betalt til omgivelsene:
 
 $$E_L = k_B T \ln 2$$
 
@@ -358,7 +358,7 @@ Kostnaden for dette skuldertrekket er målt til:
 
 $$W_{\text{early\_reject}} \approx 8{,}0\,\mu\text{J} \quad (8{,}0 \times 10^{-6}\text{ Joule})$$
 
-Deler vi angriperens utlegg på forsvarerens utlegg, trer **det termodynamiske utmattelsesforholdet** ($\eta_{\text{defense}}$) frem i dagslys:
+Deles angriperens utlegg på forsvarerens utlegg, trer **det termodynamiske utmattelsesforholdet** ($\eta_{\text{defense}}$) frem i dagslys:
 
 $$\eta_{\text{defense,ToF}} = \frac{W_{\text{attack}}}{W_{\text{early\_reject}}} = \frac{10\,000\text{ J}}{8{,}0 \times 10^{-6}\text{ J}} = 1{,}25 \times 10^9$$
 
@@ -391,7 +391,7 @@ Og ser man på hele rekken av historiske ankere som nå ligger låst i samme ark
 
 ### IV. Det tause skjoldet
 
-Vi har brukt de siste tiårene på å bekymre oss for at maskinene skal bli for mektige. I virkeligheten er problemet med dagens digitale infrastruktur det stikk motsatte: Den er altfor lettlurt. Den lar seg kommandere av enhver pakke som kommer rekende gjennom et fiberoptisk rør, uten å spørre hvor langt lyset har reist, hvilken temperatur vannet holder, eller hvem som har betalt joule-regningen for påstanden.
+I flere tiår har debatten dreid seg om frykten for at maskinene skal bli for mektige. I virkeligheten er problemet med dagens digitale infrastruktur det stikk motsatte: Den er altfor lettlurt. Den lar seg kommandere av enhver pakke som kommer rekende gjennom et fiberoptisk rør, uten å spørre hvor langt lyset har reist, hvilken temperatur vannet holder, eller hvem som har betalt joule-regningen for påstanden.
 
 I et nettverk bygget etter `SPEC-250-THERMO` er det slutt på å krangle med inntrengere.
 

@@ -18,7 +18,7 @@ HOVEDREGEL              : INSPIRED_BY != IMPLEMENTS != PROVES
 
 ### *Om rur i Skagerrak, et bikubegitter i titan og tålmodigheten på to komma fem sekunder*
 
-Hvis du senker et stykke vanlig optisk glass ned i Norskerenna utenfor Agder og lar det ligge i mørket gjennom en vår, vil havet straks begynne å skrive sin egen signatur over det.
+Hvis du senker et stykke vanlig optisk glass ned i Norskerenna utenfor Agder og lar det ligge i mørket gjennom en vårsesong, vil havet straks begynne å skrive sin egen signatur over det.
 
 Først kommer en usynlig hinne av polysakkarider og marine bakterier. Deretter følger diatomeer, hydroider og larvene til rur (*Balanus crenatus*), som borer kalkplatene sine inn i enhver mikroskopisk ujevnhet. Samtidig hviler et halvt tusen meter med kaldt saltvann oppå glasuren – en uavbrutt knyttneve på $50{,}47\text{ bar}$ ($5{,}047\text{ MPa}$). For en ingeniør som bygger undervannsnoder for laserbasert avstandsmåling, er dette møtet mellom biologi og hydrostatikk et stille mareritt: Enten gror vinduet igjen slik at fotonene blinder, eller så bøyer trykket krystallen akkurat nok til at lysets reisetid begynner å lyve.
 
@@ -113,13 +113,13 @@ Det er dette prinsippet man kan fristes til å snu på hodet og senke fem hundre
 
 Hva om man ikke slipper gass *ut* i sjøen, men i stedet fyller det indre av noden med flytende nitrogen ($\text{LN}_2$) ved $77\text{ Kelvin}$ ($-196\,^\circ\text{C}$)? I møtet mellom den romtempererte titanveggen og den kryogene væsken på innsiden vil det oppstå en omvendt Leidenfrost-hinne – et tynt, dampende grenseflatesjikt ($\Delta T \approx 200\text{ K}$) der gassen danser mot innsiden av safiren, mens ekstremkulden slår ut gjennom krystallen og gjør utsiden så ugjestmild at ingen rurlarve i verden våger å kaste anker.
 
-Det er et bilde med en nesten skulpturell eleganse. Men i det øyeblikket vi legger regnearket fra oss og skrur fast flensen i den fysiske virkeligheten, våkner tre nådeløse motstandere: **Fouriers varmelov**, **safirens fononer** og **den termiske støvelen**.
+Det er et bilde med en nesten skulpturell eleganse. Men i det øyeblikket regnearket legges bort og flensen skrus fast i den fysiske virkeligheten, våkner tre nådeløse motstandere: **Fouriers varmelov**, **safirens fononer** og **den termiske støvelen**.
 
 ---
 
 ### I. Paradokset i selve hinnen
 
-La oss først se på selve Leidenfrost-hinnen på innsiden av kammeret.
+Se først på selve Leidenfrost-hinnen på innsiden av kammeret.
 
 I termodynamikken kalles punktet der en kokende væske plutselig slår over i en sammenhengende dampfilm for *Critical Heat Flux* (CHF). Før dette punktet (i nukleatkoking) river boblene med seg enorme mengder varme fra veggen. Men i det øyeblikket Leidenfrost-hinnen slutter seg tett rundt innsiden av safirvinduet, faller varmeovergangstallet $h_{\text{film}}$ dramatisk. Gassen er en isolator:
 
@@ -142,7 +142,7 @@ Hvis det flytende nitrogenet får direkte tak i en slik termisk motorvei ut mot 
 
 ### II. Den lukkede boksen og loven om $PV = nRT$
 
-Men det virkelige alvoret melder seg når vi husker at en undervannsnode på fem hundre meters dyp er et *hermetisk lukket volum* $V$.
+Men det virkelige alvoret melder seg så snart man husker at en undervannsnode på fem hundre meters dyp er et *hermetisk lukket volum* $V$.
 
 Når flytende nitrogen ($\rho_{\text{l}} = 808\text{ kg/m}^3$) går over til romtemperert gass ved én atmosfæres trykk ($\rho_{\text{g}} = 1{,}165\text{ kg/m}^3$), utvider det seg med en volumfaktor på **694 til 1**.
 
@@ -177,4 +177,4 @@ Ut mot selve havet, derimot, ved den $2{,}0\text{ millimeter}$ tykke safirgrense
 | **3. Optisk mellomsjikt** | Tørr, høyren $\text{N}_2\text{-gass}$ ved $1{,}0\text{ bar}$ ($0{,}0\text{ ppm }\text{O}_2$, duggpunkt $< -60\,^\circ\text{C}$) | Hindrer kondens mot det kalde vinduet og fjerner oksygen slik at $275\text{ nm}$ UV-C ikke danner etsende ozon ($\text{O}_3$). | $[\text{O}_2] > 10\text{ ppm} \implies \text{HOLD\_OZONE\_CORROSION\_RISK}$ |
 | **4. Indre Phronesis-kjerne** | Vakuum- og kryogenisk isolert celle ($T_0 \le 4{,}12\text{ K}$, $P_{\text{vac}} < 10^{-5}\text{ mbar}$) | Holder støygulvet ($k_B T \ln 2$) nede under den $14\text{ ms}$ lange kognitive luftslusen ($N_a = 6\,200\,488\text{ sykluser}$). | $T_{\text{kjerne}} > 4{,}12\text{ K} \implies \text{KILL\_ASYNC\_ISOLATE\_0V0}$ |
 
-Leidenfrost viste oss i 1756 at en dråpe kan sveve over glødende jern så lenge den holder en tynn vegg av damp mellom seg selv og ilden. I en undervannsnode er det vakuumet og den tørre nitrogengassen på innsiden som er denne veggen. Lar man kulden slippe helt frem til safirglasset, bytter man bare ut alger med is – men holder man lagene adskilt, kan kjernen tenke ved fire kelvin i mørket mens krystallen utenfor ser fem hundre meter rett gjennom vannet.
+Leidenfrost viste allerede i 1756 at en dråpe kan sveve over glødende jern så lenge den holder en tynn vegg av damp mellom seg selv og ilden. I en undervannsnode er det vakuumet og den tørre nitrogengassen på innsiden som er denne veggen. Lar man kulden slippe helt frem til safirglasset, bytter man bare ut alger med is – men holder man lagene adskilt, kan kjernen tenke ved fire kelvin i mørket mens krystallen utenfor ser fem hundre meter rett gjennom vannet.

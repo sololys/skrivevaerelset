@@ -25,11 +25,11 @@ Vintrene i Potidaia, nord i Egeerhavet, var beryktet for en kulde som fikk selv 
 
 Ifølge Alkibiades’ beretning i Platons *Symposium* ble filosofen stående på nøyaktig samme flekk fra daggry til solen sto i senit. Da kvelden kom, bar noen joniske soldater ut sovemattene sine for å holde vakt over ham gjennom natten; de ville se om han faktisk kom til å bli stående til neste morgen. Det gjorde han. Først da solen rant over leiren på ny, bøyde han hodet i en kort hilsen til lyset og gikk videre.
 
-I over to tusen år har vi lest denne episoden som en sjarmerende anekdote om filosofisk distraksjon. Men ser man på den gjennom linsen til moderne kybernetikk, fremstår Sokrates i Potidaia som noe langt mer radikalt: Han er sivilisasjonens første dokumenterte høyimpedans-lås.
+I over to tusen år har ettertiden lest denne episoden som en sjarmerende anekdote om filosofisk distraksjon. Men ser man på den gjennom linsen til moderne kybernetikk, fremstår Sokrates i Potidaia som noe langt mer radikalt: Han er sivilisasjonens første dokumenterte høyimpedans-lås.
 
 Sokrates’ berømte *daimonion* – den indre stemmen han beskrev under rettssaken i Athen – ga ham aldri ordre om å handle. Den sa aldri *gå dit* eller *gjør dette*. Den fungerte utelukkende som en *forrigling*. Hver gang en slutning manglet strukturell bæreevne, eller en retorisk snarvei truet med å kortslutte forholdet mellom premiss og handling, slo stemmen inn som et galvanisk brudd. Den tvang ham inn i en tilstand av null volt, en avventende taushet der ingen ytre konsekvens fikk slippe gjennom før tanken hadde tålt sin egen tur-retur-prøve.
 
-Vi lever i en tid som har avskaffet Potidaia. Vår digitale sivilisasjon lider av det vi med klinisk presisjon kan kalle *prematur binær kollaps*. En statistisk sannsynlighet, et støyende sensorsignal eller et byråkratisk vedtak mates inn i den ene enden av en algoritme og spyes i neste mikrosekund ut som en ugjenkallelig fysisk handling – et aktivert relé, en flyttet formue, en låst dør. Vi har slettet rommet mellom $0$ og $1$. Vi oppfører oss som om overgangen mellom det som *kan tenkes* og det som *skjer i materien* er gratis.
+Samtiden har avskaffet Potidaia. Den digitale sivilisasjonen lider av det man med klinisk presisjon kan kalle *prematur binær kollaps*. En statistisk sannsynlighet, et støyende sensorsignal eller et byråkratisk vedtak mates inn i den ene enden av en algoritme og spyes i neste mikrosekund ut som en ugjenkallelig fysisk handling – et aktivert relé, en flyttet formue, en låst dør. Rommet mellom $0$ og $1$ er slettet, som om overgangen mellom det som *kan tenkes* og det som *skjer i materien* var gratis.
 
 Ved Locus Zero i Risør, i spennet mellom hvitmalt trehusbebyggelse og gammel skagerrakgranitt, er det nettopp dette tapte mellomrommet som nå støpes i kode og silisium. Prosjektet bærer arbeidstitler som høres ut som et topphøytidelig møte mellom sovjetisk matematikk og nordisk kraftverksindustri – `KY v1.0`, `Fase-speil`, `Infranett v0.5` – men kjernen hviler på én eneste, nådeløs setning, formulert som **Article 1**:
 
@@ -73,7 +73,7 @@ Det er vanskelig å finne en mer presis matematisk formulering av **Article 1**.
 
 Men slektskapet med Oleinik stanser ikke ved sjokkbølger. Tre år senere, i 1960, løste hun det klassiske **Stefan-problemet** – gåten om hvordan flytende vann fryser til fast is over en bevegelig fasegrense $\Sigma(t)$. Oleinik viste at overgangen fra væske til krystall kun lar seg beskrive globalt dersom man legger inn et diskret sprang i entalpifunksjonen $H(u)$, nøyaktig lik smeltevarmen $L_{\text{latent}} > 0$. Ingenting i mulighetenes flytende fase ($\mathcal{NP}$) kan fryse til et fast, ugjenkallelig faktum ($\mathcal{P}$) uten å betale denne latente varmekostnaden ved grensen. I `KY v1.0` heter denne smeltevarmen **Audit-loven**: Enhver irreversibel pil (`⟿`) eller forpliktet node (`◉`) krever at det betales i fysisk Landauer-dissipasjon ($Q \ge k_B T \ln 2$) og synkron diskforsegling (`# !`).
 
-Og i 1966, i sitt arbeid med degenererte elliptisk-parabolske ligninger (Oleinik–Fichera-teorien), ga hun oss selve topologien for konsekvensporten. På en rand $\Sigma_0$ der den normale diffusjonen dør ut ($a^{ij}\nu_i\nu_j = 0$), avgjøres hele systemets skjebne av fortegnet til én enkelt størrelse – Fichera–Oleinik-driften $b_\Sigma(x) = (b^i - \partial_j a^{ij})\nu_i$:
+Og i 1966, i sitt arbeid med degenererte elliptisk-parabolske ligninger (Oleinik–Fichera-teorien), ga hun hele topologien for konsekvensporten. På en rand $\Sigma_0$ der den normale diffusjonen dør ut ($a^{ij}\nu_i\nu_j = 0$), avgjøres hele systemets skjebne av fortegnet til én enkelt størrelse – Fichera–Oleinik-driften $b_\Sigma(x) = (b^i - \partial_j a^{ij})\nu_i$:
 
 * Når $b_\Sigma > 0$, strømmer informasjonen lovlig over randen: **`▶ OPEN`** ($5{,}00\text{ V DC}$).
 * Når $b_\Sigma = 0$, løper banen tangentielt med grensen uten fluks; å tvinge på en ytre verdi vil sprenge ligningen, så systemet må hvile i karakteristisk stasis: **`⏸ HOLD`** ($0{,}00\text{ V DC}$ Høy-Z).
@@ -83,7 +83,7 @@ Flankert av **Wilhelm Magnus’** ikke-kommutative kommutatorrekker fra 1954 –
 
 #### 3. Katten i boksen og løgneren i kulden
 
-La oss åpne den mest berømte boksen i det tjuende århundrets fysikk, men denne gangen fra innsiden.
+La lokket gå opp på den mest berømte boksen i det tjuende århundrets fysikk, denne gangen sett fra innsiden.
 
 I standardfortellingen om Schrödingers katt står fysikerne på utsiden av stålkammeret og diskuterer hvorvidt dyret befinner seg i en epistemisk superposisjon $\vert\psi\rangle = \alpha\vert\text{levende}\rangle + \beta\vert\text{død}\rangle$ frem til lokket løftes. Men spør man katten ($C_{\text{cat}}$), er ikke problemet kvantemekanisk måleteori. Problemet er elendig ingeniørkunst.
 
@@ -150,7 +150,7 @@ I arkitekturens fysiske ankerfeste (**BAR $\rightleftarrows$ NLK** og **K-POD v1
 
 Det er her Marius Egerhei Torjusens arbeider løfter seg fra ren systemteori til en stille, men skarp sivilisasjonskritikk – oppgjøret med det han kaller *Skrivebordsøkonomien*.
 
-Gjennom et halvt århundre har vi bygget et samfunn som foretrekker å oppholde seg permanent i $\mathcal{NP}$: i mulighetsrommet av konsulentrapportene, komiteene, skjemaene og de vektløse finansielle derivatene. Det er en økonomi der et vedtak regnes som utført i det øyeblikket det er formulert i et dokument, og hvor systemene er konstruert for å feile åpent – når virkeligheten på bakken svikter, produserer kontorbyggene bare et nytt notat.
+Gjennom et halvt århundre er det bygget et samfunn som foretrekker å oppholde seg permanent i $\mathcal{NP}$: i mulighetsrommet av konsulentrapportene, komiteene, skjemaene og de vektløse finansielle derivatene. Det er en økonomi der et vedtak regnes som utført i det øyeblikket det er formulert i et dokument, og hvor systemene er konstruert for å feile åpent – når virkeligheten på bakken svikter, produserer kontorbyggene bare et nytt notat.
 
 Men termodynamikken lar seg ikke administrere bort. Når et desentralisert nettverk av $10\,000$ K-POD-reaktorer rulles ut for å gi gårdsbruk egen gjødsel- og energisuverenitet, er byråkratitilveksten satt til en matematisk konstant: $\Delta \text{FTE}_{\text{bureaucracy}} \equiv 0$. Av de rundt $200$ årsverkene som kreves for å holde hele infrastrukturen i drift, ligger over $65\text{ prosent}$ helt ytterst i distriktene. Det er arbeidet med å trekke til en flens med riktig moment, skifte en membran før hysterese-integralet $\mathcal{R}_{\text{ec}} = \oint I\,dV$ bikker over terskelen, og verifisere at $0{,}00\text{ V DC}$ faktisk betyr null volt på klemmen.
 
@@ -166,7 +166,7 @@ Det er granitt. Det er autorisert virkelighet.
 
 ### *Om rur i Skagerrak, et bikubegitter i titan og tålmodigheten på to komma fem sekunder*
 
-Hvis du senker et stykke vanlig optisk glass ned i Norskerenna utenfor Agder og lar det ligge i mørket gjennom en vår, vil havet straks begynne å skrive sin egen signatur over det.
+Hvis du senker et stykke vanlig optisk glass ned i Norskerenna utenfor Agder og lar det ligge i mørket gjennom en vårsesong, vil havet straks begynne å skrive sin egen signatur over det.
 
 Først kommer en usynlig hinne av polysakkarider og marine bakterier. Deretter følger diatomeer, hydroider og larvene til rur (*Balanus crenatus*), som borer kalkplatene sine inn i enhver mikroskopisk ujevnhet. Samtidig hviler et halvt tusen meter med kaldt saltvann oppå glasuren – en uavbrutt knyttneve på $50{,}47\text{ bar}$ ($5{,}047\text{ MPa}$). For en ingeniør som bygger undervannsnoder for laserbasert avstandsmåling, er dette møtet mellom biologi og hydrostatikk et stille mareritt: Enten gror vinduet igjen slik at fotonene blinder, eller så bøyer trykket krystallen akkurat nok til at lysets reisetid begynner å lyve.
 
@@ -237,7 +237,7 @@ I 1756 satt den tyske legen Johann Gottlob Leidenfrost i Duisburg og så på en 
 
 Etter all sunn fornuft skulle dråpen ha forsvunnet i et rasende brøkdels sekund av damp. I stedet skjedde noe selsomt. Dråpen trakk seg sammen til en blank, krystallklar kule som svevde et hårsbredd over jernet. Den danset hvileløst rundt i skålen i over et halvt minutt før den til slutt svant hen. I traktaten *De Aquae Communis Nonnullis Qualitatibus* slo Leidenfrost fast hva som hadde skjedd: I samme øyeblikk som vannet nærmet seg det glødende jernet, fordampet det aller nederste molekyllaget så brått at det dannet en isolerende pute av damp. Dråpen rørte aldri metallet. Den red på sitt eget gass-skjold.
 
-Hva om man snur dette prinsippet på hodet fem hundre meter nede i Norskerenna og fyller det indre av noden med flytende nitrogen ($\text{LN}_2$) ved $77\text{ Kelvin}$ ($-196\,^\circ\text{C}$) rett mot innsiden av safiren? I det øyeblikket vi skrur fast flensen i den fysiske virkeligheten, våkner tre nådeløse motstandere: **Fouriers varmelov**, **safirens fononer** og **den termiske støvelen**.
+Hva om man snur dette prinsippet på hodet fem hundre meter nede i Norskerenna og fyller det indre av noden med flytende nitrogen ($\text{LN}_2$) ved $77\text{ Kelvin}$ ($-196\,^\circ\text{C}$) rett mot innsiden av safiren? I det øyeblikket flensen skrus fast i den fysiske virkeligheten, våkner tre nådeløse motstandere: **Fouriers varmelov**, **safirens fononer** og **den termiske støvelen**.
 
 #### 1. Paradokset i selve hinnen
 
@@ -269,7 +269,7 @@ $$T_0 = 4{,}12\text{ K}, \qquad f_0 = 442{,}892\text{ MHz}, \qquad \tau_a = 14\t
 
 Våren 1961 satt fysikeren Rolf Landauer på IBMs forskningslaboratorium i Yorktown Heights, en times kjøring nord for Manhattan, og grublet over et spørsmål som de fleste av kollegene hans betraktet som en teknisk bagatell: Hvor mye varme *må* en datamaskin egentlig avgi for å glemme noe?
 
-I en artikkel på knappe ti sider i *IBM Journal of Research and Development* beviste han at informasjon ikke er en immateriell ånd som svever over maskinene våre. Hver gang et logisk system foretar et irreversibelt valg – hver gang to mulige fortider slås sammen til én bestemt nåtid, eller en bit slettes for å gi plass til et vitne – krever termodynamikkens andre hovedsetning en ufravikelig skatt betalt til omgivelsene:
+I en artikkel på knappe ti sider i *IBM Journal of Research and Development* beviste han at informasjon ikke er en immateriell ånd som svever over maskinene på benken. Hver gang et logisk system foretar et irreversibelt valg – hver gang to mulige fortider slås sammen til én bestemt nåtid, eller en bit slettes for å gi plass til et vitne – krever termodynamikkens andre hovedsetning en ufravikelig skatt betalt til omgivelsene:
 
 $$E_L = k_B T \ln 2$$
 
@@ -321,7 +321,7 @@ Når en kjerne av naturlig thorium-232 ($^{232}_{90}\text{Th}$) fanger et autori
 
 #### 2. Den strømløse steinen på tusen bars dyp
 
-Fra `T-POD` strømmer $\Delta T = 70\text{ K}$, $\text{MeV}\text{-gammastr}$åler og nysmidd **molybden ($\text{Mo}$)** videre uten en eneste pumpe. I **Pipe 2 (`K-POD v2.0`)** klipper strålingen porevann direkte ved radiolyse og leverer nøyaktig $0{,}3588\text{ kg/døgn }\text{H}_2$, mens utfelt kvarts ($\text{SiO}_2$, $\Delta G = -48{,}82\text{ kJ/mol}$) tetter bergveggen innenfra. I **Pipe 3 (`Hadal-Soret-Cermet`)** holder Invar-36-skjelettet ($\text{Fe}_{62}\text{Ni}_{35}\text{Mo}_{2{,}5}\text{S}_{0{,}5}$) den termiske skjærspenningen nede på $14{,}0\text{ MPa} \le 25{,}0\text{ MPa}$, mens Ludwig–Soret-fellen ($73\,130\times$) og Nernst-spenningen ($293{,}0\text{ mV}$) forvandler $3{,}9317\text{ kg }\text{CO}_2$ og $0{,}3588\text{ kg }\text{H}_2$ til **$2{,}6816\text{ kg}$ eddiksyre (acetat)** og **$1{,}6089\text{ kg}$ ferskvann** ved $0{,}0\text{ W}$ ekstern effekt ($\Delta R = 0{,}000000000000\text{ kg}$).
+Fra `T-POD` strømmer $\Delta T = 70\text{ K}$, $\text{MeV}\text{-gammastråler}$ og nysmidd **molybden ($\text{Mo}$)** videre uten en eneste pumpe. I **Pipe 2 (`K-POD v2.0`)** klipper strålingen porevann direkte ved radiolyse og leverer nøyaktig $0{,}3588\text{ kg/døgn }\text{H}_2$, mens utfelt kvarts ($\text{SiO}_2$, $\Delta G = -48{,}82\text{ kJ/mol}$) tetter bergveggen innenfra. I **Pipe 3 (`Hadal-Soret-Cermet`)** holder Invar-36-skjelettet ($\text{Fe}_{62}\text{Ni}_{35}\text{Mo}_{2{,}5}\text{S}_{0{,}5}$) den termiske skjærspenningen nede på $14{,}0\text{ MPa} \le 25{,}0\text{ MPa}$, mens Ludwig–Soret-fellen ($73\,130\times$) og Nernst-spenningen ($293{,}0\text{ mV}$) forvandler $3{,}9317\text{ kg }\text{CO}_2$ og $0{,}3588\text{ kg }\text{H}_2$ til **$2{,}6816\text{ kg}$ eddiksyre (acetat)** og **$1{,}6089\text{ kg}$ ferskvann** ved $0{,}0\text{ W}$ ekstern effekt ($\Delta R = 0{,}000000000000\text{ kg}$).
 
 #### 3. Soppen ved femti watt
 
