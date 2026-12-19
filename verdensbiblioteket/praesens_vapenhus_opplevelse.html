@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRAESENS NON GENERATUR, SED COGNOSCITUR — Våpenhus &amp; Strimmel (Bind XX)</title>
+<style>
+  :root {
+    --ground: #e6e1d6;
+    --card: #f4f1ea;
+    --card-np: #edf1f6;
+    --ink: #121417;
+    --muted: #505862;
+    --border: #989184;
+    --np-border: #6a7a8e;
+    --rust: #9c3a22;
+    --open: #1f6b47;
+    --hold: #8a6416;
+    --trap: #9c4a1a;
+    --kill: #8b1e1e;
+    --sans: "Atkinson Hyperlegible", "Lexend", system-ui, -apple-system, sans-serif;
+    --serif: "DejaVu Serif", Georgia, serif;
+    --mono: "DejaVu Sans Mono", ui-monospace, monospace;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.55;
+    letter-spacing: 0.03em;
+  }
+
+  .shell {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 20px 18px 42px;
+  }
+
+  header.bench-bar {
+    background: var(--card);
+    border: 1px solid var(--ink);
+    padding: 14px 18px;
+    margin-bottom: 16px;
+  }
+
+  .bar-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+  }
+
+  .subtitle {
+    margin: 4px 0 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .telemetry {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    font-family: var(--mono);
+    font-size: 0.78rem;
+  }
+
+  .pill {
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    background: var(--ground);
+    color: var(--ink);
+  }
+
+  .pill.open { border-color: var(--open); color: var(--open); font-weight: 700; }
+  .pill.hold { border-color: var(--hold); color: var(--hold); font-weight: 700; }
+  .pill.trap { border-color: var(--trap); color: var(--trap); font-weight: 700; }
+  .pill.kill { border-color: var(--kill); color: var(--kill); font-weight: 700; }
+
+  nav.rooms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .tab-btn {
+    appearance: none;
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    padding: 10px 12px;
+    text-align: left;
+    font-family: var(--sans);
+    font-size: 0.88rem;
+    line-height: 1.35;
+    cursor: pointer;
+  }
+
+  .tab-btn:hover, .tab-btn:focus-visible {
+    border-color: var(--ink);
+    outline: 2px solid var(--ink);
+    outline-offset: -2px;
+  }
+
+  .tab-btn[aria-selected="true"] {
+    background: var(--ink);
+    color: var(--card);
+    border-color: var(--ink);
+  }
+
+  .tab-k {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    opacity: 0.78;
+    display: block;
+  }
+
+  .room-panel {
+    display: none;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 20px;
+  }
+
+  .room-panel[data-active="true"] {
+    display: block;
+  }
+
+  h2 {
+    margin: 0 0 8px;
+    font-family: var(--serif);
+    font-size: 1.12rem;
+  }
+
+  h3 {
+    margin: 14px 0 6px;
+    font-size: 0.96rem;
+    font-family: var(--sans);
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .box {
+    background: var(--ground);
+    border: 1px solid var(--border);
+    padding: 14px;
+  }
+
+  .box-np {
+    background: var(--card-np);
+    border: 1px solid var(--np-border);
+    padding: 14px;
+  }
+
+  .paper-sheet {
+    background: #faf8f2;
+    border: 1px solid var(--ink);
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .paper-label {
+    position: absolute;
+    top: 8px;
+    left: 10px;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+
+  .needle-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--ink);
+    display: none;
+  }
+
+  .needle-dot.visible {
+    display: block;
+  }
+
+  .strip-row {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+    margin: 12px 0;
+  }
+
+  .strip-cell {
+    background: #faf8f2;
+    border: 1px solid var(--border);
+    min-height: 62px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    gap: 4px;
+  }
+
+  .strip-cell.current {
+    border: 2px solid var(--ink);
+  }
+
+  .cell-mark {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+  }
+
+  .cell-mark.stikk {
+    background: var(--rust);
+    border-color: var(--rust);
+  }
+
+  .cell-mark.hvile {
+    background: transparent;
+    border: 2px solid var(--muted);
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  button.ctrl {
+    appearance: none;
+    background: var(--card);
+    border: 1px solid var(--ink);
+    color: var(--ink);
+    padding: 8px 13px;
+    font-family: var(--sans);
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  button.ctrl.primary {
+    background: var(--ink);
+    color: var(--card);
+  }
+
+  button.ctrl[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--card);
+  }
+
+  button.ctrl.fault[aria-pressed="true"] {
+    background: var(--kill);
+    border-color: var(--kill);
+    color: #fff;
+  }
+
+  button.ctrl:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  button.ctrl:focus-visible {
+    outline: 2px solid var(--rust);
+    outline-offset: 2px;
+  }
+
+  .mono {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+  }
+
+  .quote-plate {
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: var(--ground);
+    border-left: 3px solid var(--ink);
+    font-family: var(--serif);
+    font-size: 0.94rem;
+  }
+
+  svg.plate-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 340px;
+    margin: 0 auto;
+    background: #faf8f2;
+    border: 1px solid var(--border);
+  }
+
+  .stroke-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 12px 0;
+  }
+
+  .stroke-step {
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    background: var(--ground);
+    font-size: 0.8rem;
+  }
+
+  .stroke-step.active {
+    border: 2px solid var(--ink);
+    font-weight: 700;
+  }
+
+  .wal-list {
+    margin-top: 10px;
+    max-height: 220px;
+    overflow-y: auto;
+    border: 1px solid var(--border);
+    background: #faf8f2;
+    padding: 8px 10px;
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    line-height: 1.45;
+  }
+
+  .wal-entry {
+    padding: 3px 0;
+    border-bottom: 1px dashed #d6cfc0;
+  }
+
+  table.evidence {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.84rem;
+  }
+
+  table.evidence th, table.evidence td {
+    border: 1px solid var(--border);
+    padding: 7px 9px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  table.evidence th {
+    background: var(--ground);
+    font-weight: 700;
+  }
+
+  .morandi-final {
+    margin-top: 18px;
+    padding: 20px;
+    text-align: center;
+    background: var(--ground);
+    border: 1px solid var(--ink);
+    font-family: var(--serif);
+  }
+
+  .morandi-final .latin {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+<main class="shell">
+  <header class="bench-bar">
+    <div class="bar-top">
+      <div>
+        <h1>PRAESENS NON GENERATUR, SED COGNOSCITUR</h1>
+        <p class="subtitle">Spatium phasium subtractivum et generativum &middot; Bind XX v1.3 benkeopplevelse</p>
+      </div>
+      <div class="mono" aria-live="polite" id="top-scope">L1 LOKAL BENK &middot; L2b/L3 HOLD &middot; 0 FLOAT</div>
+    </div>
+    <div class="telemetry" aria-live="polite">
+      <span class="pill" id="tel-verdict">PORT: HOLD (0x3C)</span>
+      <span class="pill" id="tel-volt">SPENNING: 0,00 V DC</span>
+      <span class="pill" id="tel-tick">MONOTONT TIKK k = 0</span>
+      <span class="pill" id="tel-wal">WAL: 1 POST</span>
+    </div>
+  </header>
+
+  <nav class="rooms" role="tablist" aria-label="De fire benkerommene">
+    <button class="tab-btn" role="tab" id="tab-1" aria-selected="true" aria-controls="room-1" data-room="1">
+      <span class="tab-k">[1] /learn &middot; 63 : 1</span>
+      Ett hull og Strimmelen
+    </button>
+    <button class="tab-btn" role="tab" id="tab-2" aria-selected="false" aria-controls="room-2" data-room="2">
+      <span class="tab-k">[2] AGENTS &middot; P-RETUR</span>
+      Poincar&eacute; 6-tikks aksevending
+    </button>
+    <button class="tab-btn" role="tab" id="tab-3" aria-selected="false" aria-controls="room-3" data-room="3">
+      <span class="tab-k">[3] V&Aring;PENHUS &middot; +0 / -0</span>
+      not if, not if og Termo-WAL
+    </button>
+    <button class="tab-btn" role="tab" id="tab-4" aria-selected="false" aria-controls="room-4" data-room="4">
+      <span class="tab-k">[4] 00_LOGG &middot; SUSY</span>
+      Loggen, l&aelig;ring og Morandi
+    </button>
+  </nav>
+
+  <!-- ROM I: ETT HULL OG STRIMMELEN -->
+  <section class="room-panel" id="room-1" role="tabpanel" aria-labelledby="tab-1" data-active="true">
+    <h2>Rom I &mdash; Lek er en streng disiplin: Ett hull og Den r&oslash;de strimmelen</h2>
+    <p>P&aring; det &oslash;verste arket kollapser alle seksti-tre rekker med minst ett stikk ned til n&oslash;yaktig samme punkt. Strimmelen under tvinger hver takt fremover med ett felt, ogs&aring; n&aring;r n&aring;la hviler.</p>
+
+    <div class="grid-2">
+      <div class="box">
+        <h3>&Oslash;verste ark (MEKANISK P / det som synes)</h3>
+        <div class="paper-sheet" aria-live="polite">
+          <span class="paper-label" id="paper-status">ARKET: UR&Oslash;RT (0 AV 64)</span>
+          <div class="needle-dot" id="paper-hole"></div>
+        </div>
+        <p class="mono" style="margin-top:10px;" id="collapse-readout">Kollaps i P: 0 (bare 1 av 64 rekker lar arket være urørt).</p>
+      </div>
+
+      <div class="box-np">
+        <h3>64-eikers hjul (DIGITALT NP / det som kan ha skjedd)</h3>
+        <svg class="plate-svg" viewBox="-120 -120 240 240" id="wheel-svg" aria-label="64 mulige sekstakters rekker i NP"></svg>
+      </div>
+    </div>
+
+    <div class="box" style="margin-top:16px;">
+      <h3>Strimmel under arket (takt 1 til 6, ogs&aring; n&aring;r n&aring;la hviler)</h3>
+      <div class="strip-row" id="strip-row"></div>
+      <div class="controls">
+        <button class="ctrl primary" id="btn-stikk">Stikk (1)</button>
+        <button class="ctrl" id="btn-hvile">Hvile (0)</button>
+        <button class="ctrl" id="btn-strip-reset">Ny pr&oslash;ve (logges til WAL)</button>
+      </div>
+      <p class="mono" style="margin-top:10px;" id="strip-readout">Takt 0 av 6 &middot; Maske = 0b000000 (0).</p>
+    </div>
+
+    <div class="quote-plate">
+      Arket viser hvor. Strimmelen viser n&aring;r. N&aring; har ogs&aring; pausen f&aring;tt en plass.
+    </div>
+  </section>
+
+  <!-- ROM II: POINCARE 6-TIKKS RETUR -->
+  <section class="room-panel" id="room-2" role="tabpanel" aria-labelledby="tab-2" data-active="false">
+    <h2>Rom II &mdash; Poincar&eacute;s feltligning i P: Fra vugge til grav uten baklengs i 2</h2>
+    <p>Tiden g&aring;r bare fremover over diskrete heltallstikk k = 0 til 6. Snur du &eacute;n isolert 3D-akse per tikk i rekkef&oslash;lge x, y, z, x, y, z, kommer systemet hjem til start ved tikk 6 gjennom seks ulike hj&oslash;rner, uten noen gang &aring; g&aring; baklengs i 2.</p>
+
+    <div class="grid-2">
+      <div class="box">
+        <h3>Isometrisk 3D-bane over (&plusmn;3, &plusmn;5, &plusmn;7)</h3>
+        <svg class="plate-svg" viewBox="0 0 320 250" id="cube-svg" aria-label="3D seks-tikks Poincare retur"></svg>
+        <div class="controls">
+          <button class="ctrl primary" id="btn-pc-next">Snu neste isolerte akse (x &rarr; y &rarr; z)</button>
+          <button class="ctrl" id="btn-pc-back">Pr&oslash;v baklengs i 2 (samme akse)</button>
+          <button class="ctrl" id="btn-pc-reset">Tilbake til vugge k = 0</button>
+        </div>
+        <p class="mono" style="margin-top:10px;" id="pc-readout">k = 0 &middot; Punkt = (3, 5, 7) &middot; Vugge.</p>
+      </div>
+
+      <div class="box-np">
+        <h3>Eksakt heltalls Jury-stabilitet for DP<sub>&Sigma;</sub> (BigInt, 0 float)</h3>
+        <p style="font-size:0.88rem;margin-top:0;">Kriteriet pr&oslash;ver |det| &le; S&sup2; og |tr|&middot;S &le; S&sup2; + det med S = 1000 uten flyttall eller divisjon:</p>
+        <div class="controls">
+          <button class="ctrl" data-jury="rot" aria-pressed="true">Kvart-vending [[0,1000],[-1000,0]]</button>
+          <button class="ctrl" data-jury="damp" aria-pressed="false">Dempet [[600,200],[-200,600]]</button>
+          <button class="ctrl" data-jury="run" aria-pressed="false">L&oslash;psk +1,2 [[1200,0],[0,500]]</button>
+          <button class="ctrl" data-jury="flip" aria-pressed="false">Fortegn -1,1 [[-1100,0],[0,800]]</button>
+        </div>
+        <div class="box" style="margin-top:12px;">
+          <div class="mono" id="jury-readout">S = 1000 &middot; tr = 0 &middot; det = 1000000 &rarr; STABIL (rho &le; 1)</div>
+        </div>
+        <div class="quote-plate" style="margin-top:12px;">
+          Spatium phasium subtractivum et generativum: P (-0) og NP (+0) st&aring;r p&aring; hver sin side uten &aring; g&aring; baklengs.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROM III: VAPENHUSET OG TERMO-WAL -->
+  <section class="room-panel" id="room-3" role="tabpanel" aria-labelledby="tab-3" data-active="false">
+    <h2>Rom III &mdash; V&aring;penhuset ved sj&oslash;merket: not if, not if og tre-takts WAL</h2>
+    <p>Du st&aring;r p&aring; +0 i DIGITALT NP (0,00 V), mens operat&oslash;ren st&aring;r p&aring; -0 i MEKANISK P (Level 01, 100 %). Ingen f&aring;r b&aelig;re v&aring;pen gjennom v&aring;penhuset, og aktiv feil overstyrer nullstilling.</p>
+
+    <div class="grid-3">
+      <div class="box-np">
+        <h3>Speil B (+0) &middot; NP</h3>
+        <p class="mono">0,00 V DC &middot; 0,00 %</p>
+        <p style="font-size:0.86rem;">Reversibelt speil uten egen vilje. Vender ideer fritt til alle v&aring;pen er lagt ned.</p>
+      </div>
+      <div class="box" style="border:2px solid var(--ink);">
+        <h3>V&Aring;PENHUSET</h3>
+        <p class="mono" id="vh-seam">Paradoxum est signum nauticum</p>
+        <p class="mono" id="vh-verdict">VERDICT: HOLD (0x3C) &middot; 0,00 V</p>
+      </div>
+      <div class="box">
+        <h3>Operat&oslash;r A (-0) &middot; P</h3>
+        <p class="mono">Level 01 &middot; 100 %</p>
+        <p style="font-size:0.86rem;">Mennesket b&aelig;rer ansvaret. F&oslash;rst etter uavhengig vitne og WAL g&aring;r porten til OPEN.</p>
+      </div>
+    </div>
+
+    <div class="stroke-bar" aria-live="polite">
+      <div class="stroke-step" id="stroke-1">1. Varme av (0,00 V HOLD)</div>
+      <div class="stroke-step" id="stroke-2">2. Regulator ved porten</div>
+      <div class="stroke-step" id="stroke-3">3. Kald 3D-gravering i WAL</div>
+    </div>
+
+    <div class="box">
+      <h3>Portbrytere (not if, not if: KILL &gt; TRAP &gt; HOLD &gt; OPEN)</h3>
+      <div class="controls">
+        <button class="ctrl" id="sw-weapon" aria-pressed="true">V&aring;pen lagt ned (armed = 0)</button>
+        <button class="ctrl" id="sw-witness" aria-pressed="false">Vitne: Mangler (HOLD)</button>
+        <button class="ctrl" id="sw-l01" aria-pressed="false">Operat&oslash;r L01 + WAL: Av</button>
+        <button class="ctrl fault" id="sw-kill" aria-pressed="false">Kobber-KILL: Av</button>
+        <button class="ctrl primary" id="btn-trip-reset">Trip-free L01 nullstilling</button>
+      </div>
+      <p class="mono" style="margin-top:10px;" id="vh-explain">Venter p&aring; vitne og Level 01 WAL-forsegling i HOLD (0x3C).</p>
+    </div>
+
+    <div class="box" style="margin-top:14px;">
+      <h3>Append-only BigInt FNV-1a WAL-kjede (nullstilling legger til post, sletter aldri)</h3>
+      <div class="wal-list" id="wal-list" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ROM IV: LOGGEN, LEARN OG MORANDI -->
+  <section class="room-panel" id="room-4" role="tabpanel" aria-labelledby="tab-4" data-active="false">
+    <h2>Rom IV &mdash; 00_LOGG, /learn i HOLD, Susy og Giorgio Morandi</h2>
+    <p>Alt arbeid i økten står forankret mot dokumenterte poster i logg, læringsforslag og bokhylle, uten sammenblanding av lokale programvarebevis og uavhentet feltmåling.</p>
+
+    <table class="evidence">
+      <thead>
+        <tr>
+          <th>Kilde / L&aelig;ring</th>
+          <th>Innhold fra logg og kontrakt</th>
+          <th>Status og ramme</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>00_LOGG.md</strong><br><span class="mono">2026-08-10 / 20</span></td>
+          <td>Virkeligheten har vekt. Massekonsentrasjon skiller B&oslash;ff fra Bl&oslash;ff. Vi m&oslash;tes i susy.</td>
+          <td>L&aring;st ved L1; Level 01 beholder 100 % myndighet.</td>
+        </tr>
+        <tr>
+          <td><strong>/learn</strong><br><span class="mono">learning_proposal.md</span></td>
+          <td>Del A: Lek er en streng disiplin (63:1 mot 64). Del B: Autonom vurdering i HOLD f&oslash;r godkjenning.</td>
+          <td>Autonom vurdering i HOLD før godkjenning på Level 01.</td>
+        </tr>
+        <tr>
+          <td><strong>Infranett &amp; HIL</strong><br><span class="mono">L1 / L1.5 / L2a</span></td>
+          <td>Infranett 319/319 PASS; iCE40UP5K nettlister; ATmega328P optisk HIL verifisert 8. des. 2026.</td>
+          <td>L2b to-kanals oscilloskop og L3 felt hviler i HOLD.</td>
+        </tr>
+        <tr>
+          <td><strong>Bind XX v1.3</strong><br><span class="mono">64 s. B5 / C11</span></td>
+          <td>15/15 PASS uten flyttall eller divisjon; Lean 4.37.1 Borsuk-bevis i egen artikkel.</td>
+          <td>Lokal Linux-benk og klinisk erkjennelse av nuet.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="morandi-final">
+      <div>&laquo;Nulla &egrave; pi&ugrave; astratto del reale.&raquo; &mdash; Giorgio Morandi (1958 / 1960)</div>
+      <div class="latin">Nihil est abstractius quam praesens.</div>
+    </div>
+  </section>
+</main>
+
+<script>
+// === PURE_ENGINE_START ===
+const BXX_KILL = 0x00;
+const BXX_HOLD = 0x3C;
+const BXX_TRAP = 0x5A;
+const BXX_OPEN = 0xA5;
+
+const FNV_OFFSET_64 = 14695981039346656037n;
+const FNV_PRIME_64 = 1099511628211n;
+const MASK_64 = 0xFFFFFFFFFFFFFFFFn;
+
+function fnv1a64(text) {
+  let h = FNV_OFFSET_64;
+  for (let i = 0; i < text.length; i += 1) {
+    h ^= BigInt(text.charCodeAt(i) & 0xFF);
+    h = (h * FNV_PRIME_64) & MASK_64;
+  }
+  return h;
+}
+
+function formatHex64(val) {
+  return "0x" + val.toString(16).toUpperCase().padStart(16, "0");
+}
+
+function paperHoleCollapse(mask6) {
+  return (mask6 & 0x3F) !== 0 ? 1 : 0;
+}
+
+function stripHistoryId(mask6) {
+  return mask6 & 0x3F;
+}
+
+function poincareStep3D(vec, axisIdx) {
+  const next = [vec[0], vec[1], vec[2]];
+  const ax = axisIdx % 3;
+  next[ax] = -next[ax];
+  return next;
+}
+
+function evalJury2x2BigInt(m00, m01, m10, m11, scale) {
+  const s = BigInt(scale);
+  if (s <= 0n) return { stable: false, tr: 0n, det: 0n, s2: 0n };
+  const a = BigInt(m00), b = BigInt(m01), c = BigInt(m10), d = BigInt(m11);
+  const s2 = s * s;
+  const tr = a + d;
+  const det = a * d - b * c;
+  const absTr = tr < 0n ? -tr : tr;
+  const absDet = det < 0n ? -det : det;
+  const stable = (absDet <= s2) && ((absTr * s) <= (s2 + det));
+  return { stable, tr, det, s2 };
+}
+
+function evalVapenhus(state) {
+  // KILL (0x00) > TRAP (0x5A) > HOLD (0x3C) > OPEN (0xA5)
+  const selfWitness = state.witnessMode === "self";
+  const missingWitness = state.witnessMode === "none";
+  if (state.killLatched || state.copperKill || selfWitness) {
+    return {
+      verdict: BXX_KILL,
+      label: "KILL (0x00)",
+      mv: 0,
+      css: "kill",
+      reason: selfWitness
+        ? "Egen-attestering (wit_id == act_id) kutter momentant til KILL 0x00."
+        : "Kobber-KILL eller låst feil holder utgangen død ved 0,00 V."
+    };
+  }
+  if (state.armed) {
+    return {
+      verdict: BXX_TRAP,
+      label: "TRAP (0x5A)",
+      mv: 0,
+      css: "trap",
+      reason: "Kandidat er fortsatt våpnet (armed != 0) og stanses i våpenhuset."
+    };
+  }
+  if (missingWitness || !state.operatorL01) {
+    return {
+      verdict: BXX_HOLD,
+      label: "HOLD (0x3C)",
+      mv: 0,
+      css: "hold",
+      reason: missingWitness
+        ? "Venter rolig i HOLD (0,00 V) til uavhengig vitne bekrefter."
+        : "Våpen lagt ned og vitne på plass; venter på Level 01 operatør og WAL."
+    };
+  }
+  return {
+    verdict: BXX_OPEN,
+    label: "OPEN (0xA5)",
+    mv: 5000,
+    css: "open",
+    reason: "Avvæpnet (+0 -> -0), uavhengig vitne og operatør L01 låst i WAL."
+  };
+}
+
+function canTripFreeReset(state) {
+  return !state.copperKill && state.witnessMode !== "self";
+}
+
+function appendWalRecord(chain, tick, eventTag, out) {
+  const prevHash = chain.length > 0 ? chain[chain.length - 1].hash : 0n;
+  const payload = String(tick) + "|" + eventTag + "|" + String(out.verdict) + "|" + formatHex64(prevHash);
+  const hash = fnv1a64(payload);
+  return chain.concat([{ tick, eventTag, verdict: out.label, mv: out.mv, hash }]);
+}
+// === PURE_ENGINE_END ===
+
+(function initUI() {
+  if (typeof document === "undefined") return;
+
+  // 8-oktant eksakt heltallstabell (*1000) for 64 eiker uten Math.sin/cos
+  const OCTANT = [
+    [1000, 0], [995, 98], [981, 195], [957, 290],
+    [924, 383], [882, 471], [831, 556], [773, 634]
+  ];
+  function rayUnit1000(idx) {
+    const q = (idx >> 4) & 3;
+    const oct = (idx >> 3) & 1;
+    const sub = idx & 7;
+    const ux = oct === 0 ? OCTANT[sub][0] : (sub === 0 ? 707 : OCTANT[8 - sub][1]);
+    const uy = oct === 0 ? OCTANT[sub][1] : (sub === 0 ? 707 : OCTANT[8 - sub][0]);
+    if (q === 0) return [ux, -uy];
+    if (q === 1) return [-uy, -ux];
+    if (q === 2) return [-ux, uy];
+    return [uy, ux];
+  }
+
+  let globalTick = 0;
+  let stripBits = [null, null, null, null, null, null];
+  let stripStep = 0;
+
+  let pcTrajectory = [[3, 5, 7]];
+  let pcBacktrackFault = false;
+  let juryPreset = "rot";
+
+  const vhState = {
+    armed: false,
+    witnessMode: "none",
+    operatorL01: false,
+    copperKill: false,
+    killLatched: false
+  };
+
+  let walChain = [];
+  walChain = appendWalRecord(walChain, 0, "BOOT_HOLD", evalVapenhus(vhState));
+
+  const JURY_PRESETS = {
+    rot:  [0, 1000, -1000, 0, 1000, "Kvart-vending"],
+    damp: [600, 200, -200, 600, 1000, "Dempet"],
+    run:  [1200, 0, 0, 500, 1000, "Løpsk +1,2"],
+    flip: [-1100, 0, 0, 800, 1000, "Fortegn -1,1"]
+  };
+
+  function setActiveRoom(roomId) {
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      const match = btn.getAttribute("data-room") === String(roomId);
+      btn.setAttribute("aria-selected", match ? "true" : "false");
+    });
+    document.querySelectorAll(".room-panel").forEach((panel) => {
+      const match = panel.id === "room-" + String(roomId);
+      panel.setAttribute("data-active", match ? "true" : "false");
+    });
+  }
+
+  function currentStripMask() {
+    let m = 0;
+    for (let i = 0; i < 6; i += 1) {
+      if (stripBits[i] === 1) m |= (1 << i);
+    }
+    return m;
+  }
+
+  function renderTopTelemetry(out) {
+    const vEl = document.getElementById("tel-verdict");
+    vEl.textContent = "PORT: " + out.label;
+    vEl.className = "pill " + out.css;
+    document.getElementById("tel-volt").textContent = out.mv === 5000 ? "SPENNING: 5,00 V DC" : "SPENNING: 0,00 V DC";
+    document.getElementById("tel-tick").textContent = "MONOTONT TIKK k = " + String(globalTick);
+    document.getElementById("tel-wal").textContent = "WAL: " + String(walChain.length) + " POSTER";
+  }
+
+  function renderRoom1() {
+    const mask = currentStripMask();
+    const hole = paperHoleCollapse(mask);
+    const dot = document.getElementById("paper-hole");
+    dot.className = hole ? "needle-dot visible" : "needle-dot";
+    document.getElementById("paper-status").textContent = hole
+      ? "ARKET: ETT HULL (63 REKKER KOLLAPSER HIT)"
+      : "ARKET: URØRT (KUN REKKE 0b000000)";
+    document.getElementById("collapse-readout").textContent =
+      "Kollaps i P: " + String(hole) + " · Strimmel-ID i NP: " + String(stripHistoryId(mask)) + " av 63.";
+
+    const stripRow = document.getElementById("strip-row");
+    stripRow.innerHTML = "";
+    for (let i = 0; i < 6; i += 1) {
+      const cell = document.createElement("div");
+      cell.className = "strip-cell" + (i === stripStep ? " current" : "");
+      const mark = document.createElement("div");
+      mark.className = "cell-mark" + (stripBits[i] === 1 ? " stikk" : stripBits[i] === 0 ? " hvile" : "");
+      const lbl = document.createElement("span");
+      lbl.textContent = String(i + 1) + ":" + (stripBits[i] === 1 ? "S" : stripBits[i] === 0 ? "H" : "-");
+      cell.appendChild(mark);
+      cell.appendChild(lbl);
+      stripRow.appendChild(cell);
+    }
+
+    const binStr = mask.toString(2).padStart(6, "0");
+    document.getElementById("strip-readout").textContent =
+      "Takt " + String(stripStep) + " av 6 · Maske = 0b" + binStr + " (ID " + String(mask) + ").";
+    document.getElementById("btn-stikk").disabled = stripStep >= 6;
+    document.getElementById("btn-hvile").disabled = stripStep >= 6;
+
+    // Tegn 64-eikers hjul med ren heltallsgeometri
+    const svg = document.getElementById("wheel-svg");
+    const parts = ['<circle cx="0" cy="0" r="8" fill="#121417"/>'];
+    for (let r = 0; r < 64; r += 1) {
+      const [ux, uy] = rayUnit1000(r);
+      const isCur = r === mask;
+      const strokeCol = isCur ? "#9c3a22" : "#d0c9ba";
+      const sw = isCur ? "1.6" : "0.7";
+      const xEnd = Math.trunc((ux * 105) / 1000);
+      const yEnd = Math.trunc((uy * 105) / 1000);
+      parts.push('<line x1="0" y1="0" x2="' + xEnd + '" y2="' + yEnd + '" stroke="' + strokeCol + '" stroke-width="' + sw + '"/>');
+      for (let t = 0; t < 6; t += 1) {
+        const rad = 28 + t * 14;
+        const px = Math.trunc((ux * rad) / 1000);
+        const py = Math.trunc((uy * rad) / 1000);
+        const bit = (r >> t) & 1;
+        if (isCur) {
+          parts.push('<circle cx="' + px + '" cy="' + py + '" r="3.4" fill="' + (bit ? "#9c3a22" : "#faf8f2") + '" stroke="#9c3a22" stroke-width="1.2"/>');
+        } else {
+          parts.push('<circle cx="' + px + '" cy="' + py + '" r="2.1" fill="' + (bit ? "#1f5a55" : "none") + '" stroke="#505862" stroke-width="0.6"/>');
+        }
+      }
+    }
+    svg.innerHTML = parts.join("");
+  }
+
+  function isoProject(v) {
+    // Ren heltallsprojeksjon for (±3, ±5, ±7) uten float
+    const sx = 160 + (v[0] * 14) - (v[1] * 10);
+    const sy = 128 - (v[2] * 9) + (v[0] * 4) + (v[1] * 4);
+    return [sx, sy];
+  }
+
+  function renderRoom2() {
+    const svg = document.getElementById("cube-svg");
+    const corners = [
+      [3,5,7], [-3,5,7], [-3,-5,7], [3,-5,7],
+      [3,5,-7], [-3,5,-7], [-3,-5,-7], [3,-5,-7]
+    ];
+    const edges = [
+      [0,1],[1,2],[2,3],[3,0],
+      [4,5],[5,6],[6,7],[7,4],
+      [0,4],[1,5],[2,6],[3,7]
+    ];
+    const out = [];
+    edges.forEach(([a, b]) => {
+      const pa = isoProject(corners[a]);
+      const pb = isoProject(corners[b]);
+      out.push('<line x1="' + pa[0] + '" y1="' + pa[1] + '" x2="' + pb[0] + '" y2="' + pb[1] + '" stroke="#b8b0a0" stroke-width="1"/>');
+    });
+    corners.forEach((c) => {
+      const p = isoProject(c);
+      out.push('<circle cx="' + p[0] + '" cy="' + p[1] + '" r="3" fill="#505862"/>');
+    });
+    for (let i = 1; i < pcTrajectory.length; i += 1) {
+      const p0 = isoProject(pcTrajectory[i - 1]);
+      const p1 = isoProject(pcTrajectory[i]);
+      const col = pcBacktrackFault ? "#8b1e1e" : "#9c3a22";
+      out.push('<line x1="' + p0[0] + '" y1="' + p0[1] + '" x2="' + p1[0] + '" y2="' + p1[1] + '" stroke="' + col + '" stroke-width="2.6"/>');
+    }
+    const last = pcTrajectory[pcTrajectory.length - 1];
+    const lp = isoProject(last);
+    out.push('<circle cx="' + lp[0] + '" cy="' + lp[1] + '" r="5.5" fill="' + (pcBacktrackFault ? "#8b1e1e" : "#121417") + '"/>');
+    svg.innerHTML = out.join("");
+
+    const k = pcTrajectory.length - 1;
+    let status = "k = " + String(k) + " · Punkt = (" + last.join(", ") + ")";
+    if (pcBacktrackFault) {
+      status += " · TRAP (0x5A): Baklengs i 2 ga null areal!";
+    } else if (k === 0) {
+      status += " · Vugge (start).";
+    } else if (k === 3) {
+      status += " · Antipodal pol nådd ved tikk 3.";
+    } else if (k === 6) {
+      status += " · Eksakt Poincaré-retur ved tikk 6 uten steg baklengs!";
+    }
+    document.getElementById("pc-readout").textContent = status;
+    document.getElementById("btn-pc-next").disabled = pcBacktrackFault || k >= 6;
+
+    const jp = JURY_PRESETS[juryPreset];
+    const res = evalJury2x2BigInt(jp[0], jp[1], jp[2], jp[3], jp[4]);
+    document.getElementById("jury-readout").textContent =
+      "S = " + String(jp[4]) + " · tr = " + String(res.tr) + " · det = " + String(res.det) +
+      " → " + (res.stable ? "STABIL (rho <= 1 · OPEN tillatt)" : "USTABIL (rho > 1 · TRAP 0x5A)");
+    document.querySelectorAll("[data-jury]").forEach((b) => {
+      b.setAttribute("aria-pressed", b.getAttribute("data-jury") === juryPreset ? "true" : "false");
+    });
+  }
+
+  function renderRoom3() {
+    const out = evalVapenhus(vhState);
+    renderTopTelemetry(out);
+    document.getElementById("vh-verdict").textContent =
+      "VERDICT: " + out.label + " · " + (out.mv === 5000 ? "5,00 V DC" : "0,00 V DC");
+    document.getElementById("vh-explain").textContent = out.reason;
+
+    const s1 = document.getElementById("stroke-1");
+    const s2 = document.getElementById("stroke-2");
+    const s3 = document.getElementById("stroke-3");
+    s1.className = "stroke-step" + (out.verdict === BXX_HOLD ? " active" : "");
+    s2.className = "stroke-step" + (out.verdict === BXX_TRAP || out.verdict === BXX_KILL ? " active" : "");
+    s3.className = "stroke-step" + (out.verdict === BXX_OPEN ? " active" : "");
+
+    const swWeapon = document.getElementById("sw-weapon");
+    swWeapon.setAttribute("aria-pressed", vhState.armed ? "false" : "true");
+    swWeapon.textContent = vhState.armed ? "Våpen båret inn! (TRAP)" : "Våpen lagt ned (armed = 0)";
+
+    const swWit = document.getElementById("sw-witness");
+    swWit.setAttribute("aria-pressed", vhState.witnessMode === "ext" ? "true" : "false");
+    swWit.className = "ctrl" + (vhState.witnessMode === "self" ? " fault" : "");
+    if (vhState.witnessMode === "self") swWit.setAttribute("aria-pressed", "true");
+    swWit.textContent = vhState.witnessMode === "ext"
+      ? "Vitne: Uavhengig (OK)"
+      : vhState.witnessMode === "self"
+      ? "Vitne: Egen-attestering (KILL)"
+      : "Vitne: Mangler (HOLD)";
+
+    const swL01 = document.getElementById("sw-l01");
+    swL01.setAttribute("aria-pressed", vhState.operatorL01 ? "true" : "false");
+    swL01.textContent = vhState.operatorL01 ? "Operatør L01 + WAL: Klar" : "Operatør L01 + WAL: Av";
+
+    const swKill = document.getElementById("sw-kill");
+    swKill.setAttribute("aria-pressed", vhState.copperKill ? "true" : "false");
+    swKill.textContent = vhState.copperKill ? "Kobber-KILL: AKTIV" : "Kobber-KILL: Av";
+
+    const walEl = document.getElementById("wal-list");
+    walEl.innerHTML = walChain.slice().reverse().map((e) =>
+      '<div class="wal-entry">k=' + String(e.tick) + ' · ' + e.eventTag + ' → ' + e.verdict +
+      ' (' + String(e.mv) + ' mV) · ' + formatHex64(e.hash) + '</div>'
+    ).join("");
+  }
+
+  function stepEvent(tag) {
+    globalTick += 1;
+    const out = evalVapenhus(vhState);
+    if (out.verdict === BXX_KILL) {
+      vhState.killLatched = true;
+    }
+    walChain = appendWalRecord(walChain, globalTick, tag, out);
+    renderRoom3();
+  }
+
+  // Event-lyttere
+  document.querySelectorAll(".tab-btn").forEach((btn) => {
+    btn.addEventListener("click", () => setActiveRoom(btn.getAttribute("data-room")));
+  });
+
+  document.addEventListener("keydown", (ev) => {
+    if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    if (ev.key === "1" || ev.key === "2" || ev.key === "3" || ev.key === "4") {
+      setActiveRoom(ev.key);
+    }
+  });
+
+  document.getElementById("btn-stikk").addEventListener("click", () => {
+    if (stripStep < 6) {
+      stripBits[stripStep] = 1;
+      stripStep += 1;
+      globalTick += 1;
+      renderRoom1();
+      renderTopTelemetry(evalVapenhus(vhState));
+    }
+  });
+
+  document.getElementById("btn-hvile").addEventListener("click", () => {
+    if (stripStep < 6) {
+      stripBits[stripStep] = 0;
+      stripStep += 1;
+      globalTick += 1;
+      renderRoom1();
+      renderTopTelemetry(evalVapenhus(vhState));
+    }
+  });
+
+  document.getElementById("btn-strip-reset").addEventListener("click", () => {
+    const mask = currentStripMask();
+    stripBits = [null, null, null, null, null, null];
+    stripStep = 0;
+    renderRoom1();
+    stepEvent("STRIP_COMPLETE_MASK_" + String(mask));
+  });
+
+  document.getElementById("btn-pc-next").addEventListener("click", () => {
+    const k = pcTrajectory.length - 1;
+    if (!pcBacktrackFault && k < 6) {
+      pcTrajectory.push(poincareStep3D(pcTrajectory[k], k));
+      globalTick += 1;
+      renderRoom2();
+      renderTopTelemetry(evalVapenhus(vhState));
+    }
+  });
+
+  document.getElementById("btn-pc-back").addEventListener("click", () => {
+    const cur = pcTrajectory[pcTrajectory.length - 1];
+    const p1 = poincareStep3D(cur, 0);
+    const p2 = poincareStep3D(p1, 0);
+    pcTrajectory.push(p1, p2);
+    pcBacktrackFault = true;
+    renderRoom2();
+    stepEvent("POINCARE_BACKTRACK2_TRAP");
+  });
+
+  document.getElementById("btn-pc-reset").addEventListener("click", () => {
+    pcTrajectory = [[3, 5, 7]];
+    pcBacktrackFault = false;
+    renderRoom2();
+    stepEvent("POINCARE_CRADLE_RESET");
+  });
+
+  document.querySelectorAll("[data-jury]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      juryPreset = btn.getAttribute("data-jury");
+      renderRoom2();
+      stepEvent("JURY_" + juryPreset.toUpperCase());
+    });
+  });
+
+  document.getElementById("sw-weapon").addEventListener("click", () => {
+    vhState.armed = !vhState.armed;
+    stepEvent(vhState.armed ? "WEAPON_CARRIED_TRAP" : "WEAPON_LAID_DOWN");
+  });
+
+  document.getElementById("sw-witness").addEventListener("click", () => {
+    if (vhState.witnessMode === "none") vhState.witnessMode = "ext";
+    else if (vhState.witnessMode === "ext") vhState.witnessMode = "self";
+    else vhState.witnessMode = "none";
+    stepEvent("WITNESS_" + vhState.witnessMode.toUpperCase());
+  });
+
+  document.getElementById("sw-l01").addEventListener("click", () => {
+    vhState.operatorL01 = !vhState.operatorL01;
+    stepEvent(vhState.operatorL01 ? "L01_OPERATOR_ON" : "L01_OPERATOR_OFF");
+  });
+
+  document.getElementById("sw-kill").addEventListener("click", () => {
+    vhState.copperKill = !vhState.copperKill;
+    if (vhState.copperKill) vhState.killLatched = true;
+    stepEvent(vhState.copperKill ? "COPPER_KILL_ON" : "COPPER_KILL_OFF");
+  });
+
+  document.getElementById("btn-trip-reset").addEventListener("click", () => {
+    if (canTripFreeReset(vhState)) {
+      vhState.killLatched = false;
+      stepEvent("TRIP_FREE_RESET_CLEARED");
+    } else {
+      stepEvent("TRIP_FREE_RESET_DENIED_FAULT_ACTIVE");
+    }
+  });
+
+  renderRoom1();
+  renderRoom2();
+  renderRoom3();
+})();
+</script>
+</body>
+</html>
